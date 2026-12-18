@@ -1,0 +1,261 @@
+inversions 28 35; ordered ratio -1; ranks 5..11; periods -24 -435/4
+Einstein cubic (Ward and action), per kappa: -4
+Three-form cubic (before phase, Ward), per kappa: -sqrt(2)
+Three-form cubic (CJS), per kappa: sqrt(2)*I
+The common form phase +i matches the cubic in this real Clifford convention.
+Spin(7) exterior invariants [1, 0, 0, 0, 1, 0, 0, 0, 1]; Cayley form terms 14
+{
+  "domain": "weight-eight local Weil invariant, pure-metric one-form probe",
+  "scalar_map_matches_independent_cubic_calibration": true,
+  "physical_three_form_phase": "+i",
+  "unit_t8_four_graviton_coefficient": 96,
+  "positive_metric_trace_cubic": {
+    "action_per_kappa": "-6*sqrt(14)/7",
+    "raw_Cayley_Ward": "6*sqrt(14)/7",
+    "negative_Cayley_Ward": "-6*sqrt(14)/7"
+  },
+  "calibrated_trace_fixtures": [
+    {
+      "momenta": [
+        [
+          8,
+          0,
+          0,
+          8
+        ],
+        [
+          8,
+          0,
+          0,
+          -8
+        ],
+        [
+          -6,
+          -6,
+          0,
+          0
+        ],
+        [
+          -5,
+          3,
+          -4,
+          0
+        ],
+        [
+          -5,
+          3,
+          4,
+          0
+        ]
+      ],
+      "wedge_determinant": "-3072",
+      "sigma": "9984",
+      "C_Q8": "-15335424",
+      "raw_M5_per_b4": "-61341696*I",
+      "physical_M5_per_b4": "61341696",
+      "b4_over_beta_times_2pi4": "-1/768"
+    },
+    {
+      "momenta": [
+        [
+          15,
+          0,
+          0,
+          15
+        ],
+        [
+          15,
+          0,
+          0,
+          -15
+        ],
+        [
+          -5,
+          -5,
+          0,
+          0
+        ],
+        [
+          -12,
+          0,
+          -12,
+          0
+        ],
+        [
+          -13,
+          5,
+          12,
+          0
+        ]
+      ],
+      "wedge_determinant": "-27000",
+      "sigma": "54000",
+      "C_Q8": "-729000000",
+      "raw_M5_per_b4": "-2916000000*I",
+      "physical_M5_per_b4": "2916000000",
+      "b4_over_beta_times_2pi4": "-1/768"
+    }
+  ],
+  "raw_Cayley_fixtures": [
+    {
+      "momenta": [
+        [
+          8,
+          0,
+          0,
+          8
+        ],
+        [
+          8,
+          0,
+          0,
+          -8
+        ],
+        [
+          -6,
+          -6,
+          0,
+          0
+        ],
+        [
+          -5,
+          3,
+          -4,
+          0
+        ],
+        [
+          -5,
+          3,
+          4,
+          0
+        ]
+      ],
+      "wedge_determinant": "-3072",
+      "sigma": "9984",
+      "C_Q8": "-15335424",
+      "raw_M5_per_b4": "61341696*I",
+      "physical_M5_per_b4": "-61341696",
+      "b4_over_beta_times_2pi4": "1/768"
+    },
+    {
+      "momenta": [
+        [
+          15,
+          0,
+          0,
+          15
+        ],
+        [
+          15,
+          0,
+          0,
+          -15
+        ],
+        [
+          -5,
+          -5,
+          0,
+          0
+        ],
+        [
+          -12,
+          0,
+          -12,
+          0
+        ],
+        [
+          -13,
+          5,
+          12,
+          0
+        ]
+      ],
+      "wedge_determinant": "-27000",
+      "sigma": "54000",
+      "C_Q8": "-729000000",
+      "raw_M5_per_b4": "2916000000*I",
+      "physical_M5_per_b4": "-2916000000",
+      "b4_over_beta_times_2pi4": "1/768"
+    }
+  ],
+  "reversing_only_form_phase_ratio": "1/768",
+  "one_loop_IIA_benchmark_ratio": "-1/768",
+  "magnitude_b4_over_beta_times_2pi4": "1/768",
+  "signed_cross_convention_match": true,
+  "momentum_convention": "covector tuples in both the Ward and exterior contact",
+  "covector_round_trip_all_legs": true,
+  "historical_orientation_controls": [
+    {
+      "historical_round_trip_determinant": -1,
+      "gram_invariants_preserved": true,
+      "historical_ward_with_original_exterior_contact_ratio": "1/768"
+    },
+    {
+      "historical_round_trip_determinant": -1,
+      "gram_invariants_preserved": true,
+      "historical_ward_with_original_exterior_contact_ratio": "1/768"
+    }
+  ],
+  "b4_over_beta_times_2pi4": "-1/768",
+  "t8_over_beta_times_2pi4": "-1/73728"
+}
+{
+  "Clifford_basis_checks": true,
+  "pure_spinor_vector_constraints": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "two_form_bilinears_nonzero": 4,
+  "six_form_bilinears_nonzero": 28,
+  "arbitrary_four_form_components": 330,
+  "trace4_monomials": 224,
+  "flux_map_rank": 29,
+  "flux_pivot_columns": [
+    0,
+    3,
+    5,
+    10,
+    12,
+    16,
+    18,
+    21,
+    23,
+    27,
+    38,
+    40,
+    44,
+    46,
+    55,
+    76,
+    91,
+    101,
+    110,
+    113,
+    114,
+    139,
+    160,
+    175,
+    185,
+    198,
+    216,
+    231,
+    241
+  ],
+  "Spin11_orbit_tangent_rank": 23,
+  "pure_cone_Jacobian_rank": 9,
+  "four_trace4_minus_trace2_squared": 0,
+  "reversed_anomaly_ratio_detected": true,
+  "wrong_gamma_six_coefficient_detected": true,
+  "rational_Spin_rotation_fixture": true,
+  "scope": "open orbit polynomial certificate; prime-ideal input in companion proof"
+}
+Independent QQ grevlex: 119 basis elements, all leading monomials avoid x0; positive and zero-divisor controls pass
