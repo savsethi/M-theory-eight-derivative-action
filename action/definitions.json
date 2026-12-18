@@ -1,0 +1,51 @@
+{
+  "conventions": {
+    "dimension": 11,
+    "signature": [
+      -1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "orientation": "dx^0 wedge ... wedge dx^10",
+    "normalization": "These entries are oriented local densities divided by the four-graviton coefficient b4. No integration or equations of motion are applied."
+  },
+  "geometry_000": {
+    "formula": "t8 t8 R^4",
+    "t8_single_trace_weight": "8",
+    "t8_double_trace_weight": "-2",
+    "overall_weight": "1/96"
+  },
+  "geometry_001": {
+    "formula": "L4",
+    "L4_wedge_pair_weight": "16",
+    "overall_weight": "1/24"
+  },
+  "geometry_002": {
+    "formula": "[C wedge tr R^4]_volume",
+    "overall_weight": "-4"
+  },
+  "geometry_003": {
+    "formula": "[C wedge (tr R^2)^2]_volume",
+    "overall_weight": "1"
+  },
+  "quartic_000": {
+    "formula": "R^{abcd} times T_abcd + D_abcd, with coefficients after identifying three jet arguments",
+    "stress_weight": "4",
+    "contraction_weight": "16/3"
+  },
+  "quartic_001": {
+    "formula": "sum over a,b and the 16 assignments of two a and two b derivative indices to the four G arguments in the indicated slots",
+    "overall_weight": "-1/8",
+    "stress_pair_weight": "1",
+    "trace_pair_weight": "-1/9",
+    "wedge_pair_weight": "-2"
+  }
+}

@@ -1,0 +1,127 @@
+\section{Low multiplicities and exceptional kinematics}
+\label{app:kinematics}
+
+\subsection{The cubic line and the derivative gap}\label{app:cubic}
+Real massless three-particle kinematics are exceptional. For example,
+$p_1\wedge p_2$ vanishes on the real locus and need not vanish
+on its complex counterpart. We need the cubic Ward identity on
+the latter. It follows directly from the local Noether identity.
+After removal of the quadratic insertion, take the supersymmetry
+parameter constant and write $S^{(j)}_m$ for the part of the action
+of field degree $m$ and deformation order $j$. Write $\delta^{(j)}_k$
+for the variation of degree $k$ in the fields. At first order
+the cubic identity, modulo a divergence, is
+\[
+ \delta^{(0)}_1 S^{(1)}_3+
+ \delta^{(1)}_1 S^{(0)}_3+
+ \delta^{(1)}_2 S^{(0)}_2=0 .
+\]
+There is no shift of the vacuum. The last term vanishes on three
+free waves. The linear correction in the middle term acts trivially
+on one-particle cohomology by hypothesis, so on a free wave it is
+a gauge transformation. Its insertion in the ordinary cubic vanishes
+by the lowest order gauge identity, again modulo the free equations.
+The remaining term is the desired Ward sum. These are polynomial
+identities and one can insert complex plane waves directly.
+
+On generic cubic kinematics the independent momenta \(p_1,p_2\)
+form an isotropic two-frame. In a Witt exterior realization of the
+32-dimensional parameter spinor, their slash kernels intersect
+in the eight monomials containing both creation directions.
+The image of the total parameter map has dimension 24, maximal
+isotropic in the 48 generators of the three physical Clifford
+spaces. The Ward tensor is a line. Its CJS cubic representative
+is nonzero. For instance the Einstein graviton component on a
+complex four-plane is proportional to
+\(\langle12\rangle^6/(\langle23\rangle^2\langle31\rangle^2)\).
+It equals one in units of its coupling for angle spinors
+\((1,0),(0,1),(-1,-1)\) and a common square spinor \((1,0)\)
+\cite[Eq.~(10)]{BenincasaCachazo2007}.
+All ordered independent isotropic pairs form one proper
+orthogonal orbit by Witt extension. A ratio to the CJS cubic is
+therefore constant. Since the orbit includes rescaling and the
+CJS weight is two, every other weight gives zero on this orbit.
+Regularity extends vanishing to its collinear boundary.
+
+\subsection{Five legs and the helicity projection}
+For momenta in a four-plane write the bispinor as
+$\lambda_i\tilde\lambda_i^T$, and use angle and square brackets
+for determinants of the respective spinor pairs. The two chiral
+supercharges are multiplication by $\sum_i\lambda_i\eta_i^A$
+and contraction by $\sum_i\tilde\lambda_i\partial_{\eta_i^A}$
+for eight spinor labels $A$. Their cross anticommutator is total
+momentum. This representation follows by decomposing the 32
+spinors as $(2,8)+(\bar 2,8)$ and quotienting by the slash kernel
+on each leg. The pivots are now $\langle12\rangle^8[34]^8$
+and the vacuum and top have helicities $+2,-2$.
+Thus the argument of \eqref{eq:ward} applies in this basis.
+
+A local helicity component extends to a polynomial in the spinors.
+Indeed the two $2\times n$ matrices of spinors obey four equations
+$\Lambda\widetilde\Lambda^{T}=0$. For $n=4,5$ the rank-two locus
+of $\Lambda$ has dimension $4n-4$, rank one gives $3n-1$
+and rank zero gives $2n$. The first is an irreducible bundle
+over the full rank matrices, so the complete intersection is
+irreducible. Singularities require both ranks at most one, of
+dimension at most $2n+1$. This proves normality by the complete
+intersection criterion. Nonzero momenta admit local reference
+spinors for the helicity waves, with gauge-independent overlaps.
+Setting a spinor to zero costs at least two dimensions
+(by the same counts for $n-1$ with the other spinor free).
+Normality therefore extends these components, and projecting to
+little-group weight preserves polynomiality.
+At generic five points the momenta span a four-plane, and the
+four selected gravitons can be the two ordinary helicities of
+each sign in that plane. Their helicity weights require at least
+sixteen four-dimensional spinors in a local polynomial
+component, exhausting weight eight. The fifth state must be a
+four-dimensional scalar, and the only allowed helicity polynomial
+is a constant times $\langle12\rangle^4[34]^4$ for negative labels
+1 and 2. It is independent of the fifth momentum and generically
+nonzero in the soft limit unless its coefficient is zero.
+Every such scalar comes from a physical metric or form polarization
+(the two-form scalar can be represented by a bounded wave on a
+fixed soft ray), and hence has at least one soft zero. This eliminates
+all five-point components in \eqref{eq:ward}.
+
+\subsection{Extension to arbitrary multiplicity}
+At weights four and six the four helicities already require too
+many spinors. For weights through eight the argument of
+Section~\ref{sec:soft} includes the moving three-form at six
+points. For $9\le n\le12$ a hard graviton and three rescaled
+gravitons give at least $n+2$ zeros. This uses the
+unrestricted projection when there is no common transverse plane.
+At $n\ge13$ use an all-line rescaling
+$p_i(z)=(1-a_i z)p_i$ with $\sum_i a_i p_i=0$
+\cite{CheungEtAl2016Soft}. On a dense open set every subset
+omitting two labels spans the ambient space. For each omitted pair,
+one may choose eleven independent nulls among the remaining
+momenta with their total nonnull and split the negative total of
+the remaining momenta into the two withheld nulls. The row
+$e_i-e_j$ in leg space then cannot be in the momentum row span since
+a corresponding spacetime covector would annihilate every
+other momentum and hence be zero. A generic rescaling vector
+therefore has distinct entries, and it may be made nonzero in
+every entry using the common rescaling vector. Fixed physical
+waves give $n>8$ soft zeros.
+
+For genericity at $n\ge4$, project the complex on-shell momentum variety to
+the first $n-2$ nulls with sum $P$. The penultimate momentum $q$
+satisfies $q^2=0$ and $2P\cdot q=-P^2$. For $P^2\ne0$ the
+geometric fibre is a smooth irreducible affine quadric of dimension
+nine. For nonzero null $P$ the dimension is still nine, while
+$P=0$, of codimension at least ten in the base, gives dimension
+ten. Hence neither exceptional stratum can support a component
+of the complete intersection. The variety is irreducible. At three points $P=p_1$ is
+always null. For $p_1\ne0$ the fibre is the quadric in
+$p_1^\perp$ of rank nine, irreducible and smooth away from
+$\mathbb C p_1$. The zero slice gains one dimension over a
+base locus of codimension ten. This also gives an integral
+complete intersection. For
+$4\le n\le12$ a real example with nondegenerate span of maximal rank is obtained by
+taking $m=n-2$ momenta $e_0+e_i$, the penultimate one
+$-m(m-1)(e_0-e_1)/(2(m+1))$, and the last fixed by conservation.
+All nonzero-leg polarization quotients form regular bundles.
+Vanishing on the dense open extends to exceptional nonzero
+momenta, and includes real Lorentzian scattering. Polynomial
+locality excludes a term supported only on an exceptional locus.

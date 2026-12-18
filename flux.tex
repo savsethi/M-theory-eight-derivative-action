@@ -1,166 +1,53 @@
-\section{Comparing two actions}
+\section{Scattering amplitudes and flux backgrounds}
+\label{sec:checks}
+\subsection{Eight external three-forms}
 
-Bobev and Gautason \cite{BG} use a Ward identity calculation with
-a different construction of the state space. In particular, their
-last two steps use momenta in three dimensions. The independent
-dimensions in their Table 1 agree with the counts in Section 9.
-Our depth argument supplies the vanishing of higher momentum
-homology used in their Appendix C.4 for the sectors in our table.
-The more interesting comparison is between the coefficients.
-With $b_1$ in their notation we set
-\[
- \beta=-T_{\rm M2},\qquad c=b_1 T_{\rm M2},\qquad b_4=96c .
-\]
-Thus we divide their scalar coefficients by 96. No flux
-coefficient has been used to adjust the normalization.
+Consider a measurement with eight external particles and no
+external graviton. Even if the term we want to measure is
+algebraic in $G$, the lower-point interactions involving
+derivatives of $G$ contribute through exchange diagrams.
+There is a useful test of the sensitivity to these contributions.
+Hold the lower vertices and seven-point data fixed. Removing
+the eleven measurements labelled \texttt{s0} through \texttt{s10}
+leaves rank 136 on the 147 octic coefficients. The extra tests
+raise the rank to 139. The missing information depends on which
+external states we use.
 
-\subsection{What can be measured by looking at eight fluxes?}
+For a direct check we use momenta on a four-plane. In the
+degree-32 sector of the eight-point superamplitude the pole
+terms leave the possible $\det^4$ contribution described in
+Section~\ref{sec:action}. We determine its coefficient from the
+volume dependence of the reduced metric coupling. This uses the
+normalization of the scalar states and the lower-point amplitudes.
+To test a kinematic point outside the fit, take the spinors of
+\texttt{s10} and add $5(1,-2,1)$ to the first square-spinor
+components of legs $1,2,3$, respectively. The two angle rows
+annihilate this shift, so momentum is conserved. None of the
+119 distinct factorization channels is on a pole.
 
-Remove the common characteristic term. For a strict difference
-of covariant densities, set the curvature and all differentiated
-tensors to zero and keep an arbitrary constant $G$ in a flat
-frame. This is an off-shell prescription. It isolates a homogeneous
-octic in $G$. Write
-\[
- u=\langle G,G\rangle,\quad K_{ab}=\langle\iota_aG,\iota_bG\rangle,
- \quad S_{ab}=\tfrac12 K_{ab}-\tfrac14 u g_{ab},\quad V=*(G\wedge G),
-\]
-where form inner products include the inverse factorial. A
-regular tensorial shift $J^{ab}$ of the inverse metric and $U$
-of the three-form changes this projection by
-\begin{equation}
- -S_{ab}J^{ab}+\tfrac12\langle U,V\rangle .
- \label{eq:euler}
-\end{equation}
-Indeed the omitted partners are the Einstein tensor contracted
-with $J$ and $\langle U,*d*G\rangle$. Only the parts of $J,U$
-algebraic in six fluxes survive. Commuting derivatives produces
-curvature and does not change the conclusion.
+The Ward calculation and the insertion of \eqref{eq:action} give
+the same answer on reduction modulo $1000033$. In the units of
+the accompanying data the new point gives $954275$. The same
+comparison holds for the thirteen original degree-32 measurements.
+The file \texttt{amplitudes/input.json} gives the external waves,
+and \texttt{amplitudes/results.json} separates the pole and local
+terms from the evaluation of the action. This finite-field test
+can detect an incorrect subtraction. It cannot establish a rational
+identity or verify the common lower-point inputs.
 
-There is a subtlety about total derivatives. A current can contain
-an undifferentiated $C$ even when its divergence does not. Suppose a
-strict difference is such a divergence and its projection is $f$.
-Vary twice in the potential about constant $G$ in flat space.
-The degree-two term in the momentum of the variations gives
-\[
- D^2 f(G)[p\wedge B,p\wedge B']=0
-\]
-for arbitrary three-forms $B,B'$ and covector $p$. A differentiated
-flux costs at least one further momentum. Polarizing in $p$ makes
-the coefficient antisymmetric between the indicated slots of the
-two blocks. Antisymmetry within blocks and polarization in the
-remaining six fluxes give this exchange for every pair of blocks.
-The coefficient is an alternating tensor on 32 indices in eleven
-dimensions and vanishes. This is the homogeneous case of the
-exterior affinity criterion of \cite{BDS}. The restriction on the
-density is essential. Integrating a single $G=dC$ by parts can
-trade an arbitrary octic for a term containing $C$ explicitly.
-
-\subsection{Taking the quotient}
-
-Represent an ordinary contraction by a loopless graph with eight
-vertices of valence four. An edge contracts two indices. Permuting
-slots contributes the product of the signs at the vertices.
-An odd automorphism kills a graph, and exchanging two parallel
-edges has sign plus. There are 191 surviving graphs before the
-dimension-dependent identities and 147 after them. One can find
-the 44 relations by evaluating the graphs on four-forms in eleven
-dimensions and checking the resulting rank against the last line
-of the character count. We supply the rational reduction matrix.
-
-The metric image can be generated by cutting one edge in every
-six-vertex contraction and symmetrizing the two open indices, and
-by multiplying scalar contractions by the metric. In making this
-list one must test the symmetries of the \emph{open} graph. This
-enumeration follows by pairing all tensor indices, including the
-two free ones. For the form image there is a convenient way to
-avoid enumerating three-form covariants. Work first in the compact
-real form. Distinguish a symmetric pair out of eight four-forms
-and let $L$ wedge this pair. With the usual form norm,
-$LL^\dagger=70\,1$ on eight-forms by counting the ordered splits
-of a unit blade. Put $P=L^\dagger L/70$ and let $\Pi$ symmetrize
-all eight blocks. On invariant tensors the required scalar image
-is the image of $\Pi P$. It equals the image of
-$(\Pi P)(\Pi P)^\dagger$ by positivity. The latter operator acts
-on the 147 scalars we already have. Complexification transports
-the rank to Lorentz signature.
-
-More explicitly, for an octic polynomial $f$ take
-$U_f=-*L(D^2 f)$. Its contribution to (\ref{eq:euler}) is the
-sum over 28 distinguished pairs with 70 shuffles per pair,
-including their signs. The factor $8\cdot7$ in the Hessian and
-the sign reversal of the Lorentzian Hodge norm give this
-normalization. The ranks of the two maps and their sum are
-\[
- \dim I_g=71,\quad \dim I_C=79,\quad
- \dim(I_g\cap I_C)=30,\quad \dim(I_g+I_C)=120.
-\]
-For example the selected joint minor has determinant
-$346634068589657487/1180591620717411303424$. The supplied matrix
-$Q$ has 27 rows, an identity on the free columns, and kills all
-the generators. Consequently $\ker Q=I_g+I_C$.
-
-\subsection{The numerical comparison}
-
-We converted all 147 words of \cite{BGdata} by signed graph
-isomorphism. Of these, 104 land directly in our basis and 43 use
-the dimension-dependent identities. Let $\widetilde d$ denote
-the result in our units. We find
-\[
- \#\{j:d_j\ne\widetilde d_j\}=141,\qquad
- \boxed{Qd=Q\widetilde d}.
-\]
-The common coordinates are given below. The subscripts refer to
-the free columns of $Q$ in the zero-based word ordering.
-\begin{center}
-\small
-\begin{tabular}{rrrrrr}
-\toprule
-$j$ & $(Qd)_j$ & $j$ & $(Qd)_j$ & $j$ & $(Qd)_j$\\
-\midrule
-118 & $-671/322560$ & 129 & $187/32256$ & 138 & $1303/143360$\\
-119 & $-2791/645120$ & 130 & $157/71680$ & 139 & $53/7168$\\
-120 & $-241/430080$ & 131 & $-4351/2580480$ & 140 & $-151/30720$\\
-122 & $-41/43008$ & 132 & $2899/1290240$ & 141 & $3119/161280$\\
-123 & $-2291/1290240$ & 133 & $-409/184320$ & 142 & $-1297/645120$\\
-125 & $25/14336$ & 134 & $4129/645120$ & 143 & $53/17920$\\
-126 & $-11/3584$ & 135 & $9691/322560$ & 144 & $-101/8960$\\
-127 & $1571/129024$ & 136 & $-139/16128$ & 145 & $-7/5120$\\
-128 & $691/80640$ & 137 & $-4673/161280$ & 146 & $11/2240$\\
-\bottomrule
-\end{tabular}
-\end{center}
-
-Solving in the other direction gives an explicit representation
-of $d-\widetilde d$ by 71 metric and 49 form generators in
-\texttt{decomposition.json}. Substitution reproduces every
-component. The difference lies in neither image separately.
-A direct check independent of the graph conversion uses the
-complex spatial flux
-\[
- G_*=e^{1234}+e^{5678}+i(e^{1256}+e^{3478}).
-\]
-Here $K=u=0$ and $G_*\wedge G_*=0$. Direct contraction of the
-original words gives 6 for each octic. The values differ on
-$e^{1234}+e^{5678}$, where (\ref{eq:euler}) need not vanish.
-
-The inferred change of variables has a curvature term and a
-differentiated term. Subtracting just (\ref{eq:euler}) would
-change scattering. Subtracting the complete Euler terms leaves
-a difference with vanishing octic projection, which still has
-to be tested in the other sectors.
-
-\section{Parallel electric flux}
+\subsection{Freund--Rubin solutions}
 
 There is a simple check which involves all powers of the
 undifferentiated flux. On a symmetric solution the differentiated
 tensors vanish, and one must add the contributions of all the
-algebraic tensors before comparing the answers. On the round
+algebraic tensors. On the round
 Freund--Rubin solution take sectional curvatures $-4,1$ in four
 and seven dimensions and $G=6\,{\rm vol}_4$. The metric contribution
 to $\mathcal L$ is 87894. The sum of the four flux contributions
-in either action is $-4950$, giving 82944. The magnetic solution
+is $-4950$, giving 82944. The magnetic solution
 with reversed curvatures gives the same answer.
+
+\subsection{Parallel electric flux}
 
 Consider now the local product
 \[
@@ -170,17 +57,11 @@ Consider now the local product
 The $\Sigma_i$ are oriented constant curvature surfaces with
 unit area forms $\omega_i$. For the general problem of symmetric
 solutions see \cite{FOF,Wulff}. Here every flux component contains
-the Lorentzian two-plane. In Eq.~(E.2) of \cite{BG} the flux uses pairs of spatial area
-forms and the remaining factor is a five-dimensional Einstein
-space. We also evaluated that family for vanishing five-dimensional
-Weyl tensor. With flux $\sum_{\rm cyclic} y_i\omega_j\wedge\omega_k$,
-let $q,p,r$ be the three elementary symmetric functions of the
-$y_i^2$. Our result reproduces their expression
+the Lorentzian two-plane. Define the contractions
 \[
- 96{\cal L}_{\rm magnetic}=
- \frac{1423}{36}q^4-\frac{499}{3}q^2 p+108p^2+180qr .
+ u=\frac{1}{4!}G_{abcd}G^{abcd},\qquad
+ K_{ab}=\frac{1}{3!}G_{acde}G_b{}^{cde}.
 \]
-The electric family gives a different polynomial.
 
 Put $x_i=q_i^2$, $A=\sum_i x_i>0$, $B=\sum_{i<j} x_ix_j$ and
 $D=x_1x_2x_3$. The flux is parallel and has vanishing wedge
@@ -215,7 +96,6 @@ the indicated basis has determinant $-108$. We get
 \midrule
 Metric & 684126 & $-2216160$ & 1679616 & 279936\\
 Flux, Eq.~(\ref{eq:action}) & 23490 & $-536544$ & 209952 & $-279936$\\
-Flux, Ref.~\cite{BG} & 23490 & $-536544$ & 209952 & $-279936$\\
 \midrule
 Total & 707616 & $-2752704$ & 1889568 & 0\\
 \bottomrule
@@ -227,7 +107,7 @@ The $AD$ term cancels. The answer takes the simple form
  \boxed{\mathcal L=7776(A^2-3B)(91A^2-81B)} .
  \label{eq:electric}
 \end{equation}
-For real flux the second factor is strictly positive, while
+For nonzero real flux the second factor is strictly positive, while
 $A^2-3B=\tfrac12\sum_{i<j}(x_i-x_j)^2$. The correction to the
 local density vanishes precisely when all three magnitudes are
 equal. At this locus the six directions on the surfaces are flat.
@@ -235,51 +115,3 @@ This evaluation on a leading solution does not compute the
 corrected equations, the charge dictionary, or the backreaction.
 In particular the zero in (\ref{eq:electric}) gives no argument
 for protection at higher orders.
-
-\subsection{How sensitive are these checks?}
-
-There is a quantitative way to ask what could have escaped the
-comparison. Hold the lower vertices and all seven-point answers
-fixed. Temporarily delete the last eleven vector measurements at
-eight points, called \texttt{s0} through \texttt{s10} in the data.
-The other fitted rows have rank 136 on the 147 octics. Including
-the extra tests raises the rank to 139. Adding the 27 projected
-measurements raises it to 140. Neither of the two parallel-flux
-polynomials raises it further. For this test the background
-measurements are linear in $d$ because the lower vertices have
-already been fixed.
-
-In fact, change the right hand sides for \texttt{s7} and
-\texttt{s8} by
-\[
- \delta b=\epsilon
- \left(\frac{80159309177467560656}{3307343567201780849},1\right).
-\]
-There is a unique compensating $\delta d$ with 97 nonzero entries
-for $\epsilon\ne0$. It leaves all other equations, $Qd$, and both
-background polynomials unchanged. This follows by solving the
-square octic system for the two indicated sources and multiplying
-by the remaining rows. It illustrates a limitation of the tests.
-There is no such freedom at fixed physical targets. For example,
-adjoining the seven unmodified rows with indices $0,1,2,3,4,7,8$
-to the rank 140 system gives rank 147.
-
-\section{Discussion}
-
-Does a measurement of four-graviton scattering fix the eight-flux
-interaction? Within the ordinary local deformation problem it fixes
-the class of the entire invariant. Relating that statement to a
-particular component action requires more work. In our example
-nearly every eight-flux coefficient changes in going between two
-descriptions. The algebraic part of this change can be written
-explicitly using both the metric and the potential equations of
-motion.
-
-Two further calculations would be particularly useful. One is to
-transport the curvature and differentiated-flux partners through
-the whole action. The other is to evaluate the seven sensitive
-amplitudes above in common physical states directly from the
-action of \cite{BG}, including the lower exchange diagrams. The
-second test would bypass the change of variables. A component
-construction of the fermionic terms and the corrected local
-supersymmetry transformations remains open.

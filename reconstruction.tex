@@ -1,105 +1,15 @@
-\section{Counting bosonic interactions}
+\section{The bosonic eight-derivative action}
+\label{sec:action}
+\subsection{Conventions and choice of fields}
 
-How many measurements are needed to reconstruct an action? There
-is a useful version of this question for which we need no
-supersymmetry. Fix the characteristic term, and suppose we have
-chosen generally covariant interactions through order $n-1$ in
-fields. Consider a remaining interaction whose leading term is a
-polynomial in linearized curvatures and field strengths and their
-derivatives. We call this a strict vertex. A change of the lower
-interactions changes the question. Even an equation of motion at
-lower order has a tail at higher order.
+We now ask a different question. Given a set of scattering
+amplitudes, how do we write a covariant action which reproduces
+them? The answer depends on our choice of fields. For example,
+eliminating a Ricci tensor by the lowest-order Einstein equation
+introduces two powers of $G$. A convention for the curvature
+couplings is already a choice about some of the flux couplings.
 
-We count the leading symbols of strict vertices modulo the free
-equations and total momentum. This is related to the counts in
-\cite{Garousi,BG}. We give some detail about the momentum constraint
-since the use of an alternating character sum requires exactness.
-
-\subsection{The momentum ideal}
-
-Complexify, and use separate momentum variables for each leg.
-Let $N$ be the external tensor product of the modules of linear
-gauge invariant observables modulo equations of motion. For one
-leg these are the kernels of the transposed gauge maps modulo
-the images of the Euler symbols. At a nonzero null momentum these
-modules are free over the cone, by Section 5. At the vertex of the
-cone their projective dimensions over the ambient polynomial
-ring are bounded by 9 for a graviton and 7 for a form. To see the
-bounds, before dividing by Euler images the form kernel is the
-fourth syzygy of the residue field in the Koszul resolution.
-The metric kernel is the second syzygy of the cokernel of
-$h_{ab}\mapsto p^a h_{ab}$. The Euler images have resolutions of
-lengths three and one respectively, from the gauge complexes.
-Taking cokernels gives the asserted bounds.
-
-Write $h,f$ for the numbers of gravitons and forms. For $n=h+f\geq4$
-and $2h+4f>11$ the eleven components of total momentum are a
-regular sequence on $N$. Here is a way to check both regularity and
-the absence of torsion supported at a soft leg after the quotient.
-At a prime above the momentum ideal on the support, let $a$ legs be
-zero and $b$ be nonzero. For $b\geq3$ the height is at least
-$11a+b+11$. Indeed after eliminating a momentum the last null
-condition is a nonzero equation on a product of irreducible cones.
-For $b=2$ the bound is $11a+b+10$, since the two cones then give
-the same condition. A single nonzero leg is impossible.
-Subtract from these heights at most $b$ for the hard legs and
-$9h_s+7f_s$ for the soft legs, with $h_s+f_s=a$, using the
-localized tensor product resolution. This gives depth at least
-eleven, strictly greater if $a>0$. At the origin the bound is
-$2h+4f$. The grade criterion for Koszul exactness now gives the
-claim. After quotienting, positive depth at every soft prime
-excludes such an associated prime. In particular a check on the
-open set of nonzero momenta loses no class supported there at
-the boundary. This argument concerns strict symbols. Section 5
-needed a different module since the full local problem includes
-gauge transformations.
-
-\subsection{A finite character calculation}
-
-Use orthogonal highest weights in row notation. The independent
-traceless jets with $j$ extra derivatives have characters
-$[2+j,2]$ and $[1+j,1,1,1]$. Indeed antisymmetrizing a derivative
-with the curvature or form indices gives the Bianchi identity,
-and traces give the free field equations or their derivatives.
-Put
-\[
- H(t)=\sum_{j\geq0}t^{2+j}[2+j,2],\qquad
- F(t)=\sum_{j\geq0}t^{1+j}[1+j,1,1,1].
-\]
-With $V$ the vector representation, take the singlet in
-\[
- [t^8]\ \mathrm{Sym}^h H(t)\,\mathrm{Sym}^f F(t)
- \sum_{\ell=0}^{11}(-t)^\ell\Lambda^\ell V .
-\]
-The symmetric powers act on the whole graded space. For example,
-for two curvatures and four forms only the zeroth exterior power
-can occur. For one curvature and five forms one must remove the
-vector multiplicity at zero extra derivatives. The resulting
-numbers are
-\begin{center}
-\begin{tabular}{crrrrr}
-\toprule
-$n$ & $h=3$ & $h=2$ & $h=1$ & $h=0$ & total\\
-\midrule
-5&30&42&147&72&291\\
-6& &120&237&348&705\\
-7& & &172&260&432\\
-8& & & &147&147\\
-\bottomrule
-\end{tabular}
-\end{center}
-The script \texttt{characters.py} computes Weyl constant terms.
-The first weight of the product before the Weyl measure is at
-most eight and the measure adds at most nine. Thus root of unity
-averages of orders 19, 23 and 29 suffice. The script gives the
-individual exterior-power multiplicities modulo three primes.
-We use the counts to organize the calculation. They do not imply
-that a chosen collection of waves separates all the tensors, or
-that all descents admit strict representatives.
-
-\section{From trees to an action}
-
-We use the quartic normalization of Section 8. Our conventions are
+We use the quartic normalization of \eqref{eq:ratio}. Our conventions are
 $g=\eta+h$, mostly plus, $G=dC$, $\partial\mapsto ip$ with incoming
 covectors, and $[\nabla_a,\nabla_b]v^c=R^c{}_{dab}v^d$. The leading
 form terms are $-G\wedge *G/2-C\wedge G\wedge G/6$. Write
@@ -116,7 +26,7 @@ determinant convention for the delta. The $t_8$ contraction of four
 equal antisymmetric matrices is $24\,{\rm tr}M^4-6({\rm tr}M^2)^2$.
 The earlier analyses of the four-field and $R^3G^2$ terms include
 \cite{PPS,Hyakutake}. For related amplitude constructions see
-\cite{HILW,BG}.
+\cite{HILW}.
 
 The term $F_{4,5}$ contains the covariantized four-field
 interactions involving $G$ and the remaining five-field parents,
@@ -126,6 +36,41 @@ $R^2G^4,RG^5\nabla,G^6\nabla^2$, respectively. The last three
 sets have contents $RG^6,G^7\nabla,G^8$. The notation specifies
 total derivative counts. The tensor contractions and the order of
 derivatives are part of the definition of the coefficients.
+
+\subsection{Counting the interactions}
+
+How many measurements are needed to reconstruct an action? There
+is a useful version of this question for which we need no
+supersymmetry. Fix the characteristic term, and suppose we have
+chosen generally covariant interactions through order $n-1$ in
+fields. Consider a remaining interaction whose leading term is a
+polynomial in linearized curvatures and field strengths and their
+derivatives. We call this a strict vertex. A change of the lower
+interactions changes the question. Even an equation of motion at
+lower order has a tail at higher order.
+
+We count the leading symbols of strict vertices modulo the free
+equations and total momentum. This is related to the counts in
+\cite{Garousi}. Let $h$ be the number of curvature tensors
+and $n-h$ the number of field strengths. The counts at weight
+eight are as follows. We derive them in Appendix~\ref{app:counting}.
+
+\begin{center}
+\begin{tabular}{crrrrr}
+\toprule
+$n$ & $h=3$ & $h=2$ & $h=1$ & $h=0$ & total\\
+\midrule
+5&30&42&147&72&291\\
+6& &120&237&348&705\\
+7& & &172&260&432\\
+8& & & &147&147\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+We use the counts to organize the calculation. They do not imply
+that a chosen collection of waves separates all the tensors, or
+that all descents admit strict representatives.
 
 \subsection{Subtracting the lower interactions}
 
@@ -164,7 +109,7 @@ $d_j$ even if the input amplitudes were exact.
 
 We describe the hypotheses on the right hand side of the matching
 equations. We use massless complex trees on a four-plane, the
-calibrated state map of Section 8, the lower supersymmetric trees
+calibrated state map of Appendix~\ref{app:normalization}, the lower supersymmetric trees
 and their local projections, and regular factorization on both
 branches with no additional poles. One way to construct the pole
 part uses matrices of spinors $L,R$ with $R^tL=0$. Complete the
@@ -187,8 +132,7 @@ therefore kill it, leaving the $\det^4$ representation. This
 explains why one needs a local projection in addition to sewing
 poles. The choice of these projections, the lift of the lower
 interactions and the identification of the targets with the
-physical trees are inputs to our component result. The theorem
-of Section 1 does not by itself certify these inputs.
+physical trees are inputs to our component result. Theorem~\ref{thm:classification} does not by itself certify these inputs.
 
 \subsection{An exact linear system}
 
@@ -213,12 +157,39 @@ one can read off its weights on the selected experiments,
 In particular $d_{122}=-41/43008$, $d_{130}=157/71680$ and
 $d_{146}=11/2240$. These are coordinates in a particular basis.
 
-The ancillary file \texttt{action.py} evaluates (\ref{eq:action})
+\subsection{Reading the couplings}
+\label{sec:tables}
+Consider the first entry of the $R^2G^4$ table. In the units of
+$\mathcal L$ it contributes
+\[
+ -\frac{17}{9216}
+ (R_{abcd}R^{abcd})(G_{efgh}G^{efgh})^2 .
+\]
+The record \texttt{R2G4\_000} in \texttt{action/couplings.jsonl}
+pairs the tensor list \texttt{RRGGGG} with the six index strings
+\[
+ \texttt{abcd},\quad\texttt{abcd},\quad
+ \texttt{efgh},\quad\texttt{efgh},\quad
+ \texttt{ijkl},\quad\texttt{ijkl}.
+\]
+All slots are lower and each repeated letter calls for an inverse
+metric. Thus the two repeated flux contractions are unrestricted
+sums. In particular, no extra factor of $(4!)^{-2}$ appears.
+Derivative indices precede tensor indices, outermost first.
+
+The \href{https://github.com/savsethi/M-theory-eight-derivative-action}{electronic supplement}
+includes exact rational coefficients, a sector index and a
+standalone reader. The index includes zero entries and grouped
+formulas. Its length therefore differs from the count of leading
+symbols. The records with prefixes \texttt{R7}, \texttt{C7} and
+\texttt{G8} give $r_j,z_j,d_j$ in \eqref{eq:action}, respectively.
+
+The file \texttt{ancillary/action.py} evaluates (\ref{eq:action})
 on local jets. The files \texttt{r2g4.json}, \texttt{rg5.json}
 and \texttt{g6fit.json} give the sextic tensors. The last three
 sets of words are in \texttt{free.json} with the solution in
 \texttt{fit.json}, indexed from zero. Equal letters are contracted
-with inverse metrics. For $Z$ the first number selects the field
+with inverse metrics. In \texttt{free.json} the first number for $Z$ selects the field
 carrying the derivative. Contract the indicated leading slots and
 wedge the remaining blocks in order with the derivative last,
 dividing an unrestricted component sum by each residual block

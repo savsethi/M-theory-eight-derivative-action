@@ -2,30 +2,34 @@
 
 Savdeep Sethi · Working draft · 18 December 2026
 
-## Editing the manuscript
+## Editing in Overleaf
 
-Open [paper.tex](paper.tex) as the main document in Overleaf. Use pdfLaTeX with BibTeX. These four files at the project root are sufficient.
+Choose [paper.tex](paper.tex) as the main document and compile with pdfLaTeX and BibTeX. The title and abstract live in that file. The introduction has its own file so it can be edited independently. Add citations to [references.bib](references.bib). When moving edits by hand, compare the changed files with the last imported revision before replacing them.
 
-| File | What to edit |
-| --- | --- |
-| [paper.tex](paper.tex) | Title, abstract, introduction, rigidity argument, normalization and closing material |
-| [reconstruction.tex](reconstruction.tex) | Counting interactions and reconstructing the action from amplitudes |
-| [flux.tex](flux.tex) | Comparison of the actions, parallel flux checks and discussion |
-| [references.bib](references.bib) | BibTeX entries for all sections |
+| Section | Source |
+|---|---|
+| 1. Introduction | [introduction.tex](introduction.tex) |
+| 2. Uniqueness | [uniqueness.tex](uniqueness.tex) |
+| 3. Existence and normalization | [existence.tex](existence.tex) |
+| 4. The bosonic action | [reconstruction.tex](reconstruction.tex) |
+| 5. Scattering amplitudes and flux backgrounds | [flux.tex](flux.tex) |
+| 6. Discussion and Note Added | [discussion.tex](discussion.tex) |
+| Appendices A–C | [Kinematics](kinematics.tex), [locality](locality.tex), [superspace](superspace.tex) |
+| Appendices D–F | [Normalization](normalization.tex), [counting](counting.tex), [comparison](comparison.tex) |
 
-When moving edits by hand, copy only the files you changed. Check the GitHub diff against your last import before replacing a file. If both copies changed, merge the affected passages. Include new citation keys and their BibTeX entries in the same commit. The build regenerates `paper.bbl`.
+Build the paper locally or export the committed sources for Overleaf.
 
-Run the first command to compile locally. The second makes a source ZIP for a new Overleaf project from the current Git commit.
-
-```sh
+~~~sh
 latexmk -pdf -interaction=nonstopmode -halt-on-error paper.tex
-git archive --format=zip -o SSG-002-Overleaf-BibTeX.zip HEAD paper.tex reconstruction.tex flux.tex references.bib
-```
+git archive --format=zip -o SSG-002-Overleaf-BibTeX.zip HEAD '*.tex' references.bib
+~~~
 
-## Companion material
+## Electronic supplement
 
-- [Couplings and conventions](COUPLINGS.md) maps the manuscript notation to the machine-readable data.
-- [Computational guide](Guide.md) gives the dependencies, examples, verification commands and attribution for the comparison data.
-- [Local evaluator](ancillary/action.py) implements the candidate representative. [Analytical checks](supplement/) and [comparison scripts](ancillary/checks/) are separate from the TeX build.
+- [Operator index](action/INDEX.md) and [conventions](action/README.md). Start here to look up a contraction or evaluate the action using only Python.
+- [Couplings](action/couplings.jsonl), [grouped expressions](action/definitions.md) and [schema](action/schema.json). The 1,615 records include grouped expressions and zero coefficients.
+- [Eight-point measurements](amplitudes/README.md). Check the signed sums and the extra kinematic point.
+- [Local field redefinition](comparison/README.md). Appendix F uses the full shift and current, including the differentiated terms.
+- [Computational guide](Guide.md) and [coefficient tables](COUPLINGS.md). These cover the original reconstruction, projection and background calculations.
 
-The initial commit preserves the December 18 draft. Its reconstruction uses stored amplitude inputs. Replaying the coefficient solve does not independently derive those inputs or establish a full nonlinear field redefinition.
+The field redefinition relates the two specified bosonic actions to first order with the surface term displayed in Appendix F. Identifying the representative with the bosonic projection of the supersymmetric invariant still depends on the physical inputs in Section 4.

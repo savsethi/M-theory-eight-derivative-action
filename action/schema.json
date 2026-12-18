@@ -1,0 +1,150 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Eight derivative action 1.0",
+ "type": "object",
+ "additionalProperties": false,
+ "properties": {
+  "version": {
+   "const": "1.0"
+  },
+  "id": {
+   "type": "string",
+   "pattern": "^[A-Za-z0-9]+_[0-9]{3}$"
+  },
+  "sector": {
+   "enum": [
+    "B",
+    "C7",
+    "G5",
+    "G5lift",
+    "G6",
+    "G8",
+    "R2G3",
+    "R2G4",
+    "R3G2",
+    "R7",
+    "RG4",
+    "RG5",
+    "geometry",
+    "quartic"
+   ]
+  },
+  "coefficient": {
+   "type": "string",
+   "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$"
+  },
+  "encoding": {
+   "enum": [
+    "paired",
+    "exterior",
+    "formula"
+   ]
+  },
+  "operator": {}
+ },
+ "required": [
+  "version",
+  "id",
+  "sector",
+  "coefficient",
+  "encoding",
+  "operator"
+ ],
+ "oneOf": [
+  {
+   "properties": {
+    "encoding": {
+     "const": "paired"
+    },
+    "operator": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "slots": {
+       "type": "array",
+       "items": {
+        "type": "string",
+        "pattern": "^[a-z]{4,8}$"
+       }
+      },
+      "tensors": {
+       "type": "string",
+       "pattern": "^[RG]+$"
+      }
+     },
+     "required": [
+      "slots",
+      "tensors"
+     ]
+    }
+   }
+  },
+  {
+   "properties": {
+    "encoding": {
+     "const": "exterior"
+    },
+    "operator": {
+     "type": "object",
+     "additionalProperties": false,
+     "properties": {
+      "blocks": {
+       "type": "array",
+       "items": {
+        "type": "array",
+        "prefixItems": [
+         {
+          "type": "array",
+          "items": {
+           "type": "integer",
+           "minimum": -1
+          }
+         },
+         {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "items": {
+           "type": "array",
+           "items": {
+            "type": "integer",
+            "minimum": 0
+           }
+          }
+         }
+        ],
+        "minItems": 2,
+        "maxItems": 2
+       }
+      },
+      "tensors": {
+       "type": "string",
+       "pattern": "^[RG]+$"
+      }
+     },
+     "required": [
+      "blocks",
+      "tensors"
+     ]
+    }
+   }
+  },
+  {
+   "properties": {
+    "encoding": {
+     "const": "formula"
+    },
+    "operator": {
+     "enum": [
+      "t8t8R4",
+      "L4",
+      "C_wedge_trR4",
+      "C_wedge_trR2_squared",
+      "odd",
+      "four"
+     ]
+    }
+   }
+  }
+ ]
+}

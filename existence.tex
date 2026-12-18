@@ -1,0 +1,275 @@
+\section{Existence and normalization}
+\label{sec:existence}
+To saturate the upper bound it suffices to find one interaction
+which cannot be removed by a local field redefinition. We will
+detect it by integrating the source in the three-form equation
+over a compact eight-cycle. Use the vector-representation
+Pontryagin convention
+\[
+ X_8=(p_1^2-4p_2)/192
+     =[\operatorname{tr}R^4-(\operatorname{tr}R^2)^2/4]
+        /[192(2\pi)^4].
+\]
+The role of the characteristic source in the three-form equation
+and the compact integral were identified in the one-loop analysis
+\cite{DuffLiuMinasian1995,GreenGutperleVanhove1997OneLoop}.
+The new step below is a local Euler-obstruction argument with
+ordinary coordinate-jet redefinitions.
+
+\subsection{Regular leading-shell descent}
+On undeformed CJS superspace put \(W_{12}=G_4X_8\).
+The dimension-zero torsion differential \(\tau\) is the Koszul
+operator for the eleven quadrics \(q_a=\lambda^{\mathsf T}C\Gamma_a\lambda\)
+of the commuting spinor \(\lambda\). Their ideal is prime of height
+nine. The projective support is irreducible and reduced, and the
+quotient has depth \(32-9=23\) at the cone point by the resolution
+in \cite[Corollaries 4 and 10 and Appendix A]{Movshev2011}.
+Independently, in graded reverse lexicographic order with the
+vacuum variable last, all 119 leading monomials of the rational
+Gr\"obner basis avoid that variable (take null pairs of quadrics
+and make each monic). Multiplying a nonzero normal form by it
+therefore preserves normal form and cannot kill it. Reducedness
+off the vertex now excludes any nilpotent, since a module supported
+at the vertex is killed elementwise by powers of that variable.
+Thus no embedded nilpotent at the cone vertex affects the
+Nullstellensatz. The polynomial ring is Cohen--Macaulay,
+so the grade equals nine. Koszul self-duality and the first
+nonvanishing cohomological degree (the grade) bound homology by
+$11-9=2$. Thus \(H_\tau^{p,q}=0\)
+for even-leg degree \(p\ge3\).
+
+For the bottom curvature use the orientation and odd torsion
+of \cite[App.~E, Eq.~(E.1)]{SoueresTsimpis2017},
+\[
+ {\cal R}_{ab}(\lambda,G)=\frac{i}{6}
+ \left[(\lambda^{\mathsf T}C\Gamma^{cd}\lambda)G_{cdab}
+      +\frac{1}{24}
+       (\lambda^{\mathsf T}C\Gamma_{ab}{}^{cdef}\lambda)G_{cdef}\right].
+\]
+The accompanying exact Clifford calculation takes the spinor
+\(\lambda_0=|00000\rangle+|11100\rangle\) in a five-digit
+Pauli realization. There \(q=0\), the Jacobian of \(q\) has
+rank nine and the \(\operatorname{Spin}(11,\mathbb C)\) orbit tangent
+has rank 23. Hence its orbit is open in the cone. The exact map from
+330 independent flux components to the skew curvature at \(\lambda_0\)
+has rank 29. On that full image, expanding the two quartics gives
+\(4\operatorname{tr}{\cal R}^4-(\operatorname{tr}{\cal R}^2)^2=0\)
+coefficient by coefficient. The checker forms the image by exact
+column reduction before expanding, with 224 nonzero monomials in the
+first trace. Equivariance and primality give \(X_{0,8}=\tau H_{1,6}\).
+Here the coefficients are polynomials in independent flux variables,
+so the ideal test applies to each coefficient. It uses all independent
+flux directions in the rank-29 image.
+
+Since \(G_{0,4}=G_{1,3}=0\) and \(\tau G_{2,2}=0\), the first
+primitive in the conditional recursion of
+\cite[Sec.~4.2]{SoueresTsimpis2017} is \(K_{3,8}=G_{2,2}H_{1,6}\). If \(K_{\le p}\) has
+removed all residuals below even degree \(p\), closure of \(W\)
+gives \(\tau (W-dK_{\le p})_{p,12-p}=0\). For \(3\le p\le10\)
+take its algebraic \(\tau\)-preimage as \(K_{p+1,10-p}\).
+At \(p=11\) the corresponding image is zero, since the preimage
+would have negative odd degree. This proves \(dK_{11}=W\).
+The preimages can be chosen by constant finite-dimensional
+equivariant right inverses on the image of \(\tau\). Inverting
+\(\tau\tau^\dagger\) on its image with a compact Fischer metric
+gives such an inverse, and averaging with the real structure
+restores the real convention. These operations involve no inverse
+spacetime derivative.
+
+To use this closed form we need it on the stationary surface of
+the ordinary component theory. Inferring component equations
+from superspace constraints would only give one direction of this
+correspondence. In Appendix~\ref{app:superspace} we construct the
+superforms from the undeformed component gauge algebra, retaining
+the gravitino equation. A local supersymmetry variation of the
+body is induced by a superdiffeomorphism with compensating
+Lorentz and potential gauge transformations.
+
+Consequently \(C_3X_8-K_{11}\) is closed on the leading shell before
+pullback, and Cartan's formula gives a body supersymmetry variation
+which is a divergence there. The body extends to regular local jets
+by using its tensorial component expressions with the ordinary fields.
+The tensorial contribution depends on \(C_3\) through \(G_4\)
+and its derivatives. The antifield-zero isomorphism
+\cite[Theorem 6.1]{BarnichBrandtHenneaux1995I}, with the
+formal field filtration, gives a local first-order master cocycle.
+Indeed acting with $s_0$ on the trial action gives a divergence
+plus an Euler term times a ghost. Add the antifield-linear primitive
+of that Euler term with opposite sign. At every subsequent stage
+nilpotence makes the first residual a relative Koszul--Tate cycle
+of positive pure ghost number, removed by the ghost homotopy of Section~\ref{sec:removal}.
+Terms from the open algebra are included in $s_0$ throughout.
+Here the leading superspace constraints are used as differential
+identities in the CJS Euler quotient, including their spinor
+derivatives. The coefficient modules are vector spaces over the
+ground field for the algebraic torsion complex. The construction
+uses undeformed superspace. The corrected
+field-strength and torsion constraints constitute a different problem.
+
+\subsection{Euler obstruction in the ordinary local quotient}
+\label{sec:Euler-obstruction}
+Consider any regular local action with bosonic part
+\(I=\beta\int C_3X_8+\int L_{\mathrm{inv}}(g,G,\nabla G,\ldots)\)
+of weight eight, where \(L_{\mathrm{inv}}\) is tensorial and
+\(\beta\ne0\). At \(C_3=\psi=0\) on a Ricci-flat metric \(g\), its
+\(C_3\) Euler coefficient is \(\beta X_8+dM_7\). Here \(M_7\)
+is the tensorial field-strength Euler coefficient of
+\(L_{\mathrm{inv}}\). The sign follows by integrating
+\(d\delta C_3\wedge M_7\) by parts. If \(I=\int E_iQ^i\) modulo a
+divergence, differentiate this equality with respect to \(C_3\)
+on that background. The terms from varying \(Q^i\) multiply
+vanishing Euler equations. The mixed metric--form and
+gravitino--form Hessians vanish there, since the stress tensor
+starts with \(G^2\) and the fermion terms are at least quadratic
+in fermions. The form Hessian is \(-d*_gd\), self-adjoint in the
+form action pairing. Consequently the ordinary finite-jet
+assignment \(F=-dQ^C[g,0,0]\), of weight seven, satisfies
+\begin{equation}
+ dF=0,\qquad d(*_gF)=\beta X_8(g)+dM_7(g).
+ \label{eq:both-maxwell}
+\end{equation}
+
+Although the putative \(Q^C\) can depend on coordinate jets,
+\eqref{eq:both-maxwell} forces covariance of \(F\) on the
+Ricci-flat shell. Let \(g(t)=\eta+O(t)\) be a formal Ricci-flat
+metric. For arbitrary vector field \(\xi\), take the
+infinitesimal pullback by \(t\xi\) and subtract the corresponding
+Lie derivative from the variation of \eqref{eq:both-maxwell}.
+Naturality of the source and the metric Hodge star gives
+\(dU=d(*_g U)=0\) for
+\(U=DF_g[\mathcal L_{t\xi}g]-\mathcal L_{t\xi}F\).
+The defect \(U/t=L_g(\xi)\) is a finite-order linear differential
+operator on arbitrary \(\xi\). Thus
+\((d\delta_g+\delta_gd)L_g=0\) as an operator. The scalar
+principal symbol of the Hodge wave operator is
+\(\pm g^{-1}(p,p)\). It is a nonzerodivisor in the polynomial
+symbol ring over \(\mathbb R[[t]]\) at each point. Comparing top
+symbols and descending the order yields \(L_g=0\). To integrate
+this result for a formal map \(f_t=\mathrm{id}+O(t)\), follow
+the pullbacks along \(\mathrm{id}+u(f_t-\mathrm{id})\),
+\(0\le u\le1\). The infinitesimal generator is \(O(t)\) along
+this path, so the inverse-pulled-back \(F\) is constant coefficientwise.
+Background Poincar\'e equivariance covers coordinate changes starting
+at a Poincar\'e isometry.
+
+For a smooth Ricci-flat \(g\), take oriented, time-oriented coordinates
+\(x\) normalized by \(g(0)=\eta\) at a point. Define
+\(F^{\mathrm{aff}}(g)(0)\) by the finite evaluation of \(F\)
+with zero undifferentiated perturbation. Every surviving
+metric factor has a positive derivative and the total weight
+is seven. The Taylor series of \(g_t(x)=g(tx)\) is
+formal Ricci-flat because \(g_t=t^{-2}D_t^*g\), with
+\(D_t(x)=tx\). Every positive jet of order \(k\) supplies \(t^k\),
+so \(F(g_t)(0)=t^7 F^{\mathrm{aff}}(g)(0)\).
+Between two normalized charts \(y=f(x)\) the scaled change is
+\(f_t(x)=f(tx)/t\), with Lorentz zeroth term and
+\(Df_t(0)=Df(0)\). Apply formal covariance and compare order
+seven. This proves that the finite evaluations form a smooth
+global four-form.
+
+For the derivative identity at the center of a fixed normalized
+chart, choose at each nearby \(z\) an affine frame normalization
+of \(g_t(z)\) starting at a translation. Its linear part
+can be chosen formally by the square root near the identity,
+or as the Taylor series of a smooth orthonormal normalization.
+Covariance then identifies \(F(g_t)(z)\) with
+\(F^{\mathrm{aff}}(g_t)(z)=t^7F^{\mathrm{aff}}(g)(tz)\) in the
+fixed basis. This identity holds coefficientwise as a function
+of \(z\). The star uses \(g(tz)\) and an exterior derivative
+adds one power of \(t\). Taking order eight in
+\eqref{eq:both-maxwell} gives
+\begin{equation}
+ \beta X_8(g)=d\left(*_g F^{\mathrm{aff}}(g)-M_7(g)\right)
+ \label{eq:natural-primitive}
+\end{equation}
+on every such metric. The argument uses finite jets of the smooth
+metric and needs no convergence of the field expansion.
+
+On \(\mathbb R^{1,2}\times K3\times K3\) with Ricci-flat product
+metric \cite{Yau1978}, the normalized four-classes \(a,b\) of
+the factors obey \(p_1=-48(a+b)\), \(p_2=2304ab\) and
+\(a^2=b^2=0\). Therefore \(\int X_8=-24\) on the compact
+eight-cycle with its complex orientation
+\cite{DuffLiuMinasian1995,SethiVafaWitten1996}.
+Equation \eqref{eq:natural-primitive} would give zero by Stokes'
+theorem. The product tests a universal consequence of an ordinary
+local Euler identity. A corrected zero-flux global product is
+unnecessary. A coordinate Chern--Simons seven-form can solve
+a single exterior derivative equation and does not supply the
+simultaneous equations \eqref{eq:both-maxwell}.
+
+The Weil action supplies this tensorial contribution with
+\(\beta\ne0\), so its master class is nonzero. Injectivity and
+weight-eight on-shell rigidity now give
+\(H^{0,11}_{\mathrm{loc}}(s_0\mid d)|_{w=8}\cong\mathbb R\)
+in the formal ordinary domain. A zero four-graviton seed would
+make the first unmatched tree insertion a forbidden homogeneous
+contact. This proves the theorem.
+
+\subsection{Relative normalization}
+\label{sec:normalization}
+Normalize the four-graviton amplitude on a four-plane by
+$b_4\langle12\rangle^4[34]^4$ and write $c$ for the coefficient
+of $t_8t_8R^4$. The amplitude with one potential and four gravitons
+measures the characteristic term directly. Its relative sign is
+sensitive both to the orientation and to the sign of the cubic
+three-form interaction. In the conventions of
+Appendix~\ref{app:normalization} we obtain
+\begin{equation}
+ b_4=96c=-\frac{\beta}{768(2\pi)^4}.
+ \label{eq:ratio}
+\end{equation}
+This fixes one ratio. An absolute normalization must be supplied
+by a physical measurement or by matching to M-theory.
+
+\subsection{Is there a second invariant?}
+
+The Noether calculation of Hyakutake \cite[Sec.~4]{Hyakutake}
+fixes a relative combination of $R^4$ and the three-form coupling
+by considering a restricted set of variations through first order
+in the flux. The restriction on differentiated flux variations is
+important in extending this calculation.
+The four-point uplift and the conditional superspace classification
+already have substantial precedents. In particular the argument of
+\cite[Secs.~5--6]{HoweTsimpis2003} makes field-order and cohomology
+assumptions. The check of \cite[Secs.~4.2 and 5]{SoueresTsimpis2017}
+leaves the $(03002)$ channel. Testing the entire quartic in the
+flux bypasses a channel-by-channel decomposition. The recent
+type II calculation \cite[Sec.~2.1]{HILW} gives tree-level
+bosonic component data from nonzero winding. Its loop order
+and sector differ from those of the local eleven-dimensional
+anomaly coupling.
+
+The spinorial analysis of \cite{HoweTsimpis2003} and the action
+principle in \cite[Sec.~4]{SoueresTsimpis2017} motivate distinct
+questions about superspace constraints and action classes.
+A candidate involving corrected superfields need not itself
+supply a regular composite in the ordinary leading fields.
+For clarity, the additional candidate of
+\cite[Eq.~(4.15) of v2]{SoueresTsimpis2017} involves
+\[
+ G_4^{(1)}\wedge
+ \left(\tfrac12 G_4^{(0)}\wedge C_3^{(0)}+G_7^{(0)}\right),
+\]
+where the superscript counts orders in the correction.
+If the corrected fields are regular local composites of the
+leading ones, the displayed leading strengths vanish in its
+bosonic pullback on a pure metric background.
+For any such insertion with no pure metric term, keep all
+internal edges carrying either forms or fermions in a putative
+pure-graviton tree. Every incident ordinary vertex has degree at
+least two in that subgraph, including the mixed Pauli vertex.
+Only the insertion could be a leaf. A nonempty forest needs
+at least two leaves.
+Such a representative, if weakly invariant and with
+zero pure metric restriction, has zero class here. This argument
+does not rule out corrections defined only on a different shell.
+
+The anomaly expression in Eq.~(4.9) of the same preprint is
+different. It contains an explicit $C_3\wedge X_8$. With nonzero
+coefficient and a regular tensorial remainder, the period test
+of Section~\ref{sec:Euler-obstruction} obstructs triviality. If it also had a vanishing pure
+metric restriction and were weakly invariant, the preceding tree
+argument would imply triviality. These conditions cannot all hold
+in the ordinary local complex. A correction defined only on a
+different shell would require a separate analysis.

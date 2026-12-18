@@ -1,0 +1,73 @@
+\section{Counting the leading bosonic vertices}
+\label{app:counting}
+The alternating sum used to count strict vertices in
+Section~\ref{sec:action} requires exactness of the momentum
+complex. We give the argument here.
+
+\subsection{The momentum ideal}
+
+Complexify, and use separate momentum variables for each leg.
+Let $N$ be the external tensor product of the modules of linear
+gauge invariant observables modulo equations of motion. For one
+leg these are the kernels of the transposed gauge maps modulo
+the images of the Euler symbols. At a nonzero null momentum these
+modules are free over the cone, by Appendix~\ref{app:locality}. At the vertex of the
+cone their projective dimensions over the ambient polynomial
+ring are bounded by 9 for a graviton and 7 for a form. To see the
+bounds, before dividing by Euler images the form kernel is the
+fourth syzygy of the residue field in the Koszul resolution.
+The metric kernel is the second syzygy of the cokernel of
+$h_{ab}\mapsto p^a h_{ab}$. The Euler images have resolutions of
+lengths three and one respectively, from the gauge complexes.
+Taking cokernels gives the asserted bounds.
+
+Write $h,f$ for the numbers of gravitons and forms. For $n=h+f\geq4$
+and $2h+4f>11$ the eleven components of total momentum are a
+regular sequence on $N$. Here is a way to check both regularity and
+the absence of torsion supported at a soft leg after the quotient.
+At a prime above the momentum ideal on the support, let $a$ legs be
+zero and $b$ be nonzero. For $b\geq3$ the height is at least
+$11a+b+11$. Indeed after eliminating a momentum the last null
+condition is a nonzero equation on a product of irreducible cones.
+For $b=2$ the bound is $11a+b+10$, since the two cones then give
+the same condition. A single nonzero leg is impossible.
+Subtract from these heights at most $b$ for the hard legs and
+$9h_s+7f_s$ for the soft legs, with $h_s+f_s=a$, using the
+localized tensor product resolution. This gives depth at least
+eleven, strictly greater if $a>0$. At the origin the bound is
+$2h+4f$. The grade criterion for Koszul exactness now gives the
+claim. After quotienting, positive depth at every soft prime
+excludes such an associated prime. In particular a check on the
+open set of nonzero momenta loses no class supported there at
+the boundary. This argument concerns strict symbols. Appendix~\ref{app:locality}
+needed a different module since the full local problem includes
+gauge transformations.
+
+\subsection{A finite character calculation}
+
+Use orthogonal highest weights in row notation. The independent
+traceless jets with $j$ extra derivatives have characters
+$[2+j,2]$ and $[1+j,1,1,1]$. Indeed antisymmetrizing a derivative
+with the curvature or form indices gives the Bianchi identity,
+and traces give the free field equations or their derivatives.
+Put
+\[
+ H(t)=\sum_{j\geq0}t^{2+j}[2+j,2],\qquad
+ F(t)=\sum_{j\geq0}t^{1+j}[1+j,1,1,1].
+\]
+With $V$ the vector representation, take the singlet in
+\[
+ [t^8]\ \mathrm{Sym}^h H(t)\,\mathrm{Sym}^f F(t)
+ \sum_{\ell=0}^{11}(-t)^\ell\Lambda^\ell V .
+\]
+The symmetric powers act on the whole graded space. For example,
+for two curvatures and four forms only the zeroth exterior power
+can occur. For one curvature and five forms one must remove the
+vector multiplicity at zero extra derivatives. This gives the
+entries in the table in Section~\ref{sec:action}.
+
+The script \texttt{characters.py} computes Weyl constant terms.
+The first weight of the product before the Weyl measure is at
+most eight and the measure adds at most nine. Thus root of unity
+averages of orders 19, 23 and 29 suffice. The script gives the
+individual exterior-power multiplicities modulo three primes.

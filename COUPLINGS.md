@@ -2,6 +2,8 @@
 
 The equation labelled `eq:action` in [reconstruction.tex](reconstruction.tex) defines the representative. The [Python evaluator](ancillary/action.py) includes the four- and five-field parents as well as the six families tabulated here. Use [the guide](Guide.md) for the inputs to the evaluator and for the comparison data.
 
+For a direct lookup use the [operator index](action/INDEX.md) and [standalone reader](action/README.md). The tables below are the underlying reconstruction inputs.
+
 ## Reading the tables
 
 | Field content | Manuscript | Entries | Contractions and exact multipliers |
