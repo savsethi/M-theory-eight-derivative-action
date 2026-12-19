@@ -129,3 +129,101 @@ formula (6.17) in that reference differs in sign. Changing the
 sign of $C_3$ alone also reverses the ordinary Chern--Simons term.
 This is a relative physical calibration, independent
 of a direct evaluation of the tensorial top component.
+
+\subsection{Four gravitons and several scalars}
+\label{app:scalar}
+
+We explain the choice of the five columns in \eqref{eq:simultaneous}.
+Let $M$ be the internal metric, $V=\sqrt{\det M}$ and set $V=1$
+at the origin. At constant moduli the factor multiplying the
+four-dimensional curvature interaction is $f=V^3$, as we saw
+above. For several soft scalars it matters how we differentiate
+this function. A straight line in the components of the internal
+metric and the three-form need not be a geodesic of the scalar
+metric.
+
+A convenient experiment uses $m$ copies of the same complex
+scalar $x$, a decomposable four-form in the eight flavor indices.
+Its invariant pairing with itself vanishes since $x\wedge x=0$.
+In normal coordinates there is no ordinary cubic scalar
+interaction. An ordinary graviton coupled to two of these
+scalars gives zero by the pairing, and attachment of a soft
+scalar to a hard graviton vanishes by the argument above.
+With the regular soft limit of the pole-subtracted amplitude,
+the coefficient of $\langle12\rangle^4[34]^4$ is therefore
+the $m$th derivative of $f$ along the geodesic with tangent $x$.
+There is no $1/m!$ for labelled particles.
+
+Why does this restricted experiment suffice? The powers
+$x^{\otimes m}$ span the irreducible representation of
+$SL(8)$ with Young diagram $(m,m,m,m)$. Indeed, the orbit
+contains a highest weight vector and spans an invariant
+subspace. We only need the restriction of the local scalar
+tensor to this representation. It has two $\mathrm{Spin}(7)$
+singlets for $m=3$ and three for $m=4$. For example, take the
+eight weights $(\pm1,\pm1,\pm1)$ of the spinor in doubled
+weight coordinates and denote their elementary characters
+by $e_k$. The character is $\det(e_{4-i+j})_{1\leq i,j\leq m}$.
+Multiplying by $\prod_{\gamma>0}(1-e^{-\gamma})$ for the
+positive roots of $\mathrm{Spin}(7)$ and taking the constant
+term gives these multiplicities.
+
+Write $\Omega(x)$ for contraction with the integral Cayley
+form, normalized to have squared length 14, and put
+$N(x)=\sum_{i<j<k<l}x_{ijkl}^2$, with no complex conjugation.
+Here $N$ is the bilinear norm in the chosen frame, distinct
+from the wedge pairing. On the decomposable family
+$x=a e^{0123}+b e^{0124}$ choose the orientation so that
+$\Omega(x)=a$. Then $N(x)=a^2+b^2$. The two cubics
+$\Omega^3,\Omega N$ and the three quartics
+$\Omega^4,\Omega^2 N,N^2$ are separately independent even on
+this family. This allows us to determine all five coefficients
+by a two-parameter calculation.
+
+To evaluate $V$ along the geodesic, use the seven momentum
+columns of the 56-bein \cite[Eq.~(4.4)]{GodazgarEtAl2014}.
+Their Gram matrix, normalized to the identity at the origin,
+is $K=V^{-1}M^{-1}$. Hence $\det K=V^{-9}$ and
+$f=(\det K)^{-1/3}$. Here are some details of the calculation
+in the exterior basis. Let $\Gamma$ be the $28\times7$ matrix
+whose columns are the upper triangles of the seven octonionic
+Clifford matrices, so that $\Gamma^t\Gamma=4\,{\bf 1}$.
+Put $A(x)_{ij,kl}=x_{ijkl}$ on ascending pairs. In the
+orientation with negative top exterior state the tangent and
+momentum columns are represented by
+\[
+ P_x=\begin{pmatrix}0&A(x)\\-A(*x)&0\end{pmatrix},
+ \qquad W=\begin{pmatrix}\Gamma\\\Gamma\end{pmatrix},\qquad
+ K(t)=\tfrac18 W^t\exp(-\sqrt2\,tP_x)W .
+\]
+The star here acts in the eight flavor directions.
+The coefficient in the exponential is fixed by the breathing
+mode. For the unit Cayley direction $x=\Omega/\sqrt{14}$,
+$*\Omega=-\Omega$ and $A(\Omega)\Gamma=3\Gamma$, giving
+$f'(0)=\sqrt7$ as required.
+
+For decomposable $x$, $A(x)A(*x)=A(*x)A(x)=0$, as one sees
+by choosing a frame adapted to the four-plane and then
+continuing polynomially. The exponential terminates at first
+order. For our two-parameter family, $K(t)$ consists, up to
+changes of orthonormal basis, of one unit entry and three
+copies of the matrix
+\[
+ \begin{pmatrix}
+ 1-at/\sqrt2 & bt/(2\sqrt2)\\
+ bt/(2\sqrt2)&1
+ \end{pmatrix}.
+\]
+Taking the determinant and differentiating gives
+\begin{align*}
+ f(t)&=\big(1-at/\sqrt2-b^2t^2/8\big)^{-1},\\
+ f'''(0)&=\frac{3\sqrt2}{4}(\Omega^3+\Omega N),\\
+ f''''(0)&=\frac{15\Omega^4+30\Omega^2N+3N^2}{8}.
+\end{align*}
+For the first two columns of $T$ we use a pure $\Omega^3$
+variation and the complete cubic just displayed. For the last
+three we use the three terms of the quartic, in order and with
+their numerical factors included. Thus the first zero in
+$\alpha$ means that no additional pure cubic is needed.
+The file \texttt{scalars.py} in the electronic supplement gives
+the matrices and the character calculation.

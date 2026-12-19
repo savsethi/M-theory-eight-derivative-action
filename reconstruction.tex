@@ -136,9 +136,10 @@ down the \emph{sum} of the two momenta. Both effects contribute
 to an experiment designed to measure $G^8$.
 
 \subsection{The amplitude input}
+\label{sec:amplitude-input}
 
-We now turn to the other half of the problem. What is the
-amplitude that the action must reproduce? We use massless
+We next construct the amplitudes which the action must reproduce.
+We use massless
 complex trees on a four-plane with the state normalization of
 Appendix~\ref{app:normalization}. At a simple pole the residue
 of the correction is a sum over physical intermediate states,
@@ -185,25 +186,37 @@ only the $\det^4$ representation remains. The argument assumes
 a regular rescaled limit and applies to the full difference
 after the poles have been matched.
 
-At seven points the degree-24 amplitude is fixed
-by the residues under these hypotheses. At degree 28 there can
-also be a local term. The corresponding degree at eight points
-is 32. To fix this term we need additional information, which we
-obtain from amplitudes with four gravitons and the remaining
-particles scalars. This step uses the identification of the
-scalar states and the soft limit of the lower amplitudes.
-We take the lower supersymmetric amplitudes, including their
-local terms, as inputs. Theorem~\ref{thm:classification} fixes
-the dimension of the space of deformations. It does not evaluate
-these amplitudes.
+At seven points the degree-24 amplitude is therefore fixed
+by its residues. At degree 28 there can also be a local term.
+The corresponding degree at eight points is 32. In either case
+we can measure the local term by taking four particles to be
+gravitons and the others to be scalars of the theory reduced
+on a seven-torus. In this experiment the two negative and two
+positive helicity gravitons already use all eight powers of
+momentum. After subtracting the poles, the answer is proportional
+to $\langle12\rangle^4[34]^4$. The coefficient can be read off
+by taking the scalar momenta to zero.
+
+To do this we need the identification of the scalar states and
+the soft limits of the lower amplitudes. We use the lower
+supersymmetric amplitudes through six points, including their
+local terms, as inputs. In Appendix~\ref{app:scalar} we give the
+prediction for the two cubic and three quartic scalar structures
+that occur at the next two orders. There is an interesting test
+of this prescription. We can leave all five coefficients free
+and ask whether the existence of an eleven-dimensional action
+fixes them.
 
 \subsection{An exact linear system}
+\label{sec:system}
 
-Collect the predicted amplitudes in a vector $Y$. Let $B$ denote
-the contribution of the chosen interactions through six factors,
-including their entire nonlinear completion in our choice of fields.
-The last two rows of the table lead to a triangular system,
-\[
+Collect the amplitudes in a vector $Y$. Let $B$ denote the
+contribution of the interactions through six factors, evaluated
+on the ordinary solution as described above. The split between $B$ and the remaining terms depends
+on the choice of fields. Put
+$c=(r,z,d)^t$ in the notation of \eqref{eq:action}. For external
+particles $hC^6$, $C^7$ and $C^8$ we have
+\begin{equation}
  \begin{pmatrix}
  Y_{hC^6}-B_{hC^6}\\
  Y_{C^7}-B_{C^7}\\
@@ -216,48 +229,83 @@ The last two rows of the table lead to a triangular system,
  M_r&M_z&X
  \end{pmatrix}
  \begin{pmatrix}r\\ z\\ d\end{pmatrix}.
-\]
-The subscripts specify external particles. At seven points
-$RG^6$ requires a graviton while $G^7\nabla$ requires seven
-three-forms. This explains the zeros in the first two rows.
-The two ways of inserting a pair of waves described above give
-$M_r$ and $M_z$. Write $L=\mathrm{diag}(E,O)$, $M=(M_r,M_z)$
-and $u=(r,z)^t$ for the combined seven-point coefficients.
+ \label{eq:triangular}
+\end{equation}
+At seven points $RG^6$ requires a graviton while $G^7\nabla$
+requires seven three-forms. The two ways of inserting a pair
+of waves in these vertices give $M_r$ and $M_z$. In particular,
+changing the seven-point coefficients changes what we would
+infer for $G^8$ from exactly the same eight-particle amplitude.
 
-On the square selections specified
-in the ancillary data, the determinants of $E,O,X$ are respectively
-$349634,511444,7311$ modulo $1000003$, with invertible denominators.
-These nonzero minors have sizes $172$, $260$ and $147$.
-They saturate the corresponding counts. In particular the
-four-plane measurements suffice to distinguish all $579$
-coefficients with the lower action held fixed.
-Exact substitution in all 469 seven-point and 187 eight-point
-equations gives equality of the coefficient and augmented
-ranks, both 579. Thirteen further equations check the result.
+Write $H$ for the matrix in \eqref{eq:triangular}. To separate
+the scalar input, write $Y=P+T\alpha$, where $P$ includes the
+pole terms and the contributions fixed by the lower amplitudes.
+The five columns of $T$ are the changes of the amplitude obtained
+by varying the five scalar coefficients. These are coefficients
+in the reduced amplitudes. There are no extra operators in
+\eqref{eq:action}. For example, sewing a degree-28 local term
+at seven points to an ordinary three-point amplitude gives
+degree $28+8-8$ or $28+16-8$. Neither contributes to the degrees
+16 and 32 used for the eight-point measurements in
+\eqref{eq:triangular}. The seven-point coefficients still enter
+the last row through $M_r$ and $M_z$.
 
-This test of consistency has a limitation. Hold $u$ fixed and
-vary one eight-point input. How often can the change be absorbed
-entirely in $d$? Let $X_*$ be the selected square minor and
-$X_{\rm all}$ the full $187\times147$ matrix. In
-$X_{\rm all}X_*^{-1}$ the selected rows form the identity.
-If column $j$ has no other nonzero entry, changing $d$ by
-$X_*^{-1}e_j$ changes just one measured value by one unit.
-Conversely any such change must be of this form. There are
-119 such columns. For the measurement labelled \texttt{probe4},
-a change of one unit shifts 130 coefficients while leaving all
-186 other values unchanged. Thus even an exact fit need not
-expose a wrong target or a missing lower contribution. The calculation
-is given in \texttt{ancillary/checks/separation.py}, together with the
-six-point rank calculation.
+Our equations now take the form
+\begin{equation}
+ Hc-T\alpha=b,\qquad b=P-B .
+ \label{eq:simultaneous}
+\end{equation}
+We first choose 172, 260 and 147 measurements, respectively, of
+the three types in \eqref{eq:triangular}. Denote this selection by a
+subscript 0. In the order given in the electronic supplement the
+determinants of $E_0,O_0,X_0$ are $711700,488559,791229$ modulo
+$1000003$. All denominators are invertible at this prime. The
+three ranks saturate the corresponding counts in the table.
+For these strict vertices the restriction of the momenta to a
+four-plane therefore loses no information.
 
-For any linear measurement $f_u u+f_d d$
-one can read off its weights on the selected experiments,
+For any $\alpha$ these measurements give
+$c=H_0^{-1}(b_0+T_0\alpha)$. Take five more measurements,
+denoted by a subscript 1. Eliminating the eleven-dimensional
+couplings gives just five equations,
+\begin{equation}
+ (T_1-H_1H_0^{-1}T_0)\alpha=H_1H_0^{-1}b_0-b_1 .
+ \label{eq:five}
+\end{equation}
+The determinant on the left is $250013$ modulo the same prime.
+Solving over the rationals gives
 \[
- w_8=f_d X_*^{-1},\qquad w_7=(f_u-w_8 M_*)L_*^{-1}.
+ \alpha=(0,1,1,1,1)^t
 \]
-Here the stars restrict each matrix to the selected rows.
-In particular $d_{122}=-41/43008$, $d_{130}=157/71680$ and
-$d_{146}=11/2240$. These are coordinates in a particular basis.
+in the basis of Appendix~\ref{app:scalar}. In particular, the
+relative coefficients obtained by differentiating the
+four-graviton coupling are recovered from the requirement
+that the amplitudes come from a common action.
+
+This calculation determines all $579$ entries of $c$. For
+example, $d_{122}=-41/43008$, $d_{130}=157/71680$ and
+$d_{146}=11/2240$. We evaluated the lower interactions for
+each of the $470$ seven-particle and $188$ eight-particle
+configurations. The $74$ equations left out of the solution
+are satisfied exactly. They include $26$ amplitudes with one
+graviton and seven three-forms and eight with two gravitons
+and six three-forms. In both cases the direct $G^8$ vertex
+is absent. These measurements test the lower interactions
+and the way the seven-field vertices enter at the next order.
+
+There is a limitation to this check which is easy to miss.
+Suppose we made an error in just one eight-particle amplitude
+used in the solution. Let $e_j$ select its row in $X_0$. A unit
+error can be absorbed by the change
+\[
+             \delta d=X_0^{-1}e_j
+\]
+if the other measurements annihilate this vector. For one of
+our configurations, called \texttt{probe4} in the data, this
+happens for every other measurement, including all 74 tests.
+Yet $130$ of the $147$ coefficients of $G^8$ change. This
+observation suggests how to choose a much more sensitive
+experiment. We describe it in Section~\ref{sec:experiment}.
 
 \subsection{Reading the couplings}
 \label{sec:tables}
@@ -296,7 +344,8 @@ carrying the derivative. Contract the indicated leading slots and
 wedge the remaining blocks in order with the derivative last,
 dividing an unrestricted component sum by each residual block
 factorial. The evaluator includes the characteristic coupling
-once. The supplied linear replay begins with stored responses
-and targets. Its purpose is to separate the algebraic determination
-of the coefficients in this choice of variables from the physical
-question of computing those targets.
+once. The program \texttt{solve.py} in the directory
+\texttt{amplitudes/reconstruction} solves \eqref{eq:simultaneous}
+from tabulated responses and amplitudes. The program
+\texttt{scattering.py} computes the amplitude in
+Section~\ref{sec:experiment} without using these tables.

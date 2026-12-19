@@ -123,8 +123,31 @@ can occur. For one curvature and five forms one must remove the
 vector multiplicity at zero extra derivatives. This gives the
 entries in the table in Section~\ref{sec:action}.
 
-The script \texttt{characters.py} computes Weyl constant terms.
-The first weight of the product before the Weyl measure is at
-most eight and the measure adds at most nine. Thus root of unity
-averages of orders 19, 23 and 29 suffice. The script gives the
-individual exterior-power multiplicities modulo three primes.
+When $2h+f=8$ there are no derivatives left to distribute.
+A current built from the same linearized curvatures and field
+strengths would have to have weight seven. In this case one
+can count the strict polynomials directly, without using the
+resolution of the momentum ideal. Writing $W$ for the Weyl
+character above, we find
+\[
+ \begin{array}{c|rrrrr}
+ (h,f)&(4,0)&(3,2)&(2,4)&(1,6)&(0,8)\\ \hline
+ \dim\left(\mathrm{Sym}^h W\otimes
+ \mathrm{Sym}^f(\Lambda^4 V)\right)^{SO(11)}
+ &7&30&120&172&147 .
+ \end{array}
+\]
+The first entry illustrates the distinction between this count
+and the number of measurements. The quartic Lovelock density
+is among the seven polynomials. Its four-graviton vertex
+vanishes on conserved waves. Its first nonzero scattering
+contribution must be included at the next order.
+
+The scripts \texttt{characters.py} and \texttt{minweight.py}
+compute Weyl constant terms. The largest exponent in any one
+torus variable before the Weyl measure is at most eight and
+the measure adds at most nine. Thus root of unity averages of
+orders 19, 23 and 29 suffice. For the five entries displayed
+above, the product of the three primes used in the calculation
+exceeds even the dimensions of the full tensor spaces before
+taking singlets.

@@ -2,38 +2,121 @@
 \label{sec:checks}
 \subsection{Eight external three-forms}
 
-Consider a measurement with eight external particles and no
-external graviton. Even if the term we want to measure is
-algebraic in $G$, the lower-point interactions involving
-derivatives of $G$ contribute through exchange diagrams.
-There is a useful test of the sensitivity to these contributions.
-Hold the lower vertices and seven-point data fixed. Removing
-the eleven measurements labelled \texttt{s0} through \texttt{s10}
-leaves rank 136 on the 147 octic coefficients. The extra tests
-raise the rank to 139. The missing information depends on which
-external states we use.
+\label{sec:experiment}
 
-For a direct check we use momenta on a four-plane. In the
-degree-32 sector of the eight-point superamplitude the pole
-terms leave the possible $\det^4$ contribution described in
-Section~\ref{sec:action}. We determine its coefficient from the
-volume dependence of the reduced metric coupling. This uses the
-normalization of the scalar states and the lower-point amplitudes.
-To test a kinematic point outside the fit, take the spinors of
-\texttt{s10} and add $5(1,-2,1)$ to the first square-spinor
-components of legs $1,2,3$, respectively. The two angle rows
-annihilate this shift, so momentum is conserved. None of the
-119 distinct factorization channels is on a pole.
+We would like to measure the change in the action just
+described. If $x$ is the row of $G^8$ contractions on eight
+new waves, the change in the amplitude is simply
+\[
+                    \delta Y=xX_0^{-1}e_j .
+\]
+We can therefore choose the polarizations before computing a
+single exchange diagram. It is useful to take a superposition
+of an internal polarization and one with a leg in the momentum
+plane. This gives several measurements with the same channel
+invariants.
 
-The Ward calculation and the insertion of \eqref{eq:action} give
-the same answer on reduction modulo $1000033$. In the units of
-the accompanying data the new point gives $954275$. The same
-comparison holds for the thirteen original degree-32 measurements.
-The file \texttt{amplitudes/input.json} gives the external waves,
-and \texttt{amplitudes/results.json} separates the pole and local
-terms from the evaluation of the action. This finite-field test
-can detect an incorrect subtraction. It cannot establish a rational
-identity or verify the common lower-point inputs.
+Here is an explicit example. Number the legs from 0 to 7.
+We give the covectors in a real split frame with negative
+directions 0 and 2. Multiplying component 2 by $i$ returns
+us to the mostly plus convention. Put
+\[
+ \begin{split}
+ p_j&=(-c_j-jd_j,\,d_j+jc_j,\,d_j-jc_j,\,c_j-jd_j),\\
+ q_j&=(-d_j,\,c_j,\,-c_j,\,-d_j).
+ \end{split}
+\]
+Both covectors are null and $p_j\cdot q_j=0$. The following
+table specifies the momenta and the three-form potentials.
+Each entry in the last column lists the three factors of a
+potential in wedge order, with $a$ standing for the internal unit covector
+$e^a$ and $\widehat a$ for $e^a+q_j$.
+\begin{center}
+\begin{tabular}{crrl}
+\toprule
+$j$&$c_j$&$d_j$&$C_j$\\
+\midrule
+0&$-4$& 3 & $4,5,\widehat6$\\
+1&$-2$& 1 & $\widehat7,8,9$\\
+2& 2 & 1 & $4,\widehat7,10$\\
+3& 2 &$-2$& $5,8,\widehat{10}$\\
+4&$-1$&$-1$& $6,\widehat9,10$\\
+5&$-1$&$-4$& $\widehat4,5,7$\\
+6& 27 &$-13$& $4,6,\widehat8$\\
+7&$-23$& 15 & $5,\widehat9,10$\\
+\bottomrule
+\end{tabular}
+\end{center}
+One can check that $\sum p_j=0$ and that none of the 119
+distinct factorization channels is on a pole.
+
+Expanding the polarizations gives $2^8$ terms. Only four can
+contribute. With eight external potentials the amplitude is
+even under a reflection of any internal axis, since the
+reflection is accompanied by $C\mapsto-C$. Each internal
+index must therefore occur an even number of times.
+For example, the index 6 occurs three times and can be
+removed only on leg 0. The index 7 can be removed on
+either leg 1 or leg 2. Continuing in this way gives the
+four sets $I$ in the table below, where $j\in I$ means
+that we take $q_j$ on leg $j$.
+
+There is a simplification on the amplitude side. Each purely
+internal potential has Grassmann degree four and each of the
+other four potentials has degree two. The total degree is
+therefore 24. There is no eight-point local ambiguity of this
+degree. Nor can the seven-point local term of degree 28
+contribute. The second derivative of the four-graviton
+coupling with respect to the scalars does contribute. It enters
+through two successive three-point attachments to the six-point
+amplitude. In the channels which separate three or four legs
+from the others we need two degree-16 amplitudes, with the
+correction on either side of the pole.
+
+The table gives the two terms in the factorization calculation,
+in units of $b_4$ with the common gravitational coupling stripped
+off. We have separated the terms proportional to the Hessian of
+the four-graviton coupling from the remaining pole terms. The last column was calculated
+separately by evaluating \eqref{eq:action} on the ordinary
+tree solution.
+\begin{center}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{crrr}
+\toprule
+$I$ & Other poles & Scalar Hessian & Action\\
+\midrule
+$\{0,1,4,6\}$ & $1772361345024/5$ & $11966832588376/15$ & $17283916623448/15$\\
+$\{0,2,4,6\}$ & $10668611294464/125$ & $124465805488208/375$ & $6258865574864/15$\\
+$\{0,1,6,7\}$ & $-36668649976$ & $-14288355667648/315$ & $-25838980410088/315$\\
+$\{0,2,6,7\}$ & $-145958301365424/875$ & $510659833790632/1125$ & $-977648709764648/1575$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two calculations agree over the rationals for each
+polarization separately.
+Adding the four terms gives
+\begin{equation}
+             \frac{\mathcal A^{(8)}_8}{b_4}
+                  =\frac{195021217001096}{225}.
+ \label{eq:eightprediction}
+\end{equation}
+The shift $xX_0^{-1}e_j$ is nonzero for each term and for
+their sum. This experiment would have detected the error in \texttt{probe4}
+even if all 74 unused equations had been satisfied.
+Both calculations use the same normalization of the external
+states and the lower amplitudes. Both calculations are described in the files
+in \texttt{amplitudes/reconstruction}.
+
+For comparison we also give an example in degree 32, where
+the scalar quartic contributes. Start with the configuration
+\texttt{s10} of the electronic supplement and add $5(1,-2,1)$
+to the first square-spinor components of the first three legs.
+The angle rows annihilate this change so that momentum is
+conserved. At this additional point the two calculations give
+$954275$ modulo $1000033$. The files \texttt{amplitudes/input.json}
+and \texttt{amplitudes/results.json} include this point and the
+thirteen original degree-32 examples. The comparison with our
+action on this additional point is a finite-field check.
 
 \subsection{Freund--Rubin solutions}
 
