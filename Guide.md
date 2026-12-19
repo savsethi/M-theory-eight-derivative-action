@@ -1,10 +1,10 @@
 # Rigidity and the M-theory Effective Action through Eight Derivatives
 
-Working manuscript, 18 December 2026. The source includes the analytical argument, a conditional bosonic representative, exact comparison data and numerical checks. All directories are relative to the repository root.
+Working manuscript, 19 December 2026. The source includes the analytical argument, a conditional bosonic representative, exact comparison data and numerical checks. All directories are relative to the repository root.
 
 ## Build and replay
 
-From the extracted directory, run the following commands in a writable copy. TeX Live with latexmk, pdfLaTeX and BibTeX suffices. BibTeX reads references.bib and generates paper.bbl during the build. The scripts use Python, SymPy, NumPy, python-flint and a C++20 compiler supporting signed 128-bit integers and -ftrapv. Tested with Python 3.14.8, SymPy 1.14.0, NumPy 2.4.6, python-flint 0.9.0 and Apple Clang. Run with Python assertions enabled.
+From the extracted directory, run the following commands in a writable copy. TeX Live with latexmk, pdfLaTeX and BibTeX suffices. BibTeX uses utphys.bst and references.bib to generate paper.bbl during the build. The scripts use Python, SymPy, NumPy, python-flint and a C++20 compiler supporting signed 128-bit integers and -ftrapv. Tested with Python 3.14.8, SymPy 1.14.0, NumPy 2.4.6, python-flint 0.9.0 and Apple Clang. Run with Python assertions enabled.
 
 ~~~sh
 latexmk -pdf -interaction=nonstopmode -halt-on-error paper.tex

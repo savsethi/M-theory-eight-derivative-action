@@ -1,26 +1,62 @@
-\documentclass[11pt]{article}
-\usepackage[margin=1in]{geometry}
-\usepackage{amsmath,amssymb,amsthm,booktabs}
-\usepackage[hidelinks]{hyperref}
-\newtheorem{theorem}{Theorem}
-\newcommand{\slsh}[1]{\mathord{\not\mathrel{#1}}}
+\documentclass[12pt,letterpaper]{article}
+\pdfoutput=1
+
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,microtype}
-\usepackage{xcolor}
-\definecolor{ink}{RGB}{20,64,100}
-\hypersetup{colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
- pdftitle={Rigidity and the M-theory Effective Action through Eight Derivatives},
- pdfauthor={Savdeep Sethi}}
-\title{Rigidity and the M-theory Effective Action\\ through Eight Derivatives}
-\author{Savdeep Sethi\\[5pt]
-\small Leinweber Institute for Theoretical Physics, University of Chicago\\
-\small Chicago, IL 60637, USA}
-\date{\small 18 December 2026\qquad Draft}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[numbers,sort&compress]{natbib}
+\definecolor{darkblue}{rgb}{0.15,0.35,0.55}
+\definecolor{reddish}{rgb}{0.65,0.2,0.2}
+\usepackage[linktocpage=true,bookmarksdepth=2]{hyperref}
+\hypersetup{
+  colorlinks=true, citecolor=darkblue, linkcolor=reddish, urlcolor=darkblue,
+  pdftitle={Rigidity and the M-theory Effective Action through Eight Derivatives},
+  pdfauthor={Savdeep Sethi}
+}
+
+\setlength{\parskip}{0pt}
+\setlength{\textwidth}{16.3cm}
+\setlength{\textheight}{22cm}
+\setlength{\topmargin}{-0.5cm}
+\setlength{\oddsidemargin}{-0.125cm}
+\setlength{\evensidemargin}{-0.125cm}
 \setlength{\emergencystretch}{2em}
+
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-3.5ex \@plus -1ex \@minus -.2ex}{2.3ex \@plus .2ex}%
+  {\normalfont\large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-3.25ex \@plus -1ex \@minus -.2ex}{1.5ex \@plus .2ex}%
+  {\normalfont\normalsize\bfseries}}
+\makeatother
+\newcommand{\minorheading}[1]{\subsubsection*{\underline{\normalfont\itshape #1}}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\slsh}[1]{\mathord{\not\mathrel{#1}}}
+
 \begin{document}
-\maketitle
+\pagenumbering{roman}
+\begin{titlepage}
+\begin{center}
+December 19, 2026 \hfill Draft
+
+\vspace{2cm}
+{\Large\bfseries Rigidity and the M-theory Effective Action\\
+through Eight Derivatives\par}
+
+\vspace{1.25cm}
+\textbf{Savdeep Sethi}\footnote{\href{mailto:sethi@uchicago.edu}{\texttt{sethi@uchicago.edu}}}\par
+\vspace{0.2cm}
+{\itshape Leinweber Institute for Theoretical Physics \& Enrico Fermi Institute\\
+\& Kadanoff Center for Theoretical Physics,\\
+University of Chicago, Chicago, IL 60637, USA\par}
+\vspace{0.4cm}
+\end{center}
+\vspace{1.5cm}
 
 \begin{abstract}
+\baselineskip=18pt
 Once the gravitational coupling is specified, maximal supersymmetry
 leaves a single additional coefficient in the local M-theory
 effective action through eight derivatives. We study first-order
@@ -43,6 +79,14 @@ We give the couplings in machine-readable form and illustrate the
 cancellations between curvature and flux terms on a family of
 electric $\mathrm{AdS}_2$ backgrounds.
 \end{abstract}
+\end{titlepage}
+
+\pagenumbering{arabic}
+\begingroup
+\small
+\tableofcontents
+\endgroup
+\clearpage
 
 \input{introduction}
 \input{uniqueness}
@@ -52,14 +96,18 @@ electric $\mathrm{AdS}_2$ backgrounds.
 \input{discussion}
 
 \appendix
+% Keep the printed contents on one page. The PDF bookmarks retain the subsections.
+\addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
 \input{kinematics}
 \input{locality}
 \input{superspace}
 \input{normalization}
 \input{counting}
 \input{comparison}
+\addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
 
-\par\small
-\bibliographystyle{plain}
+\clearpage
+\renewcommand{\bibsection}{\section*{\refname}\addcontentsline{toc}{section}{\refname}}
+\bibliographystyle{utphys}
 \bibliography{references}
 \end{document}

@@ -1,10 +1,10 @@
 # Rigidity and the M-theory Effective Action through Eight Derivatives
 
-Savdeep Sethi · Working draft · 18 December 2026
+Savdeep Sethi · Working draft · 19 December 2026
 
 ## Editing in Overleaf
 
-Choose [paper.tex](paper.tex) as the main document and compile with pdfLaTeX and BibTeX. The title and abstract live in that file. The introduction has its own file so it can be edited independently. Add citations to [references.bib](references.bib). When moving edits by hand, compare the changed files with the last imported revision before replacing them.
+Choose [paper.tex](paper.tex) as the main document and compile with pdfLaTeX and BibTeX. Keep [utphys.bst](utphys.bst) alongside [references.bib](references.bib) in the project root. The title and abstract live in that file. The introduction has its own file so it can be edited independently. Add citations to [references.bib](references.bib). When moving edits by hand, compare the changed files with the last imported revision before replacing them.
 
 | Section | Source |
 |---|---|
@@ -21,7 +21,7 @@ Build the paper locally or export the committed sources for Overleaf.
 
 ~~~sh
 latexmk -pdf -interaction=nonstopmode -halt-on-error paper.tex
-git archive --format=zip -o SSG-002-Overleaf-BibTeX.zip HEAD '*.tex' references.bib
+git archive --format=zip -o SSG-002-Overleaf-BibTeX.zip HEAD '*.tex' references.bib utphys.bst
 ~~~
 
 ## Electronic supplement
