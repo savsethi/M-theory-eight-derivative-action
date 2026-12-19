@@ -26,6 +26,8 @@ git archive --format=zip -o SSG-002-Overleaf-BibTeX.zip HEAD '*.tex' references.
 
 ## Electronic supplement
 
+- [Curvature calculation](supplement/curvature.py). Run `python3 -B supplement/curvature.py` with SymPy to check the parallel spinor, the six independent four-graviton measurements and their Einstein amplitudes.
+- [Amplitude separation](ancillary/checks/separation.py). Run `python3 -B ancillary/checks/separation.py` with python-flint for the six-point minors and the single-row deletion test at eight points. Both use the archived response matrices.
 - [Operator index](action/INDEX.md) and [conventions](action/README.md). Start here to look up a contraction or evaluate the action using only Python.
 - [Couplings](action/couplings.jsonl), [grouped expressions](action/definitions.md) and [schema](action/schema.json). The 1,615 records include grouped expressions and zero coefficients.
 - [Eight-point measurements](amplitudes/README.md). Check the signed sums and the extra kinematic point.

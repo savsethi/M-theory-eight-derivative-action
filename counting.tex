@@ -1,8 +1,65 @@
 \section{Counting the leading bosonic vertices}
 \label{app:counting}
-The alternating sum used to count strict vertices in
-Section~\ref{sec:action} requires exactness of the momentum
-complex. We give the argument here.
+We first count curvature polynomials before imposing momentum
+conservation. For the higher multiplicities in
+Section~\ref{sec:action} we then explain how to remove total
+derivatives.
+
+\subsection{Four-graviton measurements}
+\label{app:curvature}
+
+In the calculation of Section~\ref{sec:curvature},
+the Weyl tensor has the following character in terms of the
+vector representation $V$,
+\[
+ W=\mathrm{Sym}^2(\Lambda^2 V)-\Lambda^4 V-\mathrm{Sym}^2 V.
+\]
+The two subtractions impose the algebraic Bianchi identity and
+remove the Ricci tensor. The singlet multiplicity in
+$\mathrm{Sym}^4 W$ is seven. One can get the bound directly
+by drawing a vertex for each Weyl tensor and an edge for each
+contracted pair of indices. There are no self-contractions.
+The four valence equations require equal multiplicities on opposite
+edges. Up to permutations the three multiplicities are
+$(4,0,0)$, $(3,1,0)$, $(2,2,0)$ or $(2,1,1)$. At a vertex the
+three signed pairings sum to zero by the Bianchi identity.
+Imposing this relation and identifying equivalent pairings under
+edge and vertex permutations with their signs leaves respectively
+$1,1,2,3$ contractions. A single alternating tensor cannot occur
+since it would leave five unpaired indices.
+
+For a transverse traceless wave $h_i=e_i\otimes e_i$ with
+$e_i^2=p_i^2=p_i\cdot e_i=0$, write $F_i=p_i\wedge e_i$.
+Then $R_i=F_i\otimes F_i/2$ and the multilinear coefficient of
+$t_8t_8 R^4/96$ is
+\[
+ \frac{4!}{96\cdot 2^4}\,t_8(F_1,F_2,F_3,F_4)^2
+ =\frac{1}{64}\,t_8(F_1,F_2,F_3,F_4)^2 .
+\]
+We use $t_8(M,M,M,M)=24\,\operatorname{tr}M^4-
+6(\operatorname{tr}M^2)^2$. For comparison, the ordinary
+four-point supergravity amplitude multiplied by $stu$ is a
+local weight-eight solution of the same Ward identities.
+The four-point line and the helicity normalization in
+Appendix~\ref{app:normalization} give $2stu\,\mathcal M_4^{(2)}$
+in units of $b_4$, with the common gravitational coupling stripped.
+
+The file \texttt{supplement/curvature.py} evaluates the seven
+contractions on six sets of waves. The momenta are
+$(d,\pm d,0)$ and $(-d,\pm b,\pm c)$ in the first three
+directions, with correlated signs, $d=m^2+1$, $b=m^2-1$,
+$c=2m$ and $m=3,\ldots,8$. The transverse vectors in the file
+use three additional negative axes, equivalent to multiplying
+those components by $i$ in the Lorentzian frame.
+The first six columns give determinant $808606$ modulo $1000033$.
+The same calculation evaluates the Einstein amplitude by solving
+the quadratic Ricci equation for each pair of the first three
+waves and contracting the cubic Ricci tensor with $-h_4$.
+On all six sets $2stu\,\mathcal M_4^{(2)}$ equals the displayed
+$t_8$ contraction over the rationals. Since $L_4$ vanishes on
+conserved waves and is nonzero on the product in
+Section~\ref{sec:curvature}, these tests exhaust the seven
+directions.
 
 \subsection{The momentum ideal}
 

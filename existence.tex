@@ -222,6 +222,120 @@ Appendix~\ref{app:normalization} we obtain
 This fixes one ratio. An absolute normalization must be supplied
 by a physical measurement or by matching to M-theory.
 
+\subsection{The curvature term missed by four gravitons}
+\label{sec:curvature}
+
+The product $K3\times K3$ that we used to prove existence gives
+us rather more information. It allows us to compute a term in
+the action which is invisible in four-graviton scattering.
+Consider the fourth Lovelock scalar
+\[
+ L_4=2^{-4}\delta^{a_1\ldots a_8}_{b_1\ldots b_8}
+ R^{b_1b_2}{}_{a_1a_2}\cdots R^{b_7b_8}{}_{a_7a_8},
+\]
+where the delta is a determinant. With four linearized curvatures
+the antisymmetrization includes all four momenta. Their sum
+vanishes. On $K3\times K3$, on the other hand, the integral
+of this density measures the Euler number.
+
+We first explain why this is the only missing term. Use the
+covariant primitive constructed above. Its coefficients contain
+at least four factors of the supergravity field strengths, the
+gravitino curl, the curvature or their covariant derivatives.
+Indeed $X_8$ starts with four such factors, the torsion inverses
+are constant maps, and covariant differentiation preserves this
+lower bound. At $G=\psi=0$ only curvature and its derivatives
+survive on the body. At weight eight this leaves exactly four
+curvatures, with no derivatives. We can replace each by its Weyl
+part on the lowest-order Ricci-flat equations.
+
+There are seven scalar contractions of four Weyl tensors in
+eleven dimensions. Six independent combinations are measured
+by four gravitons. We give the count and a choice of six
+measurements in Appendix~\ref{app:curvature}. With the normalization
+\eqref{eq:ratio}, the four-point amplitude is reproduced by
+$t_8t_8R^4/96$ in units of $b_4$. Thus the pure curvature part
+of the density in these units is
+\[
+ \mathcal L_{R^4}=\frac{1}{96}t_8t_8 R^4+\alpha L_4
+ \qquad (R_{ab}=0).
+\]
+It remains to determine $\alpha$.
+
+Return to $\mathbb R^{1,2}\times K3_A\times K3_B$ with the
+Ricci-flat product metric and zero flux. Choose a parallel
+commuting spinor $\epsilon$. The useful component of
+$dK_{11}=G_4 X_8$ has ten vector and two spinor indices.
+Ordinarily we would need the spinor derivative of $K_{10,1}$
+to extract $K_{11,0}$ from this equation. Contract both spinor
+indices with $\epsilon$. On the body this derivative acts
+by a preserved supersymmetry. Indeed the boson variations are
+proportional to the gravitino, while the gravitino variation
+reduces to $\nabla_m\epsilon=0$. The same holds for the
+covariant derivatives of these fields. The vector derivative
+of $K_{9,2}$ also drops out. Its body vanishes identically on
+a pure metric background since its weight is $8-2/2=7$ and four
+curvatures already have weight eight. The remaining torsion terms
+proportional to the flux or the gravitino curl vanish as well.
+
+Write $X_8=c_X Q_8$ with $c_X=1/[192(2\pi)^4]$, and
+$K_{11,0}|=c_X k\,{\rm vol}_{11}$, where the vertical bar denotes
+evaluation on the body. Define
+\[
+ v^a=\bar\epsilon\Gamma^a\epsilon,\qquad
+ \omega=\tfrac12\bar\epsilon\Gamma_{ab}\epsilon\,E^a\wedge E^b .
+\]
+In the conventions of Appendix~\ref{app:superspace}, setting
+$P=2\epsilon$ in the two-spinor terms gives
+$(DE^a)_{0,2}=-iv^a/2$ and $\mathcal G_{2,2}=i\omega/2$.
+The relative sign is fixed by the cancellation of the
+gravitino bilinear in the pullback of $\mathcal G$. We obtain
+\begin{equation}
+ -k\,\iota_v{\rm vol}_{11}=\omega\wedge Q_8 .
+ \label{eq:parallel-spinor}
+\end{equation}
+Only the external part of $\omega$ contributes. With the complex
+orientations on the two $K3$ factors, their curvatures are
+anti-self-dual. On each factor the product of its four orthonormal
+gamma matrices acts on the parallel spinor as $-1$. Since
+$\Gamma_0\cdots\Gamma_{10}=1$ in our conventions
+\cite[App.~A]{Michishita2016}, $\Gamma_{012}\epsilon=\epsilon$.
+Hence $\omega_{\rm ext}=\iota_v{\rm vol}_3$. Taking a nonzero
+Majorana spinor gives $v^0\ne0$, so
+\[
+ k\,{\rm vol}_8=-Q_8.
+\]
+
+Let $N_A=R_{abcd}R^{abcd}$ on $K3_A$ and similarly for $B$.
+Anti-self-duality gives $\operatorname{tr}R_A^2=N_A{\rm vol}_A/2$.
+The single trace $\operatorname{tr}R^4$ vanishes since each
+block is four-dimensional. Only the cross term in the square
+of the trace contributes, giving $k=N_A N_B/8$.
+The tensor term in the closed form is $-\beta K_{11}$, so
+\eqref{eq:ratio} gives $\mathcal L_{R^4}=4k$. On the same product,
+\[
+ L_4=6N_A N_B,\qquad t_8t_8 R^4=24N_A N_B .
+\]
+The first identity follows by distributing two curvatures on
+each factor in the Euler density. For the second, $t_8$ vanishes
+on four anti-self-dual matrices in a single four-plane. On two
+matrices in each plane only the product of traces survives,
+giving a factor $(-2)^2$ for each of the six assignments.
+It follows that
+\[
+ \left(\frac14+6\alpha\right)N_A N_B=\frac12 N_A N_B .
+\]
+The integral of $N_A N_B$ is nonzero, so $\alpha=1/24$. Thus
+\begin{equation}
+ \boxed{\displaystyle \mathcal L_{R^4}=\frac{t_8t_8 R^4+4 L_4}{96}}\ .
+ \label{eq:curvature}
+\end{equation}
+This argument fixes the pure metric polynomial in the indicated
+covariant representative, modulo Ricci terms. A general divergence
+can change a local density. On the product the internal integral
+also removes divergences of globally defined covariant currents.
+We have used a solution of the leading equations throughout.
+
 \subsection{Is there a second invariant?}
 
 The Noether calculation of Hyakutake \cite[Sec.~4]{Hyakutake}
