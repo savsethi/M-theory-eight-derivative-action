@@ -4,16 +4,20 @@
 
 \label{sec:experiment}
 
-We would like to measure the change in the action just
-described. If $x$ is the row of $G^8$ contractions on eight
-new waves, the change in the amplitude is simply
+How well can an independent amplitude test the $G^8$ couplings?
+Consider the error in one of the amplitudes used to fix them in
+Section~\ref{sec:system}. It changes 130 coefficients and passes
+all 74 checks. Evaluate the 147 contractions of $G^8$ on a new
+set of external waves and collect the results in a row $x$.
+The corresponding error in the new amplitude is
 \[
                     \delta Y=xX_0^{-1}e_j .
 \]
 We can therefore choose the polarizations before computing a
 single exchange diagram. It is useful to take a superposition
-of an internal polarization and one with a leg in the momentum
-plane. This gives several measurements with the same channel
+of a polarization with all three indices in the seven directions
+transverse to the momentum four-plane and one with a single index
+in that plane. We call the seven transverse directions internal. This gives several measurements with the same channel
 invariants.
 
 Here is an explicit example. Number the legs from 0 to 7.
@@ -104,15 +108,14 @@ The shift $xX_0^{-1}e_j$ is nonzero for each term and for
 their sum. This experiment would have detected the error in \texttt{probe4}
 even if all 74 unused equations had been satisfied.
 Both calculations use the same normalization of the external
-states and the lower amplitudes. Both calculations are described in the files
-in \texttt{amplitudes/reconstruction}.
+states and the lower amplitudes. The calculation is detailed in \texttt{amplitudes/reconstruction}.
 
 For comparison we also give an example in degree 32, where
 the scalar quartic contributes. Start with the configuration
 \texttt{s10} of the electronic supplement and add $5(1,-2,1)$
 to the first square-spinor components of the first three legs.
-The angle rows annihilate this change so that momentum is
-conserved. At this additional point the two calculations give
+The shift is orthogonal to both columns of angle spinors, so
+momentum is conserved. At this additional point the two calculations give
 $954275$ modulo $1000033$. The files \texttt{amplitudes/input.json}
 and \texttt{amplitudes/results.json} include this point and the
 thirteen original degree-32 examples. The comparison with our
@@ -121,9 +124,9 @@ action on this additional point is a finite-field check.
 \subsection{Freund--Rubin solutions}
 
 There is a simple check which involves all powers of the
-undifferentiated flux. On a symmetric solution the differentiated
-tensors vanish, and one must add the contributions of all the
-algebraic tensors. On the round
+undifferentiated flux. On the backgrounds we consider, the Riemann tensor and the
+four-form are covariantly constant. Only terms without explicit
+covariant derivatives contribute to the Lagrangian. On the round
 Freund--Rubin solution take sectional curvatures $-4,1$ in four
 and seven dimensions and $G=6\,{\rm vol}_4$. The metric contribution
 to $\mathcal L$ is 87894. The sum of the four flux contributions
@@ -147,16 +150,16 @@ the Lorentzian two-plane. Define the contractions
 \]
 
 Put $x_i=q_i^2$, $A=\sum_i x_i>0$, $B=\sum_{i<j} x_ix_j$ and
-$D=x_1x_2x_3$. The flux is parallel and has vanishing wedge
-square. Its norm is $u=-36A$. On the first factor $K=-36A g$,
+$D=x_1x_2x_3$. The four-form is covariantly constant and $G\wedge G=0$. Its norm is $u=-36A$. On the first factor $K=-36A g$,
 on $\Sigma_i$ it is $-36x_i g$, and on the sphere it vanishes.
 Thus $R_{ab}=K_{ab}/2-u g_{ab}/6$ fixes the sectional curvatures
 in order to be
 \[
  -12A,\qquad 6A-18x_i,\qquad 3A .
 \]
-All Pontryagin forms vanish pointwise since each sectional
-curvature two-form is proportional to its own area blade.
+All Pontryagin forms vanish pointwise since in an orthonormal frame
+each nonzero curvature two-form $R^a{}_b$ is proportional to
+$e^a\wedge e^b$ with no sum on $a,b$.
 
 Reflections and permutations of the surfaces make the result a
 symmetric quartic in the $x_i$. There are only four coefficients
@@ -169,7 +172,7 @@ There is no cycle of four distinct indices inside one factor.
 The equal-plane trace gives $24^2$ and the two-pair trace gives
 $8^2$ for each of six orders. The Lovelock scalar is 384 times
 the sum of products over sets of four disjoint planes.
-For the flux terms, contract the original words at
+We evaluate the flux contractions in the action at
 $q=(1,0,0),(1,1,0),(1,2,0),(1,1,1)$. The evaluation matrix in
 the indicated basis has determinant $-108$. We get
 \begin{center}
@@ -195,6 +198,6 @@ $A^2-3B=\tfrac12\sum_{i<j}(x_i-x_j)^2$. The correction to the
 local density vanishes precisely when all three magnitudes are
 equal. At this locus the six directions on the surfaces are flat.
 This evaluation on a leading solution does not compute the
-corrected equations, the charge dictionary, or the backreaction.
+corrected equations, the relation between charges and flux parameters, or the backreaction.
 In particular the zero in (\ref{eq:electric}) gives no argument
 for protection at higher orders.

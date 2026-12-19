@@ -1,18 +1,28 @@
 \section{Local removal of vertices}
 \label{app:locality}
 
-Use the proper CJS BV complex on a contractible patch with
-formal field-degree completion, finite jets at fixed weight,
-fixed ordinary asymptotic data, and background Poincar\'e covariance.
-Allow local canonical changes regular at the vacuum and local
-total derivatives. Fix global flux and boundary data. The proof
-below uses the weak gauge identity in the unrestricted coordinate
-jet algebra, including terms which are invariant only up to a current.
+A vertex that vanishes between physical states can often be
+eliminated in a particular gauge by dividing by a component of
+momentum. Such a division would give a nonlocal field redefinition.
+We need to express the vertex as a sum of equations of motion and
+a total derivative with \emph{polynomial} coefficients. We first
+solve the problem at nonzero momentum, then show that taking
+a momentum to zero cannot invalidate the result.
 
-\subsection{One-leg symbols}
+We use the BV complex and boundary conditions of
+Section~\ref{sec:unique}. We impose the gauge identities in the
+space of ordinary fields and their derivatives. This allows
+interactions whose gauge variation is a total derivative.
+
+\subsection{The free equations on one external leg}
 \label{sec:one-leg-symbols}
-Write \(q=p^2\) and let \(M_p\) be the free Euler cokernel over
-\(\mathbb C[p]\) on linear field coefficients. For nonzero momentum
+Replacing derivatives by momenta turns each linearized equation
+or gauge transformation into a polynomial matrix, its symbol.
+Write $q=p^2$. The coefficients of terms linear in a field
+form a module over $\mathbb C[p]$. We identify two coefficients
+if their difference multiplies the field to give a sum of free
+equations of motion and their derivatives. We call this quotient
+$M_p$, the cokernel of the kinetic operator. For nonzero momentum
 use a fixed null \(k\) with \(t=p\cdot k\) invertible, and set
 \(l=p/t-qk/(2t^2)\). Then \(p=tl+qk/(2t)\) and \(k\cdot l=1\).
 The gauge slices \(h(k,\cdot)=0\), \(\iota_k C=0\), \(\psi(k)=0\)
@@ -20,7 +30,8 @@ split off the freely gauge-shifted directions. The remaining
 Euler equations can be solved by operations with denominators
 only powers of \(t\). We give the three reductions explicitly.
 \begin{itemize}
-\item With \(H=\sum_I h_{II}\) on the nine-dimensional screen, the
+\item With \(H=\sum_I h_{II}\) on the nine-dimensional space
+orthogonal to $k$ and $l$, the
 Einstein symbol gives \(E_{kk}=t^2H\), \(E_{kI}=-t^2h_{lI}\), and
 \(E_{IJ}=qh_{IJ}-\delta_{IJ}(qH-t^2h_{ll})\).
 The trace equations remove \(H,h_{ll}\), leaving
@@ -32,7 +43,7 @@ It removes \(U\) and leaves \(qV=0\) on 84 coordinates.
 \(E_a=\slsh p\psi_a-p_a\chi+\Gamma_a(\slsh p\chi-\xi)\) has
 \(\Gamma\cdot E=9(\slsh p\chi-\xi)\). The \(k\)-component of the
 gamma-adjusted equation removes \(\chi\) and its gamma trace
-removes \(\xi\). On the remaining gamma-traceless screen
+removes \(\xi\). On the remaining gamma-traceless transverse
 \(\slsh p\) has two off-diagonal blocks proportional to \(t\)
 and \(q/t\). One removes 128 coordinates and the other gives
 128 coordinates annihilated by \(q\).
@@ -54,13 +65,23 @@ momentum coordinates. Exactness identifies the Euler kernel and
 the whole gauge tower. Thus the Euler coefficient modules have
 free resolutions of lengths at most \(2,4,2\), respectively.
 
-\subsection{Momentum conservation and soft strata}
+\subsection{Momentum conservation and vanishing external momenta}
 For \(n\ge3\) let \(R=\mathbb C[p_1,\ldots,p_n]/(\sum_i p_i)\)
 and \(M=\bigotimes_{i=1}^n M_{p_i}|_R\). The Fourier coefficients of
 a polarized local density modulo the free Euler ideal and all
 divergences are exactly \(M\), since each divergence carries total
 momentum. We show that no element of \(M\) is supported on the
-union of zero-leg strata.
+locus where one or more momenta vanish.
+
+Here is the criterion we use. An associated prime of a module
+is the annihilator of a nonzero element when that annihilator
+is prime. A nonzero submodule supported on the exceptional locus
+would have an associated prime there. We exclude this possibility
+by showing that the depth is positive at each such prime. Over
+a localized polynomial ring the Auslander--Buchsbaum formula
+computes this depth as the height of the prime minus the projective
+dimension $\operatorname{pd}$, the minimum length of a free
+resolution.
 
 Tensor the one-leg resolutions and restrict them to \(R\), to obtain
 a free complex of length at most \(4n\) with degree-zero homology
@@ -85,11 +106,10 @@ tail gives \(\operatorname{pd}(F_m/\operatorname{im}d_{m+1})
 \le4n-m\). This module has positive depth at the origin since
 \(\dim R=11(n-1)>4n\). It cannot contain the finite-length
 submodule \(H_m\). This gives an actual free resolution over \(R\).
-At a soft prime away from the origin the same local height bound
+At a prime with a vanishing momentum away from the origin the same local height bound
 and \(\operatorname{pd}M\le4k_0+r_0+1\) give depth at least
 \(7k_0-1>0\). At the origin the global bound also gives positive
-depth. Thus no associated prime of \(M\) is supported on a soft
-stratum. At \(n=2\) the missing quadratic is the same as the
+depth. Thus no associated prime of \(M\) is supported where a momentum vanishes. At \(n=2\) the missing quadratic is the same as the
 other leg's and this regular-sequence argument fails.
 
 On a chart with no zero legs, differentiate the weak gauge
@@ -207,7 +227,7 @@ leg. In particular, at weight three \(Z=\xi\). Even in this
 case the field redefinition is polynomial in momentum and
 requires no division by \(p^2\).
 
-\subsection{Proper component resolution}
+\subsection{Equations of motion and their gauge identities}
 The undeformed local component master action is available in
 \cite[Eqs.~(4.36), (5.1)]{Michishita2016}. Its variables include the
 two stages of three-form reducibility. In a formal neighborhood of
@@ -217,9 +237,10 @@ invertible and its formal inverse exists order by order, so it
 does not alter local cohomology. One may work in the symmetric
 frame slice and use the metric variables above.
 
-For clarity, properness in the ordinary formal resolution follows
-from the symbols rather than from the mere existence of a solution
-of the master equation. Assign field degree one to each generator
+We still need to check that the BV construction accounts for all
+relations among the field equations. This requires exactness of
+the Koszul--Tate differential at positive antifield number. We
+can establish it from the momentum-space calculation above. Assign field degree one to each generator
 and its jets, including ghosts and antifields. The linear
 Koszul--Tate differential on jets is the free Euler and gauge
 complex just exhibited, with the two exterior-multiplication

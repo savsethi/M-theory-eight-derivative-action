@@ -2,12 +2,15 @@
 \label{sec:action}
 \subsection{Conventions and choice of fields}
 
-We now ask a different question. Given a set of scattering
-amplitudes, how do we write a covariant action which reproduces
-them? The answer depends on our choice of fields. For example,
-eliminating a Ricci tensor by the lowest-order Einstein equation
-introduces two powers of $G$. A convention for the curvature
-couplings is already a choice about some of the flux couplings.
+How can we read off the coefficient of a particular contraction of
+eight four-form field strengths from scattering? The eight-particle
+amplitude receives contributions from interactions with fewer
+fields, even when all the external particles are three-forms.
+We have to subtract these contributions in the same field variables
+in which we write the $G^8$ terms. For example, the lowest-order
+Einstein equation trades a Ricci tensor for two powers of $G$.
+A choice of fields for the $R^4$ terms already affects the flux
+couplings.
 
 We use the quartic normalization of \eqref{eq:ratio}. Our conventions are
 $g=\eta+h$, mostly plus, $G=dC$, $\partial\mapsto ip$ with incoming
@@ -28,9 +31,10 @@ The earlier analyses of the four-field and $R^3G^2$ terms include
 \cite{HILW}.
 
 The term $F_{4,5}$ contains the covariantized four-field
-interactions involving $G$ and the remaining five-field parents,
-including $R^3G^2$. A parent includes all orders of its metric
-expansion. The three sets of $O$ have field contents
+interactions involving $G$ and the remaining interactions that
+start at five fields, including $R^3G^2$. Each is a covariant
+expression, so its expansion in metric fluctuations contains
+vertices with arbitrarily many gravitons. The three sets of $O$ have field contents
 $R^2G^4,RG^5\nabla,G^6\nabla^2$, respectively. The last three
 sets have contents $RG^6,G^7\nabla,G^8$. The notation specifies
 total derivative counts. The tensor contractions and the order of
@@ -45,11 +49,13 @@ chosen generally covariant interactions through order $n-1$ in
 fields. Consider a remaining interaction whose leading term is a
 polynomial in linearized curvatures and field strengths and their
 derivatives. We call this a strict vertex. A change of the lower
-interactions changes the question. Even an equation of motion at
-lower order has a tail at higher order.
+interactions changes the question. Even removing a term proportional to the equations of motion at
+one order induces interactions at the next.
 
-We count the leading symbols of strict vertices modulo the free
-equations and total momentum. This is related to the counts in
+To count these vertices we take the term with the fewest fields
+in each interaction and replace derivatives by momenta. Terms
+proportional to a free equation of motion or to the total momentum
+are equivalent to zero. This is related to the counts in
 \cite{Garousi}. Let $h$ be the number of curvature tensors
 and $n-h$ the number of field strengths. The counts at weight
 eight are as follows. We derive them in Appendix~\ref{app:counting}.
@@ -73,8 +79,10 @@ is needed to show that the experiments actually do so. In
 particular, we use momenta in a four-plane, keeping the
 eleven-dimensional polarizations. From six particles on, a
 generic set of conserved momenta need no longer lie in such
-a plane. A tensor involving a Gram determinant could then
-escape every measurement on the plane.
+a plane. A tensor involving the determinant of the matrix
+of scalar products of five momenta, for example, would vanish
+identically on a four-plane. Such an interaction could escape all
+our measurements.
 
 There is a simple way to exclude this possibility for a given
 space of vertices. Evaluate a basis of the eleven-dimensional
@@ -92,24 +100,28 @@ The order of these steps matters. A leading term proportional
 to the free Ricci tensor can be removed using the full metric
 equation. The same change of variables generates an interaction
 with two field strengths from the stress tensor. Similarly,
-commuting two derivatives in a leading symbol generates an
+commuting two covariant derivatives generates an
 extra curvature in the covariant action. These interactions must
 be retained in the next subtraction. At weight eight there can
 be at most eight factors of curvature and field strength, even
 though expanding the metric gives vertices of arbitrarily high
 order.
 
-\subsection{Subtracting the lower interactions}
+\subsection{Subtracting the lower-point contributions}
 
-Let $\Phi_0$ be the solution of the ordinary tree problem with the
-prescribed asymptotic waves. Differentiating the stationary action
-with respect to the coefficient of the insertion gives $S_8[\Phi_0]$.
-The variation of $\Phi_0$ drops out at fixed variational data.
-For each leg introduce a commuting variable $t_i$ with $t_i^2=0$.
-Extracting the coefficient of $\prod_i t_i$ sums the contact and
-all trees with one insertion. For instance, write $q_I=\sum_{i\in I}p_i$
-and strip $i$ for each external potential in the field strength
-recursion. Let $V_I$ collect lower-order corrections from the
+There is a simple way to sum all tree diagrams with one insertion
+of $S_8$. Solve the two-derivative equations with the prescribed
+incoming waves and call the solution $\Phi_0$. The first-order
+correction to the on-shell action is just $S_8[\Phi_0]$. The change
+in the solution multiplies the variation of the two-derivative
+action, which vanishes at fixed boundary data.
+
+Multiply each incoming wave by a commuting variable $t_i$ with $t_i^2=0$.
+The coefficient of $\prod_i t_i$ in $S_8[\Phi_0]$ then gives
+the sum of the contact and exchange diagrams with one insertion. For instance, write $q_I=\sum_{i\in I}p_i$
+for a subset of external legs $I$. Write $F_I$ for the coefficient
+of $\prod_{i\in I}t_i$ in the four-form field strength, stripping
+a factor of $i$ for each external potential. Let $V_I$ collect lower-order corrections from the
 inverse metrics and measure in the Maxwell equation and $J_I$ be
 the dual of the sum of $F_A\wedge F_B$ over unordered bipartitions
 of $I$. In the real split frame with the signed dual fixed by
@@ -139,8 +151,8 @@ to an experiment designed to measure $G^8$.
 \label{sec:amplitude-input}
 
 We next construct the amplitudes which the action must reproduce.
-We use massless
-complex trees on a four-plane with the state normalization of
+We take complex massless momenta in a four-dimensional subspace
+and compute tree amplitudes with the state normalization of
 Appendix~\ref{app:normalization}. At a simple pole the residue
 of the correction is a sum over physical intermediate states,
 \[
@@ -158,16 +170,24 @@ sewn to an ordinary five-point amplitude and the reverse
 placement of the correction. Individual components can project out one
 of these terms.
 
-One way to construct the pole
-part uses matrices of spinors $L,R$ with $R^tL=0$. Complete the
-columns of $L$ to a basis $(L_1,L_2,X)$ of $\ker R^t$. Each flavor
-has both mandatory columns and a choice of columns from $X$.
+To see which components are fixed by factorization we use the
+four-dimensional on-shell superspace of Appendix~\ref{app:kinematics}.
+Each particle carries eight Grassmann variables $\eta_i^A$.
+We call the index $A$ a flavor and denote the total Grassmann
+degree by $D$. Let the two columns of $L$ be the two components
+of the angle spinors, arranged by particle, and define $R$
+similarly for the square spinors. Momentum conservation gives
+$R^tL=0$. Complete the
+columns of $L$ to a basis $(L_1,L_2,X)$ of $\ker R^t$. For each flavor, the two multiplicative
+supercharges require the two Grassmann factors associated with
+$L_1,L_2$. The remaining factors can be chosen from the columns
+of $X$.
 Shift $L_1\mapsto L_1+zX_j$. All channel invariants are affine in $z$.
-For Grassmann degree $D$ and momentum weight $w$ the angle bracket
+At momentum weight $w$ the angle bracket
 degree is $a=w/2+(D-4n)/4$, by homogeneity and little group weight.
-Rescale the shifted column by $1/z$ at infinity. Each flavor test
-missing column $j$ then annihilates the limiting column and costs
-one inverse power of $z$. A component with $k_j$ copies grows at
+Rescale the shifted column by $1/z$ at infinity. For each flavor in which $X_j$ is absent, the projection onto
+that component annihilates the limiting column and gives one
+power of $1/z$. A component containing $X_j$ in $k_j$ flavors grows at
 most as $z^{a-8+k_j}$ at a regular limit. When $k_j<8-a$ its value
 is minus the sum of the finite nonzero residues of the shifted
 component divided by $z$.
@@ -181,8 +201,11 @@ columns and $\sum_j k_j=D-16$. Hence
 \]
 which gives $D\geq 4n$. The conjugate argument gives $D\leq 4n$.
 Equality requires four copies of each column in every frame.
-Infinitesimal shears therefore annihilate the difference and
-only the $\det^4$ representation remains. The argument assumes
+Adding a multiple of one column of $X$ to another would change
+these occupation numbers. The difference must therefore be
+invariant under such changes of basis. Rescaling a column by $t$
+multiplies it by $t^4$. Together these statements say that a
+basis change $X\to XU$ acts by $(\det U)^4$. The argument assumes
 a regular rescaled limit and applies to the full difference
 after the poles have been matched.
 
@@ -232,8 +255,9 @@ particles $hC^6$, $C^7$ and $C^8$ we have
  \label{eq:triangular}
 \end{equation}
 At seven points $RG^6$ requires a graviton while $G^7\nabla$
-requires seven three-forms. The two ways of inserting a pair
-of waves in these vertices give $M_r$ and $M_z$. In particular,
+requires seven three-forms. At eight points a pair of three-forms can source a graviton
+in the first vertex or a three-form in the second. These two
+contributions give $M_r$ and $M_z$, respectively. In particular,
 changing the seven-point coefficients changes what we would
 infer for $G^8$ from exactly the same eight-particle amplitude.
 
@@ -255,12 +279,15 @@ Our equations now take the form
  Hc-T\alpha=b,\qquad b=P-B .
  \label{eq:simultaneous}
 \end{equation}
-We first choose 172, 260 and 147 measurements, respectively, of
+There are $172+260+147=579$ unknown eleven-dimensional couplings
+and five scalar coefficients. We first choose 172, 260 and 147 measurements, respectively, of
 the three types in \eqref{eq:triangular}. Denote this selection by a
 subscript 0. In the order given in the electronic supplement the
 determinants of $E_0,O_0,X_0$ are $711700,488559,791229$ modulo
-$1000003$. All denominators are invertible at this prime. The
-three ranks saturate the corresponding counts in the table.
+$1000003$. All denominators are invertible at this prime. A nonzero determinant modulo this prime proves that the
+corresponding rational determinant is nonzero. We have therefore
+found as many independent measurements as there are couplings
+in each of the three sectors.
 For these strict vertices the restriction of the momenta to a
 four-plane therefore loses no information.
 
@@ -330,14 +357,14 @@ Derivative indices precede tensor indices, outermost first.
 The \href{https://github.com/savsethi/M-theory-eight-derivative-action}{electronic supplement}
 includes exact rational coefficients, a sector index and a
 standalone reader. The index includes zero entries and grouped
-formulas. Its length therefore differs from the count of leading
-symbols. The records with prefixes \texttt{R7}, \texttt{C7} and
+formulas. Its length therefore differs from the number of independent
+contact interactions. The records with prefixes \texttt{R7}, \texttt{C7} and
 \texttt{G8} give $r_j,z_j,d_j$ in \eqref{eq:action}, respectively.
 
 The file \texttt{ancillary/action.py} evaluates (\ref{eq:action})
-on local jets. The files \texttt{r2g4.json}, \texttt{rg5.json}
+on specified fields and their derivatives at a point. The files \texttt{r2g4.json}, \texttt{rg5.json}
 and \texttt{g6fit.json} give the sextic tensors. The last three
-sets of words are in \texttt{free.json} with the solution in
+sets of index contractions are in \texttt{free.json} with the solution in
 \texttt{fit.json}, indexed from zero. Equal letters are contracted
 with inverse metrics. In \texttt{free.json} the first number for $Z$ selects the field
 carrying the derivative. Contract the indicated leading slots and

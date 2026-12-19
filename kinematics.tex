@@ -1,7 +1,7 @@
 \section{Low multiplicities and exceptional kinematics}
 \label{app:kinematics}
 
-\subsection{The cubic line and the derivative gap}\label{app:cubic}
+\subsection{Why there is no new three-point amplitude}\label{app:cubic}
 Real massless three-particle kinematics are exceptional. For example,
 $p_1\wedge p_2$ vanishes on the real locus and need not vanish
 on its complex counterpart. We need the cubic Ward identity on
@@ -25,20 +25,22 @@ The remaining term is the desired Ward sum. These are polynomial
 identities and one can insert complex plane waves directly.
 
 On generic cubic kinematics the independent momenta \(p_1,p_2\)
-form an isotropic two-frame. In a Witt exterior realization of the
-32-dimensional parameter spinor, their slash kernels intersect
-in the eight monomials containing both creation directions.
-The image of the total parameter map has dimension 24, maximal
-isotropic in the 48 generators of the three physical Clifford
-spaces. The Ward tensor is a line. Its CJS cubic representative
-is nonzero. For instance the Einstein graviton component on a
+are null and mutually orthogonal. We can choose a basis in which
+$\slsh p_1$ and $\slsh p_2$ act as two fermion creation operators
+on the 32-component parameter spinor. Their common kernel consists
+of the eight states in which both modes are occupied. There are
+therefore $32-8=24$ independent total supercharges. They
+anticommute and exhaust half of the $3\times16$ Clifford
+generators on the three legs. Up to an overall coefficient
+there is only one state annihilated by all 24 charges. The CJS
+three-point amplitude gives a nonzero solution. For instance the Einstein graviton component on a
 complex four-plane is proportional to
 \(\langle12\rangle^6/(\langle23\rangle^2\langle31\rangle^2)\).
 It equals one in units of its coupling for angle spinors
 \((1,0),(0,1),(-1,-1)\) and a common square spinor \((1,0)\)
 \cite[Eq.~(10)]{BenincasaCachazo2007}.
-All ordered independent isotropic pairs form one proper
-orthogonal orbit by Witt extension. A ratio to the CJS cubic is
+By Witt's extension theorem a proper complex Lorentz
+transformation relates any two such ordered pairs of momenta. A ratio to the CJS cubic is
 therefore constant. Since the orbit includes rescaling and the
 CJS weight is two, every other weight gives zero on this orbit.
 Regularity extends vanishing to its collinear boundary.
@@ -52,11 +54,17 @@ and contraction by $\sum_i\tilde\lambda_i\partial_{\eta_i^A}$
 for eight spinor labels $A$. Their cross anticommutator is total
 momentum. This representation follows by decomposing the 32
 spinors as $(2,8)+(\bar 2,8)$ and quotienting by the slash kernel
-on each leg. The pivots are now $\langle12\rangle^8[34]^8$
-and the vacuum and top have helicities $+2,-2$.
+on each leg. The determinants for the two projections in
+Section~\ref{sec:ward} now give the product
+$\langle12\rangle^8[34]^8$. The vacuum and the filled state
+have helicities $+2,-2$, respectively.
 Thus the argument of \eqref{eq:ward} applies in this basis.
 
-A local helicity component extends to a polynomial in the spinors.
+Helicity polarizations introduce denominators involving reference
+spinors. We need to know that these denominators cancel for a
+local gauge invariant amplitude, even at exceptional momenta.
+We show this by proving that each component extends to a
+polynomial in the spinors.
 Indeed the two $2\times n$ matrices of spinors obey four equations
 $\Lambda\widetilde\Lambda^{T}=0$. For $n=4,5$ the rank-two locus
 of $\Lambda$ has dimension $4n-4$, rank one gives $3n-1$
@@ -105,7 +113,10 @@ therefore has distinct entries, and it may be made nonzero in
 every entry using the common rescaling vector. Fixed physical
 waves give $n>8$ soft zeros.
 
-For genericity at $n\ge4$, project the complex on-shell momentum variety to
+Why does vanishing for generic momenta suffice? We must check
+that the on-shell conditions and momentum conservation do not
+allow a separate branch confined to exceptional momenta. For
+$n\ge4$, project the space of complex solutions onto
 the first $n-2$ nulls with sum $P$. The penultimate momentum $q$
 satisfies $q^2=0$ and $2P\cdot q=-P^2$. For $P^2\ne0$ the
 geometric fibre is a smooth irreducible affine quadric of dimension

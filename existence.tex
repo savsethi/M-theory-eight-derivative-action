@@ -3,8 +3,8 @@
 To saturate the upper bound it suffices to find one interaction
 which cannot be removed by a local field redefinition. We will
 detect it by integrating the source in the three-form equation
-over a compact eight-cycle. Use the vector-representation
-Pontryagin convention
+over a compact eight-cycle. We use the following convention for the Pontryagin
+classes, with the trace taken in the vector representation,
 \[
  X_8=(p_1^2-4p_2)/192
      =[\operatorname{tr}R^4-(\operatorname{tr}R^2)^2/4]
@@ -13,15 +13,43 @@ Pontryagin convention
 The role of the characteristic source in the three-form equation
 and the compact integral were identified in the one-loop analysis
 \cite{DuffLiuMinasian1995,GreenGutperleVanhove1997OneLoop}.
-The new step below is a local Euler-obstruction argument with
-ordinary coordinate-jet redefinitions.
+There is a subtlety in using this integral. A field redefinition
+in a coordinate patch need not be a tensor. Before applying
+Stokes' theorem we have to show that the form we wish to integrate
+is globally defined.
 
-\subsection{Regular leading-shell descent}
-On undeformed CJS superspace put \(W_{12}=G_4X_8\).
-The dimension-zero torsion differential \(\tau\) is the Koszul
-operator for the eleven quadrics \(q_a=\lambda^{\mathsf T}C\Gamma_a\lambda\)
-of the commuting spinor \(\lambda\). Their ideal is prime of height
-nine. The projective support is irreducible and reduced, and the
+\subsection{Constructing the invariant in superspace}
+Under a local supersymmetry transformation the integral of a
+closed eleven-form in superspace changes by a surface term.
+The natural starting point $C_3\wedge X_8$ is not closed in
+superspace. Its exterior derivative is the twelve-form
+$W_{12}=G_4\wedge X_8$, which can have nonzero components with
+spinor indices. Following \cite{HoweTsimpis2003,SoueresTsimpis2017},
+we look for a second eleven-form $K_{11}$, built from field
+strengths and curvatures, with the same exterior derivative.
+The difference $C_3\wedge X_8-K_{11}$ will then give the action.
+
+We work in undeformed CJS superspace. Write a component with $p$
+vector indices and $q$ spinor indices as a $(p,q)$ form. A useful
+way to keep track of the symmetric spinor indices is to contract
+each of them with the same commuting spinor $\lambda$. The
+dimension-zero torsion in the exterior derivative replaces one
+vector index by two spinor indices. In this notation the corresponding
+operator $\tau$ contracts a vector index with one of the eleven
+quadratic polynomials \(q_a=\lambda^{\mathsf T}C\Gamma_a\lambda\).
+This is the Koszul differential for these polynomials.
+We will need two facts. A polynomial vanishing whenever all
+$q_a$ vanish is a sum of multiples of the $q_a$. Also, for
+$p\geq3$ every $\tau$-closed component is $\tau$-exact. The
+first fact lets us start the construction of $K_{11}$ and the
+second lets us continue it.
+
+The equations $q_a=0$ are the eleven-dimensional pure spinor
+constraints. Their solutions form a cone of complex dimension
+23 in the space of 32-component spinors. The eleven constraints
+are therefore not independent. More precisely, the ideal they
+generate is prime of height nine. Away from the origin the cone
+is irreducible and reduced, and the
 quotient has depth \(32-9=23\) at the cone point by the resolution
 in \cite[Corollaries 4 and 10 and Appendix A]{Movshev2011}.
 Independently, in graded reverse lexicographic order with the
@@ -31,14 +59,16 @@ and make each monic). Multiplying a nonzero normal form by it
 therefore preserves normal form and cannot kill it. Reducedness
 off the vertex now excludes any nilpotent, since a module supported
 at the vertex is killed elementwise by powers of that variable.
-Thus no embedded nilpotent at the cone vertex affects the
-Nullstellensatz. The polynomial ring is Cohen--Macaulay,
+This proves the first statement by the Nullstellensatz. For the
+second, the polynomial ring is Cohen--Macaulay,
 so the grade equals nine. Koszul self-duality and the first
 nonvanishing cohomological degree (the grade) bound homology by
 $11-9=2$. Thus \(H_\tau^{p,q}=0\)
-for even-leg degree \(p\ge3\).
+for $p\ge3$ vector indices.
 
-For the bottom curvature use the orientation and odd torsion
+We now check the component $X_{0,8}$ with eight spinor indices.
+For the curvature with two spinor indices contracted with $\lambda$,
+we use the orientation and torsion conventions
 of \cite[App.~E, Eq.~(E.1)]{SoueresTsimpis2017},
 \[
  {\cal R}_{ab}(\lambda,G)=\frac{i}{6}
@@ -54,17 +84,19 @@ has rank 23. Hence its orbit is open in the cone. The exact map from
 330 independent flux components to the skew curvature at \(\lambda_0\)
 has rank 29. On that full image, expanding the two quartics gives
 \(4\operatorname{tr}{\cal R}^4-(\operatorname{tr}{\cal R}^2)^2=0\)
-coefficient by coefficient. The checker forms the image by exact
-column reduction before expanding, with 224 nonzero monomials in the
-first trace. Equivariance and primality give \(X_{0,8}=\tau H_{1,6}\).
+coefficient by coefficient. We obtain the image by exact column reduction before expanding.
+There are 224 nonzero monomials in the first trace.
+Since the orbit is dense and the calculation is Lorentz covariant,
+the polynomial vanishes for every $\lambda$ satisfying $q_a=0$.
+The first fact above now gives \(X_{0,8}=\tau H_{1,6}\).
 Here the coefficients are polynomials in independent flux variables,
 so the ideal test applies to each coefficient. It uses all independent
 flux directions in the rank-29 image.
 
 Since \(G_{0,4}=G_{1,3}=0\) and \(\tau G_{2,2}=0\), the first
-primitive in the conditional recursion of
-\cite[Sec.~4.2]{SoueresTsimpis2017} is \(K_{3,8}=G_{2,2}H_{1,6}\). If \(K_{\le p}\) has
-removed all residuals below even degree \(p\), closure of \(W\)
+step in the recursion of
+\cite[Sec.~4.2]{SoueresTsimpis2017} is \(K_{3,8}=G_{2,2}H_{1,6}\). Write $W=W_{12}$. If $W-dK_{\le p}$ vanishes in all components
+with fewer than $p$ vector indices, closure of $W$
 gives \(\tau (W-dK_{\le p})_{p,12-p}=0\). For \(3\le p\le10\)
 take its algebraic \(\tau\)-preimage as \(K_{p+1,10-p}\).
 At \(p=11\) the corresponding image is zero, since the preimage
@@ -76,72 +108,79 @@ gives such an inverse, and averaging with the real structure
 restores the real convention. These operations involve no inverse
 spacetime derivative.
 
-To use this closed form we need it on the stationary surface of
-the ordinary component theory. Inferring component equations
+We must also know that the construction works on every solution
+of the two-derivative component equations. Inferring component equations
 from superspace constraints would only give one direction of this
 correspondence. In Appendix~\ref{app:superspace} we construct the
 superforms from the undeformed component gauge algebra, retaining
 the gravitino equation. A local supersymmetry variation of the
-body is induced by a superdiffeomorphism with compensating
+component fields, obtained by setting the odd superspace coordinates
+to zero, is induced by a superdiffeomorphism with compensating
 Lorentz and potential gauge transformations.
 
-Consequently \(C_3X_8-K_{11}\) is closed on the leading shell before
-pullback, and Cartan's formula gives a body supersymmetry variation
-which is a divergence there. The body extends to regular local jets
-by using its tensorial component expressions with the ordinary fields.
-The tensorial contribution depends on \(C_3\) through \(G_4\)
+Thus $C_3X_8-K_{11}$ is closed in superspace when the leading
+equations of motion hold. By Cartan's formula its pullback to
+spacetime then varies by a total derivative. Written in terms
+of component fields, the same expression defines a local
+Lagrangian off shell. The tensorial contribution depends on \(C_3\) through \(G_4\)
 and its derivatives. The antifield-zero isomorphism
 \cite[Theorem 6.1]{BarnichBrandtHenneaux1995I}, with the
-formal field filtration, gives a local first-order master cocycle.
-Indeed acting with $s_0$ on the trial action gives a divergence
-plus an Euler term times a ghost. Add the antifield-linear primitive
-of that Euler term with opposite sign. At every subsequent stage
-nilpotence makes the first residual a relative Koszul--Tate cycle
-of positive pure ghost number, removed by the ghost homotopy of Section~\ref{sec:removal}.
-Terms from the open algebra are included in $s_0$ throughout.
+expansion in fields, extends this action to a first-order solution
+of the BV master equation.
+To see what this means, vary the action with $s_0$. Apart from
+a total derivative the result is proportional to the leading
+equations of motion, with coefficients linear in the ghosts.
+We can cancel it by adding a term linear in the field antifields,
+since $\delta$ acting on each antifield gives the corresponding
+equation of motion. This term gives the correction to the gauge
+transformations. At each subsequent order nilpotence makes the
+uncancelled term $\delta$-closed modulo a divergence. Its pure
+ghost number is positive, so the argument of
+Section~\ref{sec:removal} lets us remove it. This procedure
+includes the terms required by closure of the algebra on shell.
 Here the leading superspace constraints are used as differential
-identities in the CJS Euler quotient, including their spinor
-derivatives. The coefficient modules are vector spaces over the
+identities modulo the CJS equations of motion. We use their
+spinor derivatives in the same sense. The coefficient modules are vector spaces over the
 ground field for the algebraic torsion complex. The construction
 uses undeformed superspace. The corrected
 field-strength and torsion constraints constitute a different problem.
 
-\subsection{Euler obstruction in the ordinary local quotient}
+\subsection{Can a field redefinition remove the three-form coupling?}
 \label{sec:Euler-obstruction}
 Consider any regular local action with bosonic part
 \(I=\beta\int C_3X_8+\int L_{\mathrm{inv}}(g,G,\nabla G,\ldots)\)
 of weight eight, where \(L_{\mathrm{inv}}\) is tensorial and
 \(\beta\ne0\). At \(C_3=\psi=0\) on a Ricci-flat metric \(g\), its
-\(C_3\) Euler coefficient is \(\beta X_8+dM_7\). Here \(M_7\)
-is the tensorial field-strength Euler coefficient of
-\(L_{\mathrm{inv}}\). The sign follows by integrating
-\(d\delta C_3\wedge M_7\) by parts. If \(I=\int E_iQ^i\) modulo a
-divergence, differentiate this equality with respect to \(C_3\)
-on that background. The terms from varying \(Q^i\) multiply
-vanishing Euler equations. The mixed metric--form and
+variation with respect to $C_3$ gives the source $\beta X_8+dM_7$.
+Here $M_7$ is the coefficient of $\delta G_4$ in the variation of
+$L_{\mathrm{inv}}$, after integrating by parts. The sign follows by integrating
+\(d\delta C_3\wedge M_7\) by parts. Suppose a local change of fields $Q^i$ could remove $I$. Then
+$I=\int E_iQ^i$ up to a total derivative, where $E_i$ are the
+two-derivative equations of motion. Differentiate this equality
+with respect to $C_3$ on the same background. The terms from varying \(Q^i\) multiply
+the leading equations of motion, which vanish. The mixed metric--form and
 gravitino--form Hessians vanish there, since the stress tensor
 starts with \(G^2\) and the fermion terms are at least quadratic
 in fermions. The form Hessian is \(-d*_gd\), self-adjoint in the
-form action pairing. Consequently the ordinary finite-jet
-assignment \(F=-dQ^C[g,0,0]\), of weight seven, satisfies
+form action pairing. Consequently the local four-form $F=-dQ^C[g,0,0]$, of weight seven, satisfies
 \begin{equation}
  dF=0,\qquad d(*_gF)=\beta X_8(g)+dM_7(g).
  \label{eq:both-maxwell}
 \end{equation}
 
-Although the putative \(Q^C\) can depend on coordinate jets,
-\eqref{eq:both-maxwell} forces covariance of \(F\) on the
-Ricci-flat shell. Let \(g(t)=\eta+O(t)\) be a formal Ricci-flat
+Although $Q^C$ need not transform as a three-form, the pair of equations
+\eqref{eq:both-maxwell} forces $F$ to transform as a four-form on Ricci-flat metrics. Let \(g(t)=\eta+O(t)\) be a formal Ricci-flat
 metric. For arbitrary vector field \(\xi\), take the
 infinitesimal pullback by \(t\xi\) and subtract the corresponding
 Lie derivative from the variation of \eqref{eq:both-maxwell}.
 Naturality of the source and the metric Hodge star gives
 \(dU=d(*_g U)=0\) for
 \(U=DF_g[\mathcal L_{t\xi}g]-\mathcal L_{t\xi}F\).
-The defect \(U/t=L_g(\xi)\) is a finite-order linear differential
+The failure of $F$ to transform covariantly, measured by $U/t=L_g(\xi)$, is a finite-order linear differential
 operator on arbitrary \(\xi\). Thus
-\((d\delta_g+\delta_gd)L_g=0\) as an operator. The scalar
-principal symbol of the Hodge wave operator is
+\((d\delta_g+\delta_gd)L_g=0\) as an operator. To see why this forces $L_g$ to vanish, replace each derivative in
+the highest-order part of the wave operator by a momentum. This
+gives its principal symbol, the scalar
 \(\pm g^{-1}(p,p)\). It is a nonzerodivisor in the polynomial
 symbol ring over \(\mathbb R[[t]]\) at each point. Comparing top
 symbols and descending the order yields \(L_g=0\). To integrate
@@ -192,19 +231,20 @@ the factors obey \(p_1=-48(a+b)\), \(p_2=2304ab\) and
 eight-cycle with its complex orientation
 \cite{DuffLiuMinasian1995,SethiVafaWitten1996}.
 Equation \eqref{eq:natural-primitive} would give zero by Stokes'
-theorem. The product tests a universal consequence of an ordinary
-local Euler identity. A corrected zero-flux global product is
-unnecessary. A coordinate Chern--Simons seven-form can solve
-a single exterior derivative equation and does not supply the
-simultaneous equations \eqref{eq:both-maxwell}.
+theorem. We have used the product only to test a consequence of a putative
+local field redefinition. We have not assumed that the zero-flux
+product solves the corrected equations. A gravitational
+Chern--Simons seven-form gives a local primitive of $X_8$, but we
+would need the \emph{same} $F$ to solve both equations in
+\eqref{eq:both-maxwell}.
 
-The Weil action supplies this tensorial contribution with
-\(\beta\ne0\), so its master class is nonzero. Injectivity and
-weight-eight on-shell rigidity now give
-\(H^{0,11}_{\mathrm{loc}}(s_0\mid d)|_{w=8}\cong\mathbb R\)
-in the formal ordinary domain. A zero four-graviton seed would
-make the first unmatched tree insertion a forbidden homogeneous
-contact. This proves the theorem.
+The closed eleven-form constructed above has $\beta\ne0$. It
+therefore gives a nontrivial deformation. Together with the upper
+bound in Section~\ref{sec:unique} this gives
+$H^{0,11}_{\mathrm{loc}}(s_0\mid d)|_{w=8}\cong\mathbb R$.
+Its four-graviton amplitude must be nonzero, since otherwise its
+first nonvanishing amplitude would be one of the supervertices
+we have excluded. This proves the theorem.
 
 \subsection{Relative normalization}
 \label{sec:normalization}
@@ -228,7 +268,10 @@ by a physical measurement or by matching to M-theory.
 The product $K3\times K3$ that we used to prove existence gives
 us rather more information. It allows us to compute a term in
 the action which is invisible in four-graviton scattering.
-Consider the fourth Lovelock scalar
+This is the familiar $\epsilon_{11}\epsilon_{11}R^4$ term.
+It is proportional to the eight-dimensional Euler density
+continued to eleven dimensions, also called the fourth Lovelock
+scalar. We use the normalization
 \[
  L_4=2^{-4}\delta^{a_1\ldots a_8}_{b_1\ldots b_8}
  R^{b_1b_2}{}_{a_1a_2}\cdots R^{b_7b_8}{}_{a_7a_8},
@@ -238,8 +281,7 @@ the antisymmetrization includes all four momenta. Their sum
 vanishes. On $K3\times K3$, on the other hand, the integral
 of this density measures the Euler number.
 
-We first explain why this is the only missing term. Use the
-covariant primitive constructed above. Its coefficients contain
+We first explain why this is the only missing term. Consider the covariant eleven-form $K_{11}$ constructed above. Its coefficients contain
 at least four factors of the supergravity field strengths, the
 gravitino curl, the curvature or their covariant derivatives.
 Indeed $X_8$ starts with four such factors, the torsion inverses
@@ -347,7 +389,8 @@ The four-point uplift and the conditional superspace classification
 already have substantial precedents. In particular the argument of
 \cite[Secs.~5--6]{HoweTsimpis2003} makes field-order and cohomology
 assumptions. The check of \cite[Secs.~4.2 and 5]{SoueresTsimpis2017}
-leaves the $(03002)$ channel. Testing the entire quartic in the
+leaves one irreducible Lorentz representation, with Dynkin
+labels $(03002)$, to be checked. Testing the entire quartic in the
 flux bypasses a channel-by-channel decomposition. The recent
 type II calculation \cite[Sec.~2.1]{HILW} gives tree-level
 bosonic component data from nonzero winding. Its loop order
@@ -377,13 +420,14 @@ Only the insertion could be a leaf. A nonempty forest needs
 at least two leaves.
 Such a representative, if weakly invariant and with
 zero pure metric restriction, has zero class here. This argument
-does not rule out corrections defined only on a different shell.
+does not rule out corrections defined only on a different set of equations of motion.
 
 The anomaly expression in Eq.~(4.9) of the same preprint is
 different. It contains an explicit $C_3\wedge X_8$. With nonzero
-coefficient and a regular tensorial remainder, the period test
-of Section~\ref{sec:Euler-obstruction} obstructs triviality. If it also had a vanishing pure
+coefficient and a regular tensorial remainder, the integral
+over $K3\times K3$ in Section~\ref{sec:Euler-obstruction} rules
+out a field redefinition that removes it. If it also had a vanishing pure
 metric restriction and were weakly invariant, the preceding tree
 argument would imply triviality. These conditions cannot all hold
 in the ordinary local complex. A correction defined only on a
-different shell would require a separate analysis.
+different set of equations of motion would require a separate analysis.

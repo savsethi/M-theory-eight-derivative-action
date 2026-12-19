@@ -40,7 +40,7 @@ We use $t_8(M,M,M,M)=24\,\operatorname{tr}M^4-
 6(\operatorname{tr}M^2)^2$. For comparison, the ordinary
 four-point supergravity amplitude multiplied by $stu$ is a
 local weight-eight solution of the same Ward identities.
-The four-point line and the helicity normalization in
+Uniqueness of the four-point superamplitude and the normalization in
 Appendix~\ref{app:normalization} give $2stu\,\mathcal M_4^{(2)}$
 in units of $b_4$, with the common gravitational coupling stripped.
 
@@ -61,18 +61,28 @@ conserved waves and is nonzero on the product in
 Section~\ref{sec:curvature}, these tests exhaust the seven
 directions.
 
-\subsection{The momentum ideal}
+\subsection{Removing total derivatives}
+
+Integration by parts identifies operators whose difference
+contains an overall factor of the total momentum. In counting
+operators we must also account for relations between these
+total derivatives. For example, taking two divergences of an
+antisymmetric tensor gives zero. The alternating sum below
+implements these subtractions. We first check that it counts
+all the relations.
 
 Complexify, and use separate momentum variables for each leg.
 Let $N$ be the external tensor product of the modules of linear
 gauge invariant observables modulo equations of motion. For one
 leg these are the kernels of the transposed gauge maps modulo
-the images of the Euler symbols. At a nonzero null momentum these
+the images of the free kinetic operators. At a nonzero null momentum these
 modules are free over the cone, by Appendix~\ref{app:locality}. At the vertex of the
 cone their projective dimensions over the ambient polynomial
 ring are bounded by 9 for a graviton and 7 for a form. To see the
 bounds, before dividing by Euler images the form kernel is the
 fourth syzygy of the residue field in the Koszul resolution.
+Here the $k$th syzygy is the image of the $k$th differential
+in a free resolution.
 The metric kernel is the second syzygy of the cokernel of
 $h_{ab}\mapsto p^a h_{ab}$. The Euler images have resolutions of
 lengths three and one respectively, from the gauge complexes.
@@ -80,8 +90,11 @@ Taking cokernels gives the asserted bounds.
 
 Write $h,f$ for the numbers of gravitons and forms. For $n=h+f\geq4$
 and $2h+4f>11$ the eleven components of total momentum are a
-regular sequence on $N$. Here is a way to check both regularity and
-the absence of torsion supported at a soft leg after the quotient.
+regular sequence on $N$. This means that after setting the first
+$k$ components to zero, multiplication by the next component
+still has zero kernel for $0\leq k<11$. We check both this property and
+the absence of extra classes supported only at vanishing external
+momenta after imposing momentum conservation.
 At a prime above the momentum ideal on the support, let $a$ legs be
 zero and $b$ be nonzero. For $b\geq3$ the height is at least
 $11a+b+11$. Indeed after eliminating a momentum the last null
@@ -96,14 +109,16 @@ $2h+4f$. The grade criterion for Koszul exactness now gives the
 claim. After quotienting, positive depth at every soft prime
 excludes such an associated prime. In particular a check on the
 open set of nonzero momenta loses no class supported there at
-the boundary. This argument concerns strict symbols. Appendix~\ref{app:locality}
+the boundary. This argument counts the linearized gauge invariant vertices. Appendix~\ref{app:locality}
 needed a different module since the full local problem includes
 gauge transformations.
 
 \subsection{A finite character calculation}
 
-Use orthogonal highest weights in row notation. The independent
-traceless jets with $j$ extra derivatives have characters
+Label an orthogonal group representation by the row lengths of
+its Young diagram. With $j$ extra derivatives the independent
+traceless components of the linearized Riemann tensor and the
+four-form field strength transform, respectively, as
 $[2+j,2]$ and $[1+j,1,1,1]$. Indeed antisymmetrizing a derivative
 with the curvature or form indices gives the Bianchi identity,
 and traces give the free field equations or their derivatives.
@@ -112,7 +127,11 @@ Put
  H(t)=\sum_{j\geq0}t^{2+j}[2+j,2],\qquad
  F(t)=\sum_{j\geq0}t^{1+j}[1+j,1,1,1].
 \]
-With $V$ the vector representation, take the singlet in
+The variable $t$ counts derivatives. The last factor in the
+following expression removes total derivatives and restores
+their relations with alternating signs. With $V$ the vector
+representation, the desired count is the multiplicity of the
+singlet in
 \[
  [t^8]\ \mathrm{Sym}^h H(t)\,\mathrm{Sym}^f F(t)
  \sum_{\ell=0}^{11}(-t)^\ell\Lambda^\ell V .

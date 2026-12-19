@@ -8,15 +8,41 @@ Two deformations can differ in their transformation laws even
 when their actions agree. We therefore include the gauge algebra
 in the deformation problem.
 
-Let $\mathcal D_w$ denote form-degree eleven, ghost-number zero
-cohomology of the proper classical Batalin--Vilkovisky (BV)
-differential $s_0=(\mathcal S_0,\cdot)$ modulo total derivatives
-at weight $w$. Work on a contractible patch, with no explicit
-position dependence, in background Poincar\'e-equivariant coordinate
-jets about flat space at zero flux. Complete in total generator order, including ghosts and antifields, retain
-finite derivative order, and identify regular infinitesimal local
-canonical changes and currents. Keep the massless asymptotic
-representation, vacuum, global and boundary data fixed.
+In counting derivatives we give a momentum weight one and a
+gravitino weight $1/2$. Both $G_4=dC_3$ and a pair of gravitini
+then count as one derivative. The metric and $C_3$ have weight
+zero. At a given weight $w$ we can have arbitrarily many
+undifferentiated fields.
+
+A convenient way to keep track of all the changes is to use the
+Batalin--Vilkovisky (BV) formalism. The proper classical master action
+$\mathcal S_0$ contains the CJS action, the gauge transformations
+with their parameters replaced by ghosts, and the relations among
+these transformations. Antifields are the variables conjugate to
+the fields and ghosts under the BV bracket. For example, the
+coefficient of a term linear in a field antifield gives the
+transformation of that field. Terms quadratic in antifields allow
+the supersymmetry algebra to close only on the equations of motion.
+
+Write $s_0=(\mathcal S_0,\cdot)$. To first order we must solve
+$s_0\mathcal S_w=0$ for the correction to the master action.
+Adding $s_0 B$ amounts to a local canonical change of variables,
+which includes a field redefinition. For local Lagrangians we
+also identify terms differing by a total derivative. We denote
+the resulting space by $\mathcal D_w$. In BV terminology this is
+the local cohomology of $s_0$ modulo $d$ at ghost number zero,
+form degree eleven and weight $w$.
+
+We work on a contractible patch about flat space with zero flux.
+A local expression depends on the fields and finitely many of their
+derivatives at a point, collectively called their jets. We allow
+ordinary partial derivatives, require covariance under the background
+Poincar\'e group and exclude explicit coordinate dependence. We use
+formal power series in the fluctuations, ghosts and antifields,
+with a finite bound on the derivative order. Changes of variables
+must be regular at the vacuum. We fix the vacuum, the massless
+one-particle representation and the global and boundary data.
+
 \begin{theorem}\label{thm:classification}
 For local deformations in this domain,
 \[
@@ -26,7 +52,8 @@ For local deformations in this domain,
   1 & w=8 .
  \end{cases}
 \]
-The four-graviton matrix element separates classes at weight eight.
+Two weight-eight deformations with the same four-graviton amplitude
+are equivalent.
 \end{theorem}
 
 To see why a first-order calculation suffices, let
@@ -43,32 +70,43 @@ enters at weight fourteen. We leave the question of a possible
 obstruction there open. Throughout we work in the uncompactified
 theory.
 
-We first show that a polynomial Ward tensor with four specified
-gravitons determines all its components. We then exclude new contact
-terms at higher multiplicity. The local step removes lower vertices
-before taking the next scattering amplitude. A superspace
-construction and a period obstruction give the lower bound in
-Section~\ref{sec:existence}.
+The proof has three parts. First we use the supersymmetry Ward
+identities to recover an $n$-point amplitude from its components
+with four specified gravitons. Next we use soft limits to exclude
+an independent interaction starting at higher multiplicity. At
+each step we must show that a vertex invisible in scattering can
+be removed locally before going on to the next order in fields.
+This gives an upper bound on $\dim\mathcal D_8$. In
+Section~\ref{sec:existence} we construct a nontrivial interaction
+which saturates it.
 
-We take all massless momenta incoming and use signature
-$(-+\cdots+)$. Complexify the momentum
-and polarization equations. A homogeneous contact is multilinear in
-physical polarization waves and polynomial in momenta, invariant under
-each linear particle gauge replacement, and annihilated by the 32
-asymptotic supersymmetries. There are no momentum-channel poles.
-The graviton, three-form and gravitino screen representations have
-dimensions 44, 84 and 128. We assign weight one to $p$ and
-weight $1/2$ to the gravitino, giving momentum degree
-$w-f/2$ for $f$ external gravitini at weight $w$ with fixed spinor waves.
-The central spin rotation rules out odd $f$, so action terms
+We take all momenta incoming, use signature $(-+\cdots+)$ and
+allow complex momenta and polarizations. The first nonzero
+tree amplitude of a deformation, after removing lower vertices,
+is a contact amplitude. It is polynomial in momenta, multilinear
+in the external wave functions and vanishes if we replace any
+polarization by a pure gauge wave. Since there are no exchange
+diagrams at this order, it must satisfy the 32 supersymmetry Ward
+identities by itself. We call such a solution a supervertex.
+
+The physical polarizations of the graviton, three-form and
+gravitino transform in the $\mathbf{44}$, $\mathbf{84}$ and
+$\mathbf{128}$ of the massless little group $\operatorname{Spin}(9)$.
+For a null momentum $p$ the transverse space is
+$p^\perp/\mathbb C p$. At fixed spinor wave functions an amplitude
+with $f$ external gravitini has momentum degree $w-f/2$.
+A $2\pi$ rotation rules out odd $f$, so action terms
 have integral weight. We impose no parity condition.
 
 Use $G_4=dC_3$ and the bosonic action
 $\int(R*1-G_4\wedge *G_4/2-C_3\wedge G_4\wedge G_4/6)$
 with the common gravitational prefactor suppressed.
-The metric and $C_3$ have weight zero. The diffeomorphism,
-supersymmetry and form ghosts have weights $-1,-1/2,-1$.
-The two subsequent form ghosts have weights $-2,-3$ and
+The ghosts for diffeomorphisms,
+local supersymmetry and three-form gauge transformations have weights $-1,-1/2,-1$.
+The transformation $\delta C_3=d\Lambda_2$ is unchanged by
+$\Lambda_2\to\Lambda_2+d\Lambda_1$, and $\Lambda_1$ itself is
+defined modulo $d\Lambda_0$. The corresponding ghosts for these
+redundancies have weights $-2,-3$ and
 ghost numbers two and three. The Lorentz ghost has weight zero.
 An antifield for a variable of weight $a$ and ghost number $g$
 has weight $2-a$ and ghost number $-1-g$. Thus $s_0$ has weight
@@ -80,30 +118,34 @@ before using the bound on antifield number.
 
 \subsection{What can be learned by specifying four gravitons?}
 \label{sec:ward}
-The useful projection at $n$ points selects four gravitons and
-leaves the other $n-4$ states arbitrary. This is a statement
+At $n$ points we select four gravitons and
+leave the other $n-4$ states arbitrary. This is a statement
 about the components of an $n$-particle amplitude. Relating
 different multiplicities will require locality.
 
 Let the span of the momenta be $W$. Suppose $W^\perp$ contains a
 nondegenerate two-plane with null basis $e_\pm$ and $e_+\cdot e_-=1$.
-The rotation of this plane splits the parameter spinor $S$ into weight
-$\pm\frac12$ modules $S_\pm$ of dimension sixteen. On leg $i$, the
+Under rotations in this plane the supersymmetry parameters $S$
+split into two spaces of charges $\pm\frac12$, denoted by $S_\pm$ of dimension sixteen. On leg $i$, the
 quadratic form of the supercharge generators is proportional to
 $B_i(\epsilon,\eta)=\epsilon^{\mathsf T}C\slsh{p}_i\eta$,
-where $C$ is the spin pairing. Its radical is $\ker\slsh{p}_i$.
-The momentum slash preserves the two charges, as it anticommutes with
-both plane gamma matrices. A null $r\in W_{\rm plane}^\perp$ with
+where $C$ is the spin pairing. The spinors that pair to zero with every other spinor form $\ker\slsh{p}_i$.
+The matrix $\slsh{p}_i=p_{i\,a}\Gamma^a$ preserves the two charges, as it anticommutes with
+both plane gamma matrices. Denote the chosen two-plane by $W_{\rm plane}$. A null
+$r\in W_{\rm plane}^\perp$ with
 $p_i\cdot r\ne0$ gives the identity
 $\slsh{p}_i\slsh{r}+\slsh{r}\slsh{p}_i=2p_i\cdot r$. Thus
 $\ker\slsh{p}_i=\operatorname{im}\slsh{p}_i$ on each half and both
-ranks are eight. Here $W_{\rm plane}$ denotes the chosen two-plane.
+ranks are eight.
 Rotation invariance makes the same-charge pairings zero and the
 opposite-charge induced pairing nondegenerate.
 
-The irreducible physical Clifford module is $\Lambda E_i$ with
+This gives the familiar fermionic oscillator construction of the
+one-particle multiplet. There are eight creation operators and
+eight annihilation operators. The space of states is the exterior
+algebra $\Lambda E_i$ of the creation operators, with
 $E_i=S_+/(\ker\slsh{p}_i\cap S_+)$. The opposite half acts by contraction.
-The vector screen weights are $1,-1,0^{\oplus7}$. The three-form and
+The charges of a transverse vector are $1,-1,0^{\oplus7}$. The three-form and
 gamma-traceless vector-spinor have maximal absolute spin weights one
 and $3/2$, while the two weight $\pm2$ states in the graviton are
 $e_\pm^2$. Eight creation operators of spin weight $1/2$ therefore
@@ -111,15 +153,19 @@ take the weight $-2$ vacuum to the weight $+2$ top state. Dualizing the
 graded module for a multilinear amplitude interchanges top and bottom
 gravitons and preserves their identities.
 
-Work on the dense open set $p_1\cdot p_2\ne0$, $p_3\cdot p_4\ne0$. Write $E=\bigoplus_i E_i$. The two total odd actions are wedge by
-$L\subset E$ and contraction by $M\subset E^*$, with $M(L)=0$ by
+Take generic momenta with $p_1\cdot p_2\ne0$ and
+$p_3\cdot p_4\ne0$, and put $E=\bigoplus_i E_i$. Sixteen total
+supercharges act by exterior multiplication by vectors
+$\ell_1,\ldots,\ell_{16}$ spanning a subspace $L\subset E$.
+The other sixteen act by contraction with elements of a subspace
+$M\subset E^*$. The anticommutator vanishes, $M(L)=0$, by
 momentum conservation. The projection $L\to E_1\oplus E_2$ is
 an isomorphism if $p_1\cdot p_2\ne0$ since the intersection of the two slash
 kernels is zero by the Clifford anticommutator, and both spaces have
 dimension sixteen. The second condition likewise ensures that $M\to E_3^*\oplus E_4^*$ is an isomorphism.
 For each $x\in E_{\rm ext}=\bigoplus_{i\ge5}E_i$, choose the unique
 $b(x)\in E_3\oplus E_4$ with $m(b(x))=m(x)$ for every $m\in M$.
-The graph $R=\{x-b(x)\}$ intersects $L$ trivially and
+The subspace $R=\{x-b(x)\}$ intersects $L$ trivially and
 $\ker M=L\oplus R$ by dimension. Therefore all Ward solutions have
 the form
 \begin{equation}
@@ -131,56 +177,61 @@ Indeed, the wedge equations require every $\ell_\alpha$ factor.
 The contraction equations exclude the coordinates dual to $M$ from
 the remaining exterior monomials. Project onto all sixteen
 coordinates of legs 1 and 2 and none of legs 3 and 4. Since $R$ has no
-component on legs 1 and 2, the projection equals $F$ times the pivot
-determinant. Its entries are precisely the amplitudes with two
+component on legs 1 and 2, the projection equals $F$ times the nonzero
+determinant of the projection of $L$ onto $E_1\oplus E_2$. The components we have selected are precisely the amplitudes with two
 $e_+^2$ and two $e_-^2$ gravitons and arbitrary other states. This
-is a pointwise inverse Ward map for the full physical multiplet.
+determines the full superamplitude at each such momentum configuration.
 It applies when the generic momentum span is a five- or six-plane,
 as required at six and seven points.
 
-The transverse rotation is the decomposition used by
+The decomposition under transverse rotations is the one used by
 Wang and Yin, Sec.~4.4, Eqs.~(4.20)--(4.25) \cite{WangYin2015}.
 The polarization determination above is an eleven-dimensional
 extension of the four-dimensional component-basis technique of
 Elvang, Freedman and Kiermaier, Secs.~3.1 and 3.3
-\cite{ElvangFreedmanKiermaier2010Ward}. It assumes no exhaustion by
-F-terms and no restriction to four-plane momentum at six or seven points.
+\cite{ElvangFreedmanKiermaier2010Ward}. We need neither a classification in terms of F-terms nor a restriction
+to four-dimensional momenta at six or seven points.
 
-\subsection{Four-graviton determination at unrestricted rank}
-For generic kinematics with $n\geq4$ choose a nondegenerate
-two-plane orthogonal to \emph{only} the four selected momenta.
-They still have the two eight-dimensional Fock halves per leg and
-the two rank-sixteen pivots of Section~\ref{sec:ward}. Apply the exterior Fourier
-transform on legs 1 and 2, so that picking their top states and the
-vacua on legs 3 and 4 means taking the coefficient with all 32
-anchor variables \(\theta^a\) absent. The derivative coefficients
-on these four legs form an invertible \(32\times32\) matrix. After
+\subsection{What if the momenta span more than nine dimensions?}
+At sufficiently high multiplicity there need be no common transverse
+two-plane. The key observation is that we only need a plane
+orthogonal to the four momenta we have selected. For generic
+kinematics we can always choose one. On these four legs we have
+the same oscillator description as in Section~\ref{sec:ward}.
+Perform a Grassmann Fourier transform on legs 1 and 2. This
+exchanges the filled state with the vacuum, so the component with
+our four gravitons is now the term independent of the 32 Grassmann
+variables $\theta^a$ on these legs. The two isomorphisms of Section~\ref{sec:ward} imply that the
+coefficients of the Grassmann derivatives on these four legs form
+an invertible \(32\times32\) matrix. After
 inverting it, the Ward operators on the graded tensor product are
 \begin{equation}
   D_a=\partial_{\theta^a}+B_{ab}\theta^b+T_a ,
   \label{eq:directanchor}
 \end{equation}
-where \(T_a\) acts on the remaining legs and preserves anchor degree.
+where \(T_a\) acts on the remaining legs and preserves the degree in $\theta$.
 Those legs can mix creation and contraction and need not be
 transverse to the plane.
 
-Write the Ward tensor as \(\Psi=\sum_k\Psi_k\) in anchor degree.
-If the anchor vanishes, the smallest nonzero \(\Psi_k\) has \(k>0\).
+Expand the superamplitude $\Psi=\sum_k\Psi_k$ in powers of $\theta$.
+If the four-graviton component $\Psi_0$ vanishes, the smallest nonzero \(\Psi_k\) has \(k>0\).
 The degree \(k-1\) term of \(D_a\Psi=0\) is
 \(\partial_{\theta^a}\Psi_k=0\) for each \(a\).
 Multiplying by \(\theta^a\) and summing gives \(k\Psi_k=0\), a
-contradiction. The total parameter map has rank 32 by its first
-two nonorthogonal legs, and its image is isotropic by conservation.
-Its Clifford joint kernel has dimension \(2^{8n-32}=256^{n-4}\),
-equal to the full residual state space. The anchor is therefore an
-isomorphism. An explicit Ward reconstruction is
+contradiction. The first two nonorthogonal legs already give 32 independent
+total supercharges. Their mutual anticommutators vanish by
+momentum conservation, so they act like 32 independent fermionic
+annihilation operators. The space of states they annihilate has
+dimension $2^{8n-32}=256^{n-4}$, precisely the number of components
+of $\Psi_0$. Thus each choice of $\Psi_0$ determines one solution.
+Explicitly,
+An explicit Ward reconstruction is
 \[
  \Psi_{k+1}=-\frac{1}{k+1}\sum_a\theta^a
                 (T_a\Psi_k+B_{ab}\theta^b\Psi_{k-1}),\qquad \Psi_{-1}=0 .
 \]
 The formula follows from \eqref{eq:directanchor} and the exterior
-number operator. The dimension argument ensures existence for
-every choice of \(\Psi_0\).
+number operator.
 
 The nine-dimensional uplift in \cite[Sec.~4.4]{WangYin2015}
 can put at most nine independent momenta in its plane. Starting
@@ -190,33 +241,35 @@ vanishes identically there but can be nonzero in eleven dimensions.
 In the eleven-point example of Appendix~\ref{app:kinematics} take $v=e_{10}$.
 It already costs ten derivatives. Inserting polarization indices
 instead can lower that cost, so counting this example alone would
-be insufficient. The Ward projection and the following zeros apply
-to either parity and take place on actual momenta, including all
-Gram relations. A variation by a current also gives zero upon
-imposing momentum conservation.
+be insufficient. Both the Ward identities and the soft limits below apply to
+either parity. By working directly with eleven-dimensional momenta
+we automatically impose the relations among their scalar products.
+Total derivatives vanish by momentum conservation.
 
-\subsection{The four-point line}
-At four points \eqref{eq:ward} is a line at fixed generic kinematics.
-Wang and Yin's Sec.~4.4 furnishes the nonzero polynomial
-$R^4$ line. The ratio of any four-point tensor with this seed
-is a rational invariant of the Gram data \((s,t,u)\), using
+\subsection{The unique four-point amplitude}
+At four points there are no states left to specify. At fixed generic
+momenta the space of solutions of \eqref{eq:ward} is one-dimensional.
+Take the polynomial $R^4$ superamplitude of
+\cite[Sec.~4.4]{WangYin2015} as a basis. The ratio of any other
+local solution to this amplitude is a rational function of the
+Mandelstam invariants $(s,t,u)$, where
 \((s,t,u)=-2(p_1\cdot p_2,p_1\cdot p_3,p_1\cdot p_4)\)
 and \(s+t+u=0\).
-Indeed generic ordered triples with the same Gram data are related
-by a proper ambient isometry. A rational lift of any Gram data
-is obtained by taking $p_i=a_i+\frac12\sum_j(p_i\cdot p_j)b_j$ in
-a transverse Witt frame with $a_i\cdot b_j=\delta_{ij}$. The
-seed is nonzero on a local physical component at the generic
-point of every divisor on the $(s,t)$ plane. For $stu\ne0$ the
-ordinary helicity seed $\langle12\rangle^4[34]^4$ suffices.
+Indeed, generic ordered triples of momenta with the same scalar
+products are related by a proper complex Lorentz transformation.
+We can choose momenta rationally in these scalar products by taking $p_i=a_i+\frac12\sum_j(p_i\cdot p_j)b_j$ in
+a basis of mutually dual null vectors with $a_i\cdot b_j=\delta_{ij}$. To rule out a pole of the ratio along any curve in the $(s,t)$
+plane, it suffices to find one nonzero component of the $R^4$
+amplitude at a generic point on that curve. For $stu\ne0$ the
+four-graviton helicity amplitude $\langle12\rangle^4[34]^4$ suffices.
 On $s=0$ with $t\ne0$ choose $p_2=-p_1,\ p_4=-p_3$, and take
 negative helicities on legs 1 and 3. Their bracket and its
 positive complement are nonzero. Physical wave frames are
 regular there and nearby generic points exist. A pole of the
 ratio would contradict local polynomial regularity. Crossing
-supplies the other Mandelstam divisors. The ratio is therefore
+gives the same conclusion on $t=0$ and $u=0$. The ratio is therefore
 a symmetric polynomial in $(s,t,u)$, in
-$\mathbb C[st+su+tu,stu]$. Since the seed has weight eight,
+$\mathbb C[st+su+tu,stu]$. Since the $R^4$ amplitude has weight eight,
 there is no solution of lower weight. At weight eight the ratio
 is constant.
 Equivalently the four-point bound follows by applying the helicity
@@ -234,12 +287,12 @@ related to the conjecture of Wang and Yin \cite[Sec.~4.4]{WangYin2015}.
 A broader exclusion below sixteen derivatives has also been
 proposed in \cite{Shaibat}.
 
-At a generic nonzero hard configuration the sum of the hard nulls
-is a submersion. Its differential has annihilator equal to the
-intersection of their null normal lines, which is zero when two
-hard directions are noncollinear. Local hard points and physical
-wave frames can therefore be chosen analytically as the soft
-momentum varies near zero.
+We first need to vary one soft momentum while keeping the other
+particles on shell and conserving momentum. An infinitesimal change
+of a hard null momentum $p_i$ lies in $p_i^\perp$. Two noncollinear
+hard momenta suffice since the only vector orthogonal to both tangent
+spaces is zero. We can therefore choose the hard momenta and their
+physical polarizations analytically as the soft momentum goes to zero.
 
 For the zeroth Taylor coefficient $U$ at one soft leg, the gauge
 identity with soft null direction $q$ yields the following conditions.
@@ -273,7 +326,7 @@ local-contact version of the gravitational soft gauge argument
 At $6\le n\le12$ take generic rank $n-1$ momenta. Keep one leg
 hard by $p(z)=p+zq$, with $q=\sum_{i\ne{\rm hard}}a_i p_i$ null
 and orthogonal to $p$. Set the other $p_i(z)=(1-a_i z)p_i$.
-Modulo $p$, the available null $q$ span the nondegenerate screen
+Modulo $p$, the available null $q$ span the nondegenerate transverse
 subspace $\bar W=(W\cap p^\perp)/\mathbb C p$ of dimension $n-3$.
 Indeed, each equality $a_i=a_j$ cuts a proper hyperplane there since
 its coefficient vector cannot be proportional to the row of
@@ -285,7 +338,8 @@ zero. At each root two other non-hard momenta remain noncollinear.
 
 The following spanning statements permit fixed waves on the
 hard leg. For gravitons take null dyads in $q^\perp$ in the
-nine-dimensional screen. A quadratic functional annihilating
+nine-dimensional transverse space. Here a null dyad is a
+polarization $e_\mu e_\nu$ with $e^2=0$. A quadratic functional annihilating
 them restricts to a metric trace on each $q^\perp$ and the traces
 agree on their pairwise intersections. Subtract the common
 trace. The remainder is divisible by three distinct linear
@@ -316,7 +370,7 @@ With exactly four gravitons and two forms, hold one form hard
 and use the moving wave to complete its spanning set, giving nine
 zeros. At seven and eight points a hard graviton always suffices since
 there are at least $n-1+3>8$ zeros. Consequently the entire
-homogeneous Ward tensor vanishes at $n=6,7,8$.
+supervertex vanishes at $n=6,7,8$.
 
 The same count with one hard graviton suffices through twelve
 points for $n\geq9$. At still higher multiplicity we can rescale
@@ -330,8 +384,9 @@ Appendix~\ref{app:kinematics}.
 
 \subsection{From scattering to a local change of fields}
 \label{sec:removal}
-The essential local statement is that for $n\geq3$ a weakly gauge
-invariant vertex which vanishes on generic physical waves is a
+By weak gauge invariance we mean invariance up to the equations
+of motion and a total derivative. The essential local statement is
+that for $n\geq3$ a weakly gauge invariant vertex which vanishes on generic physical waves is a
 sum of free equations of motion times local polynomials and a
 divergence. On a patch with all momenta nonzero, the equations
 and the gauge identities reduce the vertex to its physical
@@ -344,31 +399,44 @@ Appendix~\ref{app:quadratic} treats the quadratic terms separately. In particula
 three already has the two powers of momentum needed for local
 removal.
 
-At lowest field order the action piece \(a_0\) of a deformation
-is weakly gauge invariant for the free symbols. To see this,
+Expand the deformation density as $a_0+a_1+\cdots$ in antifield
+number. Here $a_0$ corrects the action and $a_1$ describes the first
+change in the transformations. Write $\delta$ for the part of
+$s_0$ lowering antifield number and $\gamma$ for the part preserving
+it. The Koszul--Tate differential $\delta$ sends the field antifields
+to the equations of motion. Its higher stages incorporate the
+Noether identities and the relations among them.
+
+At lowest order in fields $a_0$ is weakly gauge invariant under the
+free gauge transformations. To see this,
 differentiate \(\gamma a_0+\delta a_1+d j=0\) in the gauge ghost
-by its Euler operator. The resulting nonlinear Euler relation
-has its leading coefficient in the free Euler ideal.
-If a primitive for this relation starts below that coefficient,
+using the variational derivative. The result is a sum of the full equations of motion and their
+derivatives with local coefficients. We need to show that its first
+nonvanishing term is a sum of the \emph{free} equations and their
+derivatives.
+Write the sum as $\delta B$. If $B$ starts at a lower field order
+than the sum,
 its lowest term is an ordinary positive-antifield
 \(\delta_{\rm free}\)-cycle. Exactness of the free Koszul--Tate
 resolution removes it by a nonlinear \(\delta\)-exact subtraction.
 Iterating to the required order gives the free relation.
 
 The quadratic identities first remove all weight-\(w\) changes to
-the assumed asymptotic kinetic data. When lower-order vertices of
-a zero-scattering class have been removed, the next amplitude is
-its first remaining contact. The polynomial identity gives
+the assumed asymptotic kinetic data. Suppose all scattering amplitudes of the deformation vanish.
+Once we have removed the lower vertices, the next amplitude comes
+entirely from the first remaining contact interaction. The polynomial identity gives
 \(a_0=E_i^{\rm free}F^i+dJ\) at that order. The canonical generator
 \(\int\Phi_i^* F^i\) removes it and introduces only higher-field-order
 corrections. The iteration converges formally at fixed weight.
 The local generators contain finitely many derivatives at each
 order and are background Lorentz equivariant.
 
-A remaining ghost-zero cocycle with \(a_0=0\) begins with
+A remaining solution of ghost number zero with \(a_0=0\) begins with
 positive antifield number and positive pure ghost number.
 Its lowest antifield equation is \(\delta a_k+d b=0\).
-The positive-pure-ghost vanishing of
+The pure ghost number counts ghosts without the negative
+contribution from antifields. For positive pure ghost number the
+vanishing of
 \(H_k(\delta\mid d)\) then makes it exact
 \cite[Theorems 5.4 and 6.1]{BarnichBrandtHenneaux1995I}.
 Taking an Euler derivative in a ghost cancels the divergence
@@ -379,12 +447,13 @@ three-form reducibility tower and does not assert vanishing
 of pure-ghost-zero characteristic cohomology
 \cite{HenneauxKnaepenSchomblond1997}. Performing it at each
 total polynomial degree, where the antifield number is bounded,
-removes all action-free terms in the formal completion.
+removes all remaining changes of the transformations and their
+algebra order by order.
 
 To spell out the scattering induction, take an action insertion
-of lowest arity $n$ after these changes. An ordinary tree vertex
+with $n$ fields, the lowest order left after these changes. An ordinary tree vertex
 of valence $m\ge3$ adds $m-2$ external legs, so no exchange
-can occur at arity $n$. Canonical shifts by nonlinear local
+can occur at $n$ points. Canonical shifts by nonlinear local
 terms preserve tree amplitudes because an Euler insertion
 cancels the propagator on an internal edge against the induced
 vertex change and an external inverse propagator kills the wave.
@@ -397,8 +466,8 @@ first insertion. Equivalently vary tree scattering under a constant
 supersymmetry parameter and differentiate once in the coupling.
 The term from varying the one-particle action is zero by the fixed
 representation hypothesis. At three points we use the local identity of Appendix~\ref{app:cubic} directly.
-The cubic argument and contact bounds
-therefore apply successively, including to the difference of two
+We can therefore apply the three-point argument and the bounds
+on contact amplitudes successively, including to the difference of two
 classes with equal four-point data. This avoids dividing by any
 kinematic invariant in the local quotient.
 

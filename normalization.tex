@@ -1,8 +1,15 @@
 \section{Normalization in a fixed wave basis}
 \label{app:normalization}
 
-\subsection{A mixed component}
-In the ordered exterior basis, expand
+The four-graviton amplitude fixes our normalization $b_4$.
+To compare it with the coefficient $\beta$ of $C_3\wedge X_8$
+we must also fix relative phases of states in the supermultiplet.
+We use momenta in a four-plane so that we can work with the
+four-dimensional helicity states of Appendix~\ref{app:kinematics}.
+
+\subsection{Two gravitons and two gravitini}
+Order the Grassmann variables first by particle and then by
+flavor. Expand the supersymmetry delta function
 $\prod_{A=1}^8\sum_{i<j}\langle ij\rangle\eta_i^A\eta_j^A$.
 The coefficient of $h^-h^-h^+h^+$ is $\langle12\rangle^8$
 with 28 inversions. For $h^-\psi^-_{\widehat1}\psi^+_1h^+$
@@ -18,21 +25,22 @@ the momentum sum vanishes and $\langle12\rangle=\langle13\rangle
 =[34]=1$. Thus the component is $-b_4$ when the graviton
 wave gives $b_4\langle12\rangle^4[34]^4$.
 
-\subsection{The characteristic coupling}
+\subsection{Relative normalization of the three-form coupling}
 
 We give a normalization check separate from the dimension argument.
 Take $+\beta C_3X_8$, hence $-\beta K_{11}$ for the tensorial term,
 and suppress the common amplitude $i$, momentum delta function and
-coupling powers. In stripped unit kinetic waves an off-diagonal
+coupling powers. For canonically normalized external states an off-diagonal
 internal metric perturbation has both entries one, a helicity
-dyad is $\sqrt2\,e\otimes e$ and an ascending form blade has
-coefficient one. Use $dx^0\wedge\cdots\wedge dx^{10}$ and
+dyad is $\sqrt2\,e\otimes e$ and a basis three-form with indices in
+increasing order has coefficient one. Use $dx^0\wedge\cdots\wedge dx^{10}$ and
 $d\mapsto ip_\mu dx^\mu$. For the Pauli matrix take
 $-p_0 {\bf1}+\sum_{j=1}^3p_j\sigma_j=\lambda\tilde\lambda^T$.
 Omitting the minus sign reflects one component and preserves the
 Gram matrix while negating the four-covector determinant.
 
-On the metric branch the tensorial $M_7$ vanishes identically.
+With the flux and fermions set to zero, the seven-form $M_7$
+of Section~\ref{sec:Euler-obstruction} vanishes identically.
 In a monomial with $r$ curvatures and $k$ covariant derivatives,
 $2r+k=7$. One epsilon would leave $4r+k+11-7$ contracted slots,
 an odd number. With metric contractions each curvature contributes
@@ -41,8 +49,8 @@ requires every derivative to be free and every curvature to supply
 two slots. Use $R_{[a|i|b]j}=R_{abij}/2$ to put those slots in
 one pair. The innermost derivative on a differentiated curvature
 then vanishes under antisymmetrization by differential Bianchi.
-There is at least one derivative. Thus the only one-form vertex
-is the explicit characteristic term modulo a current. With one
+There is at least one derivative. Thus the only vertex linear in the three-form potential is
+$C_3\wedge X_8$, up to a total derivative. With one
 external form, the forest argument permits a chain from that vertex,
 but its minimum valence is already five.
 
@@ -54,7 +62,7 @@ above, times a polynomial in these eight coordinates, span the
 solutions. The transverse $\mathrm{Spin}(7)$ singlets have degrees
 $0,4,8$ by the exterior generator calculation in the supplement.
 Only degree four contributes to five scalar legs. For the unit
-trace wave the four-graviton anchor is
+trace wave the component with four gravitons is
 $\sqrt7 b_4\langle12\rangle^4[34]^4$.
 Indeed a cubic of exterior degree 8 or 16 sewn to the quartic of
 degree 16 loses eight internal variables. Neither result has
@@ -107,7 +115,7 @@ index each, leaving a common index 8. Each gives a bivector
 $(p_i\wedge e^8)/2$ in the trace and $p_i\wedge e^{3+i}$
 outside it. Thus the ordered traces sum to $DS$ and $2DS$
 respectively, leaving $DS/2$ for $C_3Q_8$,
-$Q_8=192(2\pi)^4X_8$. The two conserved fixtures in
+$Q_8=192(2\pi)^4X_8$. The two sets of momenta satisfying momentum conservation in
 \texttt{normalization.py} give
 \[
 (C_3Q_8,\mathcal A_5/b_4)=
