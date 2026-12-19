@@ -4,7 +4,7 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,microtype}
 \usepackage[dvipsnames]{xcolor}
-\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{amsmath,amssymb,amsthm,booktabs,needspace}
 \usepackage[numbers,sort&compress]{natbib}
 \definecolor{darkblue}{rgb}{0.15,0.35,0.55}
 \definecolor{reddish}{rgb}{0.65,0.2,0.2}
@@ -31,7 +31,10 @@
   {-3.25ex \@plus -1ex \@minus -.2ex}{1.5ex \@plus .2ex}%
   {\normalfont\normalsize\bfseries}}
 \makeatother
-\newcommand{\minorheading}[1]{\subsubsection*{\underline{\normalfont\itshape #1}}}
+% Use the sample's Computer Modern italic for unnumbered headings.
+\newcommand{\ul}{\underline}
+\newcommand{\minorheading}[1]{%
+  \subsubsection*{\ul{\it\fontencoding{OT1}\fontfamily{cmr}\selectfont #1}}}
 \newtheorem{theorem}{Theorem}
 \newcommand{\slsh}[1]{\mathord{\not\mathrel{#1}}}
 
@@ -82,11 +85,13 @@ electric $\mathrm{AdS}_2$ backgrounds.
 \end{titlepage}
 
 \pagenumbering{arabic}
+% Full-size contents, including appendix subsections, as in the sample.
 \begingroup
-\small
+\renewcommand{\encodingdefault}{OT1}
+\renewcommand{\rmdefault}{cmr}
+\linespread{1.25}\normalfont\normalsize
 \tableofcontents
 \endgroup
-\clearpage
 
 \input{introduction}
 \input{uniqueness}
@@ -96,14 +101,14 @@ electric $\mathrm{AdS}_2$ backgrounds.
 \input{discussion}
 
 \appendix
-% Keep the printed contents on one page. The PDF bookmarks retain the subsections.
-\addtocontents{toc}{\protect\setcounter{tocdepth}{1}}
+% Keep Appendix A and its three entries together in the contents.
+\addtocontents{toc}{\protect\Needspace{5\baselineskip}}
+\newpage
 \input{kinematics}
 \input{locality}
 \input{superspace}
 \input{normalization}
 \input{counting}
-\addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
 
 \clearpage
 \renewcommand{\bibsection}{\section*{\refname}\addcontentsline{toc}{section}{\refname}}
