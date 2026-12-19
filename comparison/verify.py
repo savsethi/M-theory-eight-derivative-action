@@ -1,4 +1,4 @@
-"""Check stream integrity and the exact final reduction in Appendix F."""
+"""Check stream integrity and the exact final reduction in the companion note."""
 from collections import Counter
 from fractions import Fraction as Q
 import hashlib

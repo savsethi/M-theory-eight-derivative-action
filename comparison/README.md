@@ -1,6 +1,16 @@
-# Local change of variables
+# A Field Redefinition Relating Two Eight-Derivative Actions in Eleven Dimensions
 
-Use [field-redefinitions.jsonl](field-redefinitions.jsonl) for the full map in Appendix F. Starting with the Bobev–Gautason Lagrangian, replace the inverse metric by $g^{ab}+b_4 J^{ab}$ and the potential by $C+b_4 U$. Keep first order and add the surface term specified in the paper. The inverse map reverses the signs to this order. The separate [projected octic shift](../action/shifts.json) illustrates a quotient calculation. Do not add it to this map.
+[Read the companion note](field-redefinition.pdf) · [LaTeX source](field-redefinition.tex)
+
+To build the note from the repository root, run the following command. The note shares the paper’s BibTeX database and bibliography style.
+
+~~~sh
+(cd comparison && latexmk -pdf -interaction=nonstopmode -halt-on-error field-redefinition.tex)
+~~~
+
+## Local change of variables
+
+Use [field-redefinitions.jsonl](field-redefinitions.jsonl) for the full map in Section 1 of the companion note. Starting with the Bobev–Gautason Lagrangian, replace the inverse metric by $g^{ab}+b_4 J^{ab}$ and the potential by $C+b_4 U$. Keep first order and add the surface term given in Eq. (1) of the note. The inverse map reverses the signs to this order. The separate [projected octic shift](../action/shifts.json) illustrates a quotient calculation. Do not add it to this map.
 
 ## Decoding one row
 

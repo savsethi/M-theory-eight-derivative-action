@@ -4,7 +4,7 @@ Savdeep Sethi · Working draft · 19 December 2026
 
 ## Editing in Overleaf
 
-Choose [paper.tex](paper.tex) as the main document and compile with pdfLaTeX and BibTeX. Keep [utphys.bst](utphys.bst) alongside [references.bib](references.bib) in the project root. The title and abstract live in that file. The introduction has its own file so it can be edited independently. Add citations to [references.bib](references.bib). When moving edits by hand, compare the changed files with the last imported revision before replacing them.
+Choose [paper.tex](paper.tex) as the main document and compile with pdfLaTeX and BibTeX. Keep [utphys.bst](utphys.bst) alongside [references.bib](references.bib) in the project root. The title and abstract are in [paper.tex](paper.tex). The introduction has its own file so it can be edited independently. Add citations to [references.bib](references.bib). When moving edits by hand, compare the changed files with the last imported revision before replacing them.
 
 | Section | Source |
 |---|---|
@@ -15,14 +15,20 @@ Choose [paper.tex](paper.tex) as the main document and compile with pdfLaTeX and
 | 5. Scattering amplitudes and flux backgrounds | [flux.tex](flux.tex) |
 | 6. Discussion and Note Added | [discussion.tex](discussion.tex) |
 | Appendices A–C | [Kinematics](kinematics.tex), [locality](locality.tex), [superspace](superspace.tex) |
-| Appendices D–F | [Normalization](normalization.tex), [counting](counting.tex), [comparison](comparison.tex) |
+| Appendices D–E | [Normalization](normalization.tex), [counting](counting.tex) |
 
 Build the paper locally or export the committed sources for Overleaf.
 
 ~~~sh
 latexmk -pdf -interaction=nonstopmode -halt-on-error paper.tex
-git archive --format=zip -o SSG-002-Overleaf-BibTeX.zip HEAD '*.tex' references.bib utphys.bst
+git archive --format=zip -o SSG-002-Overleaf-BibTeX.zip HEAD ':(top,glob)*.tex' references.bib utphys.bst
 ~~~
+
+## Companion note
+
+[A Field Redefinition Relating Two Eight-Derivative Actions in Eleven Dimensions](comparison/field-redefinition.pdf) · [LaTeX source](comparison/field-redefinition.tex) · [Data and conventions](comparison/README.md)
+
+The note gives the nonlinear change of variables relating our bosonic action to that of Bobev and Gautason, including the surface term at first order in the eight-derivative correction.
 
 ## Electronic supplement
 
@@ -33,7 +39,7 @@ git archive --format=zip -o SSG-002-Overleaf-BibTeX.zip HEAD '*.tex' references.
 - [Operator index](action/INDEX.md) and [conventions](action/README.md). Start here to look up a contraction or evaluate the action using only Python.
 - [Couplings](action/couplings.jsonl), [grouped expressions](action/definitions.md) and [schema](action/schema.json). The 1,615 records include grouped expressions and zero coefficients.
 - [Eight-point measurements](amplitudes/README.md). Check the signed sums and the extra kinematic point.
-- [Local field redefinition](comparison/README.md). Appendix F uses the full shift and current, including the differentiated terms.
+- [Field shifts and current](comparison/field-redefinitions.jsonl). The full expressions include the differentiated terms.
 - [Computational guide](Guide.md) and [coefficient tables](COUPLINGS.md). These cover the original reconstruction, projection and background calculations.
 
-The field redefinition relates the two specified bosonic actions to first order with the surface term displayed in Appendix F. Identifying the representative with the bosonic projection of the supersymmetric invariant still depends on the physical inputs in Section 4.
+Identifying the representative with the bosonic projection of the supersymmetric invariant still depends on the physical inputs in Section 4.

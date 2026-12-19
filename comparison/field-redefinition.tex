@@ -1,24 +1,83 @@
-\section{Comparison with Bobev and Gautason}
-\label{app:comparison}
+\documentclass[12pt,letterpaper]{article}
+\pdfoutput=1
 
-Bobev and Gautason \cite{BG} use a Ward identity calculation with
-a different construction of the state space. In particular, their
-last two steps use momenta in three dimensions. The independent
-dimensions in their Table 1 agree with the counts in Section~\ref{sec:action}.
-The depth argument of Appendix~\ref{app:counting} supplies the vanishing of higher momentum
-homology used in their Appendix C.4 for the sectors in our table.
-With $b_1$ in their notation we set
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[numbers,sort&compress]{natbib}
+\definecolor{darkblue}{rgb}{0.15,0.35,0.55}
+\definecolor{reddish}{rgb}{0.65,0.2,0.2}
+\usepackage[linktocpage=true,bookmarksdepth=2]{hyperref}
+\hypersetup{
+  colorlinks=true, citecolor=darkblue, linkcolor=reddish, urlcolor=darkblue,
+  pdftitle={A Field Redefinition Relating Two Eight-Derivative Actions in Eleven Dimensions},
+  pdfauthor={Savdeep Sethi}
+}
+
+\setlength{\parskip}{0pt}
+\setlength{\textwidth}{16.3cm}
+\setlength{\textheight}{22cm}
+\setlength{\topmargin}{-0.5cm}
+\setlength{\oddsidemargin}{-0.125cm}
+\setlength{\evensidemargin}{-0.125cm}
+\setlength{\emergencystretch}{2em}
+
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-3.5ex \@plus -1ex \@minus -.2ex}{2.3ex \@plus .2ex}%
+  {\normalfont\large\bfseries}}
+\makeatother
+
+\begin{document}
+\begin{center}
+{\Large\bfseries A Field Redefinition Relating Two\\
+Eight-Derivative Actions in Eleven Dimensions\par}
+\medskip
+{\bfseries Savdeep Sethi\par}
+\smallskip
+{\small\itshape Leinweber Institute for Theoretical Physics \& Enrico Fermi Institute\\
+\& Kadanoff Center for Theoretical Physics,\\
+University of Chicago, Chicago, IL 60637, USA\par}
+\smallskip
+\href{mailto:sethi@uchicago.edu}{\small\texttt{sethi@uchicago.edu}}\par
+\medskip
+{\small Companion to \href{https://github.com/savsethi/M-theory-eight-derivative-action}{\emph{Rigidity and the M-theory Effective Action through Eight Derivatives}}\par}
+\end{center}
+
+\noindent
+Of the 147 coefficients of $G^8$ in our action, 141 differ
+from those of Bobev and Gautason~\cite{BG} when expressed in
+the same basis. How much of this difference can be accounted
+for by a change of fields? We find that we need to redefine
+both the metric and the three-form. The same change of variables
+relates the two complete bosonic expressions through eight
+derivatives, including the terms with covariant derivatives
+of the four-form. We give the local identity first, then explain
+how to construct the redefinition and keep track of the surface term.
+
+\section{The change of variables}
+\label{sec:map}
+We use a mostly plus metric, $G=dC$ and
+$[\nabla_a,\nabla_b]v^c=R^c{}_{dab}v^d$. Suppressing the common
+gravitational prefactor, the leading Lagrangian is
+\[
+ L_0=R\,{\rm vol}-\tfrac12 G\wedge *G-\tfrac16 C\wedge G\wedge G .
+\]
+Write $b_4 L_1$ for the correction in our
+\href{https://github.com/savsethi/M-theory-eight-derivative-action/tree/main/action}{coefficient tables}
+and $b_4\widetilde L_1$ for the correction in
+\cite{BG,BGdata}. We normalize the four-graviton amplitude to
+$b_4\langle12\rangle^4[34]^4$. Let $\beta$ and $c$ multiply
+$C\wedge X_8$ and $t_8t_8R^4$, respectively. With $b_1$ in
+the notation of \cite{BG}, we have
 \[
  \beta=-T_{\rm M2},\qquad c=b_1 T_{\rm M2},\qquad b_4=96c .
 \]
 Thus we divide their scalar coefficients by 96. No flux
 coefficient has been used to adjust the normalization.
 
-\subsection{The local identity}
-Let $L_0$ be the two-derivative Lagrangian eleven-form and
-$L_1,\widetilde L_1$ the corrections in units of $b_4$ in
-\eqref{eq:action} and \cite{BG}, respectively. Put
-$\phi=(g^{ab},C)$ and $F=(J^{ab},U)$. The direction of the
+Put $\phi=(g^{ab},C)$ and $F=(J^{ab},U)$. The direction of the
 change of variables matters. Our result is
 \begin{equation}
 \begin{split}
@@ -28,8 +87,12 @@ change of variables matters. Our result is
 \end{split}
 \label{eq:fieldmap}
 \end{equation}
-Here $\Theta$ is the surface term in $\delta_F L_0$. With
-$K,u$ as in Section~\ref{sec:checks}, set
+Here $\Theta$ is the surface term in $\delta_F L_0$. Define
+\[
+ u=\tfrac1{4!}G_{abcd}G^{abcd},\qquad
+ K_{ab}=\tfrac1{3!}G_{acde}G_b{}^{cde}.
+\]
+With these conventions set
 \[
  S_{ab}=\tfrac12 K_{ab}-\tfrac14 u g_{ab},\quad
  E_{ab}=R_{ab}-\tfrac12 g_{ab}R-S_{ab},\qquad
@@ -54,8 +117,18 @@ It holds for an invertible Lorentz metric and closed $G$ without
 requiring the leading equations of motion. We work locally with
 $G=dC$ and retain the surface term when matching boundary data.
 The inverse change of variables has the opposite sign at this order.
+The \href{https://github.com/savsethi/M-theory-eight-derivative-action/tree/main/comparison}{accompanying files}
+give $J^{ab}$, $U$ and $j$ as sums of tensor contractions.
 
-\subsection{What can be measured by looking at eight fluxes?}
+Bobev and Gautason use a different construction of the state
+space in their Ward identity calculation. In particular, their
+last two steps use momenta in three dimensions. The counts of
+independent interactions in their Table~1 agree with those in
+Section~4 of our paper. For the sectors listed there the depth
+argument in Appendix~E of our paper supplies the vanishing of
+higher momentum homology used in Appendix~C.4 of \cite{BG}.
+
+\section{What can be measured by looking at eight fluxes?}
 
 Remove the common characteristic term. For a strict difference
 of covariant densities, set the curvature and all differentiated
@@ -92,7 +165,7 @@ exterior affinity criterion of \cite{BDS}. The restriction on the
 density is essential. Integrating a single $G=dC$ by parts can
 trade an arbitrary octic for a term containing $C$ explicitly.
 
-\subsection{Taking the quotient}
+\section{Taking the quotient}
 
 Represent an ordinary contraction by a loopless graph with eight
 vertices of valence four. An edge contracts two indices. Permuting
@@ -134,14 +207,14 @@ For example the selected joint minor has determinant
 \[
  \frac{346634068589657487}{1180591620717411303424}.
 \]
-The supplied matrix
-$Q$ has 27 rows, an identity on the free columns, and kills all
+The supplied matrix $Q$ has 27 rows, an identity on the free columns, and kills all
 the generators. Consequently $\ker Q=I_g+I_C$.
 
-\subsection{The algebraic comparison}
+\section{The algebraic comparison}
 
-We converted all 147 words of \cite{BGdata} by signed graph
-isomorphism. Of these, 104 land directly in our basis and 43 use
+Let $d$ denote the coefficients of the 147 independent octic
+contractions in our action. We converted all 147 words
+of \cite{BGdata} by signed graph isomorphism. Of these, 104 land directly in our basis and 43 use
 the dimension-dependent identities. Let $\widetilde d$ denote
 the result in our units. We find
 \[
@@ -171,7 +244,7 @@ $j$ & $(Qd)_j$ & $j$ & $(Qd)_j$ & $j$ & $(Qd)_j$\\
 
 Solving in the other direction gives an explicit representation
 of $d-\widetilde d$ by 71 metric and 49 form generators in
-\texttt{decomposition.json}. Substitution reproduces every
+\href{https://github.com/savsethi/M-theory-eight-derivative-action/blob/main/ancillary/checks/decomposition.json}{\texttt{decomposition.json}}. Substitution reproduces every
 component. The difference lies in neither image separately.
 A direct check independent of the graph conversion uses the
 complex spatial flux
@@ -182,7 +255,7 @@ Here $K=u=0$ and $G_*\wedge G_*=0$. Direct contraction of the
 original words gives 6 for each octic. The values differ on
 $e^{1234}+e^{5678}$, where (\ref{eq:euler}) need not vanish.
 
-\subsection{Restoring the differentiated interactions}
+\section{Restoring the differentiated interactions}
 The octic calculation by itself would leave the partners
 $J^{ab}(R_{ab}-g_{ab}R/2)$ and $\langle U,*d*G\rangle$
 undetermined. To construct \eqref{eq:localmap} we work in the
@@ -219,15 +292,47 @@ In the last step all 191 graph coefficients in the residual
 are nonzero before imposing the 44 dimension-dependent
 identities. All 147 independent coefficients vanish after
 reduction. This is a stronger test than the 27 projected
-equalities. The file \texttt{comparison/field-redefinitions.jsonl}
-specifies $J,U,j$ in \eqref{eq:localmap}, including the currents
-from integration by parts. Use this change of variables once.
-The projected decomposition above is a separate illustration.
+equalities.
 
-\subsection{Checks on the comparison}
-For the electric solution in Section~\ref{sec:checks} both
-actions give the flux row of the table and hence
-\eqref{eq:electric}. In Eq.~(E.2) of \cite{BG} the flux uses pairs of spatial area
+\paragraph{Reading the field redefinition.}
+The file \href{https://github.com/savsethi/M-theory-eight-derivative-action/blob/main/comparison/field-redefinitions.jsonl}{\texttt{comparison/field-redefinitions.jsonl}}
+specifies $J,U,j$ in \eqref{eq:localmap}. There are 8,921 metric
+contributions, 10,469 three-form contributions and 10,329 current
+contributions before collecting like terms. Sum the rows of
+each type once. For the metric rows, raise the two free indices
+and apply the trace subtraction above to the sum. For the
+three-form rows, antisymmetrize the free indices with unit
+weight. These rows already include the factor of six.
+
+For example, the first row has coefficient $-1/2$ and words
+\[
+ \texttt{Gjjiabcd},\qquad\texttt{Gabce},\qquad\texttt{Gefgi}.
+\]
+The last four indices on each word belong to $G$. Earlier
+indices are covariant derivatives, outermost first. Contract
+the repeated labels and antisymmetrize in $d,f,g$ to obtain
+one contribution to $U_{dfg}$. The
+\href{https://github.com/savsethi/M-theory-eight-derivative-action/blob/main/comparison/README.md}{accompanying instructions}
+give the remaining conventions. The decomposition of the
+projected octic difference illustrates the quotient calculation
+and should not be added to this redefinition.
+
+\section{Checks on the comparison}
+Consider the electric solution of Section~5 of our paper,
+\[
+ {\rm AdS}_2\times\Sigma_1\times\Sigma_2\times\Sigma_3\times S^3,
+ \qquad G=6\,{\rm vol}_2\wedge\sum_{i=1}^3 q_i\omega_i ,
+\]
+where $\omega_i$ are the unit area forms on the three surfaces.
+Set $A=\sum_i q_i^2$ and $B=\sum_{i<j}q_i^2q_j^2$. The sectional
+curvatures of the factors in the order shown are $-12A$,
+$6A-18q_i^2$ and $3A$. Both expressions give the same flux
+contribution and the same total correction in units of $b_4$,
+\[
+ {\cal L}_{\rm electric}=7776(A^2-3B)(91A^2-81B).
+\]
+
+In Eq.~(E.2) of \cite{BG} the flux uses pairs of spatial area
 forms and the remaining factor is a five-dimensional Einstein
 space. We also evaluated that family for vanishing five-dimensional
 Weyl tensor. With flux $\sum_{\rm cyclic} y_i\omega_j\wedge\omega_k$,
@@ -240,8 +345,9 @@ $y_i^2$. Our result reproduces their expression
 
 For a separate test of the field redefinition we use the
 original set of 187 eight-point configurations in the
-electronic supplement. This test predates the additional
-polarizations in Section~\ref{sec:experiment}. Keep the lower
+\href{https://github.com/savsethi/M-theory-eight-derivative-action/blob/main/ancillary/checks/ranks.py}{rank calculation}.
+This test predates the additional polarizations in Section~5.1
+of our paper. Keep the lower
 vertices and all seven-point answers fixed. Omitting the eleven
 vector measurements \texttt{s0} through \texttt{s10} leaves
 rank 136 on the 147 octic coefficients. The additional tests
@@ -265,9 +371,14 @@ adjoining the seven unmodified rows with indices $0,1,2,3,4,7,8$
 to the rank 140 system gives rank 147.
 
 We also evaluated the correction of \cite{BGdata} with all
-lower exchanges on the fourteen degree-32 examples of
-Section~\ref{sec:checks}. The sums agree with the Ward calculation
+lower exchanges on the fourteen degree-32 examples in the
+\href{https://github.com/savsethi/M-theory-eight-derivative-action/tree/main/amplitudes}{amplitude tables}. The sums agree with the Ward calculation
 over the rationals, including the new kinematic point. The
 identity \eqref{eq:localmap} concerns the two bosonic actions.
-The separate question of their supersymmetric completion was
-discussed in Section~\ref{sec:discussion}.
+It does not establish that either expression admits a
+supersymmetric completion. We discuss the inputs to that
+identification in Section~6 of our paper.
+
+\bibliographystyle{../utphys}
+\bibliography{../references}
+\end{document}
