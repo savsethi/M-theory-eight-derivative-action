@@ -1,4 +1,4 @@
-\section{Uniqueness of the eight-derivative interaction}
+\section{Rigidity through eight derivatives}
 \label{sec:unique}
 \subsection{The local deformation problem}
 
@@ -18,31 +18,50 @@ finite derivative order, and identify regular infinitesimal local
 canonical changes and currents. Keep the massless asymptotic
 representation, vacuum, global and boundary data fixed.
 \begin{theorem}\label{thm:classification}
-In this domain
+For local deformations in this domain,
 \[
-(\dim_{\mathbb R}\mathcal D_4,\dim_{\mathbb R}\mathcal D_6,
-  \dim_{\mathbb R}\mathcal D_8)=(0,0,1).
+ \dim_{\mathbb R}\mathcal D_w=
+ \begin{cases}
+  0 & w=3,4,5,6,7,\\
+  1 & w=8 .
+ \end{cases}
 \]
 The four-graviton matrix element separates classes at weight eight.
 \end{theorem}
+
+To see why a first-order calculation suffices, let
+\(\mathcal S_w\) be the first correction to the CJS master
+action, of weight \(w>2\). The BV bracket of terms of weights
+\(u\) and \(v\) has weight \(u+v-2\). At weight \(w\) the
+master equation therefore reduces to \(s_0\mathcal S_w=0\).
+If the class vanishes, a canonical transformation generated at
+weight \(w\) removes \(\mathcal S_w\) and changes only terms
+of higher weight in the remaining action. Repeating this
+argument leaves a single coefficient through weight eight.
+The bracket of the weight-eight correction with itself first
+enters at weight fourteen. We leave the question of a possible
+obstruction there open. Throughout we work in the uncompactified
+theory.
+
 We first show that a polynomial Ward tensor with four specified
 gravitons determines all its components. We then exclude new contact
 terms at higher multiplicity. The local step removes lower vertices
-before taking the next scattering amplitude. A superspace construction and a period obstruction give the lower bound in Section~\ref{sec:existence}.
-The theorem makes no assertion at intervening weights, about
-compactifications, or about obstructions at second order.
+before taking the next scattering amplitude. A superspace
+construction and a period obstruction give the lower bound in
+Section~\ref{sec:existence}.
 
-Use all-incoming
-massless momenta, and signature $(-+\cdots+)$. Complexify the momentum
+We take all massless momenta incoming and use signature
+$(-+\cdots+)$. Complexify the momentum
 and polarization equations. A homogeneous contact is multilinear in
 physical polarization waves and polynomial in momenta, invariant under
 each linear particle gauge replacement, and annihilated by the 32
 asymptotic supersymmetries. There are no momentum-channel poles.
 The graviton, three-form and gravitino screen representations have
-dimensions 44, 84 and 128. Derivative weights of $p$ and the gravitino
-are one and one half, respectively, giving momentum degree
+dimensions 44, 84 and 128. We assign weight one to $p$ and
+weight $1/2$ to the gravitino, giving momentum degree
 $w-f/2$ for $f$ external gravitini at weight $w$ with fixed spinor waves.
-The central spin rotation rules out odd $f$.
+The central spin rotation rules out odd $f$, so action terms
+have integral weight. We impose no parity condition.
 
 Use $G_4=dC_3$ and the bosonic action
 $\int(R*1-G_4\wedge *G_4/2-C_3\wedge G_4\wedge G_4/6)$
@@ -197,8 +216,9 @@ regular there and nearby generic points exist. A pole of the
 ratio would contradict local polynomial regularity. Crossing
 supplies the other Mandelstam divisors. The ratio is therefore
 a symmetric polynomial in $(s,t,u)$, in
-$\mathbb C[st+su+tu,stu]$. At weight eight only the constant
-is allowed, and none at weights four or six.
+$\mathbb C[st+su+tu,stu]$. Since the seed has weight eight,
+there is no solution of lower weight. At weight eight the ratio
+is constant.
 Equivalently the four-point bound follows by applying the helicity
 degree count in Appendix~\ref{app:kinematics} to generic triples of independent momenta,
 which always fit in a nondegenerate four-plane. The existence
@@ -319,8 +339,10 @@ polarizations. Such a calculation alone could lose a class
 supported at zero momentum. Appendix~\ref{app:locality} shows
 that the quotient by the equations and total momentum has no
 such submodule. The proof retains the gauge components until the
-gauge identities have been imposed. The quadratic problem
-requires a separate argument, also given there.
+gauge identities have been imposed.
+Appendix~\ref{app:quadratic} treats the quadratic terms separately. In particular, the gravitino kernel at weight
+three already has the two powers of momentum needed for local
+removal.
 
 At lowest field order the action piece \(a_0\) of a deformation
 is weakly gauge invariant for the free symbols. To see this,
@@ -382,7 +404,7 @@ kinematic invariant in the local quotient.
 
 We have thus obtained
 \[
- \dim\mathcal D_4=\dim\mathcal D_6=0,\qquad
+ \dim\mathcal D_w=0\quad(3\leq w\leq7),\qquad
  \dim\mathcal D_8\leq 1 .
 \]
 In particular a deformation whose first vertex contains

@@ -1,4 +1,4 @@
-# Rigidity and the Eight-Derivative Action of Eleven-Dimensional Supergravity
+# Rigidity and the M-theory Effective Action through Eight Derivatives
 
 Working manuscript, 18 December 2026. The source includes the analytical argument, a conditional bosonic representative, exact comparison data and numerical checks. All directories are relative to the repository root.
 

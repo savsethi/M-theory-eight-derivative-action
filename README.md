@@ -1,4 +1,4 @@
-# Rigidity and the Eight-Derivative Action of Eleven-Dimensional Supergravity
+# Rigidity and the M-theory Effective Action through Eight Derivatives
 
 Savdeep Sethi · Working draft · 18 December 2026
 

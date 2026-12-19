@@ -124,8 +124,23 @@ representations gives an equivariant primitive, and taking the
 real part preserves the real convention.
 
 \subsection{Quadratic local identities}
-The gauge variation of a weakly invariant quadratic bilinear
-vanishes on a pair of pure gauge waves even off shell.
+\label{app:quadratic}
+
+Consider a quadratic correction of weight \(w>2\). On a pure
+gauge wave the free Euler operator vanishes for arbitrary \(p\).
+The weak gauge identity therefore requires the bilinear to
+vanish on a pair of pure gauge waves, even off shell. We show
+that this condition suffices to remove the correction locally.
+
+\paragraph{Bosons.}
+The two polarizations and the single independent momentum
+cannot saturate an eleven-index epsilon tensor. With metric
+contractions alone the \(hh\) and \(CC\) terms have even
+momentum degree. A mixed term would have to contract at least
+two indices of the three-form with the symmetric graviton or
+at least two with copies of \(p\). Either contraction vanishes.
+This excludes all odd weights in the bosonic quadratic action.
+
 Let \(w=2m\), with \(m\ge2\), and set \(t_i=\operatorname{tr}h_i\),
 \(v_i=p\cdot h_i\), \(u_i=p\cdot v_i\). The graviton bilinear has
 structures
@@ -145,29 +160,52 @@ Indeed \(\operatorname{tr}E_i=9(u_i-qt_i)\) gives independent
 agree on two gauge waves. Their difference is
 \(q^{m-1}E_1\cdot C_2\).
 
-For the gravitino use \(H_a=\psi_a-p_a(p\cdot\psi)/q\) at \(q\ne0\).
-The Euler expression is
-\(H_a=q^{-1}[\slsh p E_a-(\slsh p\Gamma_a-p_a)\Gamma\cdot E/9]\).
-The quadratic kernel has \(q^{m-1}\) times the structures
-\(\eta_{ab}\slsh p,\ p_a\Gamma_b,\ \Gamma_a p_b,\ \Gamma_{acb}p^c\)
-and \(q^{m-2}p_ap_b\slsh p\). The last structure vanishes on any
-transverse leg. The gauge-gauge term is zero, so write the bilinear
-as the two single-\(H\) terms minus the double-\(H\) term.
-Single-\(H\) denominators cancel. In the double-\(H\) term the
-only surviving contractions involve \(E(H)=E(\psi)\) and
-\(\slsh p H\), both transverse. On their other leg one can
-therefore replace \(H\) by \(\psi\) and cancel the single
-remaining denominator. This also holds at \(m=2\).
-Metric--form mixing is excluded by parity-even slot count,
-and boson--fermion mixing by spin parity. In a bosonic bilinear
-the two waves and one independent momentum cannot saturate an
-epsilon. For a spinor pair first dualize antisymmetric gamma
-matrices against epsilon using the scalar Clifford volume in
-eleven dimensions. The remaining antisymmetric gamma slots
-can take at most the two vector indices and one copy of $p$,
-giving precisely the structures above at odd momentum degree.
-The identities establish Euler triviality as polynomials,
-including on the null cone.
+\paragraph{Gravitini.}
+A pair of gravitini has weight one, so the momentum degree
+of its kernel \(K\) is \(d=w-1\geq2\). Write \(D=\slsh p\),
+\(\chi=\Gamma\cdot\psi\) and \(\xi=p\cdot\psi\).
+On the right leg the free Euler operator satisfies
+\[
+ D\chi-\xi=\tfrac19\Gamma\cdot E,\qquad
+ D\psi_a-p_a\chi=E_a-\tfrac19\Gamma_a\Gamma\cdot E .
+\]
+Thus \(D^2\psi_a\equiv p_a\xi\), where \(\equiv\) denotes
+equality modulo the free equations on this leg. This is the
+step which needs two powers of momentum.
+
+The most general Lorentz covariant kernel \(K_{ab}\) is a
+linear combination of
+\[
+ \eta_{ab}D^d,\quad \Gamma_aD^d\Gamma_b,\quad
+ p_aD^{d-1}\Gamma_b,\quad \Gamma_aD^{d-1}p_b,\quad
+ p_ap_bD^{d-2}.
+\]
+To see this, first dualize any epsilon contraction using the
+fact that the Clifford volume element is a scalar in eleven
+dimensions. Apart from the free indices \(a,b\), an antisymmetric
+gamma matrix can absorb at most one copy of \(p\).
+Move \(\Gamma_a\) to the left and \(\Gamma_b\) to the right
+using \(\{D,\Gamma_a\}=2p_a\) and replace \(q\) by \(D^2\).
+
+Put \(Z=D^{d-2}\xi\). Acting on \(\psi\), the first, third
+and fifth structures reduce to \(p_aZ\), and the other two
+to \(\Gamma_a DZ\). Hence
+\[
+ (K\psi)_a\equiv A p_a Z+B\Gamma_a DZ .
+\]
+Set \(\psi_a=p_a\epsilon\) and contract the other leg with
+\(p^a\). The condition on two gauge waves gives
+\((A+B)q^2D^{d-2}\epsilon=0\) for arbitrary \(p,\epsilon\),
+so \(A+B=0\). The surviving combination is itself an Euler
+term. Substituting \((\Gamma Z)_a=\Gamma_a Z\) in the free
+gravitino equation gives
+\[
+ E_a(\Gamma Z)=9(\Gamma_a D-p_a)Z .
+\]
+Integrating by parts puts the free equation on the left
+leg. In particular, at weight three \(Z=\xi\). Even in this
+case the field redefinition is polynomial in momentum and
+requires no division by \(p^2\).
 
 \subsection{Proper component resolution}
 The undeformed local component master action is available in
