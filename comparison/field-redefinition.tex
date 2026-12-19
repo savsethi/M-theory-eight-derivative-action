@@ -1,10 +1,9 @@
 \documentclass[12pt,letterpaper]{article}
 \pdfoutput=1
 
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,microtype}
+\usepackage{microtype}
 \usepackage[dvipsnames]{xcolor}
-\usepackage{amsmath,amssymb,booktabs}
+\usepackage{amsmath,amssymb,amsthm,booktabs,needspace}
 \usepackage[numbers,sort&compress]{natbib}
 \definecolor{darkblue}{rgb}{0.15,0.35,0.55}
 \definecolor{reddish}{rgb}{0.65,0.2,0.2}
@@ -15,6 +14,7 @@
   pdfauthor={Savdeep Sethi}
 }
 
+\setlength{\headheight}{15pt}
 \setlength{\parskip}{0pt}
 \setlength{\textwidth}{16.3cm}
 \setlength{\textheight}{22cm}
@@ -27,25 +27,37 @@
 \renewcommand\section{\@startsection{section}{1}{\z@}%
   {-3.5ex \@plus -1ex \@minus -.2ex}{2.3ex \@plus .2ex}%
   {\normalfont\large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-3.25ex \@plus -1ex \@minus -.2ex}{1.5ex \@plus .2ex}%
+  {\normalfont\normalsize\bfseries}}
 \makeatother
+\newcommand{\ul}{\underline}
+\newcommand{\minorheading}[1]{\subsubsection*{\ul{\normalfont\itshape #1}}}
 
 \begin{document}
+\pagenumbering{roman}
+\begin{titlepage}
 \begin{center}
+December 19, 2026 \hfill Draft
+
+\vspace{2cm}
 {\Large\bfseries A Field Redefinition Relating Two\\
 Eight-Derivative Actions in Eleven Dimensions\par}
-\medskip
-{\bfseries Savdeep Sethi\par}
-\smallskip
-{\small\itshape Leinweber Institute for Theoretical Physics \& Enrico Fermi Institute\\
+
+\vspace{1.25cm}
+\textbf{Savdeep Sethi}\footnote{\href{mailto:sethi@uchicago.edu}{\texttt{sethi@uchicago.edu}}}\par
+\vspace{0.2cm}
+{\itshape Leinweber Institute for Theoretical Physics \& Enrico Fermi Institute\\
 \& Kadanoff Center for Theoretical Physics,\\
 University of Chicago, Chicago, IL 60637, USA\par}
-\smallskip
-\href{mailto:sethi@uchicago.edu}{\small\texttt{sethi@uchicago.edu}}\par
-\medskip
-{\small Companion to \href{https://github.com/savsethi/M-theory-eight-derivative-action}{\emph{Rigidity and the M-theory Effective Action through Eight Derivatives}}\par}
+\vspace{0.4cm}
+{\small Companion to\\
+\href{https://github.com/savsethi/M-theory-eight-derivative-action}{\emph{Rigidity and the M-theory Effective Action through Eight Derivatives}}\par}
 \end{center}
+\vspace{1.5cm}
 
-\noindent
+\begin{abstract}
+\baselineskip=18pt
 Of the 147 coefficients of $G^8$ in our action, 141 differ
 from those of Bobev and Gautason~\cite{BG} when expressed in
 the same basis. How much of this difference can be accounted
@@ -55,6 +67,16 @@ relates the two complete bosonic expressions through eight
 derivatives, including the terms with covariant derivatives
 of the four-form. We give the local identity first, then explain
 how to construct the redefinition and keep track of the surface term.
+\end{abstract}
+\end{titlepage}
+
+\pagenumbering{arabic}
+% Use the same type and leading for the contents and the body.
+\linespread{1.25}\selectfont
+\allowdisplaybreaks[2]
+\widowpenalty=9000
+\clubpenalty=9000
+\tableofcontents
 
 \section{The change of variables}
 \label{sec:map}
@@ -294,7 +316,7 @@ identities. All 147 independent coefficients vanish after
 reduction. This is a stronger test than the 27 projected
 equalities.
 
-\paragraph{Reading the field redefinition.}
+\minorheading{Reading the field redefinition}
 The file \href{https://github.com/savsethi/M-theory-eight-derivative-action/blob/main/comparison/field-redefinitions.jsonl}{\texttt{comparison/field-redefinitions.jsonl}}
 specifies $J,U,j$ in \eqref{eq:localmap}. There are 8,921 metric
 contributions, 10,469 three-form contributions and 10,329 current
@@ -379,6 +401,8 @@ It does not establish that either expression admits a
 supersymmetric completion. We discuss the inputs to that
 identification in Section~6 of our paper.
 
+\clearpage
+\renewcommand{\bibsection}{\section*{\refname}\addcontentsline{toc}{section}{\refname}}
 \bibliographystyle{../utphys}
 \bibliography{../references}
 \end{document}
