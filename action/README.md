@@ -1,6 +1,6 @@
 # Eleven-dimensional bosonic action · exchange format 1.0
 
-This is a research candidate for the first-order eight-derivative correction around source-free flat eleven-dimensional supergravity. Component identification depends on the amplitude inputs and completeness of the chosen local representatives. The data give a specific covariant choice, with no assertion of a full supersymmetric completion or of a complete change of variables to another action.
+Use [read.py](read.py) to evaluate the bosonic eight-derivative density at a point in the fields of Section 4. All inputs and outputs can be kept rational. The reader needs only this directory and the Python standard library.
 
 Start at the [generated index](INDEX.md). [couplings.jsonl](couplings.jsonl) contains 1,615 records, including zero coefficients, grouped expressions and a ten-term lift included once. Keep each ID exactly once. These counts describe the presentation. Each line follows [schema.json](schema.json). IDs are stable for this version. Suffixes start at zero except B, which begins at one. All coefficients are reduced signed rational strings.
 
@@ -23,14 +23,15 @@ python3 -B -S tests.py
 
 ~~~python
 from read import density
-from tests import curvature
-R = curvature(1,2,1,2)
+R = {(1,2,1,2): 1, (2,1,2,1): 1, (2,1,1,2): -1, (1,2,2,1): -1}
 values = density(R, {(): {(1,2,3,4): 1}}, {}, {})
-print(values['G8_000'], sum(values.values()))
+print(values["R2G4_000"], sum(values.values()))
 ~~~
+
+The first value is `-17/4`. The second sums all sectors on these formal data. To evaluate just one entry, pass `ids=["R2G4_000"]` to `density`.
 
 Supply full lower Riemann components, a map from derivative tuples through order four to increasing four-form components, the corresponding first derivative map for R with full Riemann slots, and the increasing potential components. Empty derivative tuple means undifferentiated. Sparse omissions mean zero. The caller enforces the differential identities and supplies all connection terms. Some tests intentionally use formal tensors. Dense points can be expensive. Optional fifth argument selects IDs.
 
 ## Octic comparison
 
-[shifts.json](shifts.json) is a particular weight-six shift for the pure algebraic eight-flux projection in these units, candidate minus the weighted comparison action divided by 96. Use each exact weight once. Source is a zero-based generator label within each family. J_open contracts paired labels of six Gs, symmetrizes the two remaining lower slots with weight one and raises both. J_trace multiplies the scalar by the inverse metric. U is the additive potential shift $-*L(\mathrm{Hess}\,f)$ for the listed eight-form-factor scalar word f. Use the form metric to identify both gradient slots and wedge them with L. Count both orders of each indicated unordered pair, with the indicated slot order. Pairs that share an edge vanish. Include the Einstein tensor contracted with J and the pairing of U with $*d*G$ when varying the leading action. This projected match leaves the mixed and differentiated sectors open. See [attribution](NOTICE.md).
+[shifts.json](shifts.json) is a particular weight-six shift for the pure algebraic eight-flux projection in these units, our representative minus the weighted comparison action divided by 96. Use each exact weight once. Source is a zero-based generator label within each family. J_open contracts paired labels of six Gs, symmetrizes the two remaining lower slots with weight one and raises both. J_trace multiplies the scalar by the inverse metric. U is the additive potential shift $-*L(\mathrm{Hess}\,f)$ for the listed eight-form-factor scalar word f. Use the form metric to identify both gradient slots and wedge them with L. Count both orders of each indicated unordered pair, with the indicated slot order. Pairs that share an edge vanish. Include the Einstein tensor contracted with J and the pairing of U with $*d*G$ when varying the leading action. The companion note treats the full change of variables, including the terms with derivatives. See [attribution](NOTICE.md).

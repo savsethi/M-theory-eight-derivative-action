@@ -1,4 +1,4 @@
-"""Normalized local insertion in b4 units. See ../ACTION.md. Fresh Lorentz process."""
+"""Normalized local insertion in b4 units. See verification/COUPLINGS.md."""
 from pathlib import Path
 import sys,json
 from fractions import Fraction as Q

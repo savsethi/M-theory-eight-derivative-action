@@ -2,7 +2,7 @@
 
 [Read the companion note](field-redefinition.pdf) · [LaTeX source](field-redefinition.tex)
 
-To build the note from the repository root, run the following command. The note shares the paper’s BibTeX database and bibliography style.
+To build the note from the repository root, run the following command. The bibliography database and style are included here.
 
 ~~~sh
 (cd comparison && latexmk -pdf -interaction=nonstopmode -halt-on-error field-redefinition.tex)
@@ -33,11 +33,11 @@ For example the first row contributes $-1/2$ times the product of the three tens
 
 The 29,719 rows count contributions before like terms are collected. The lowercase j is distinct from uppercase J. The SHA-256 digest of the ordered stream is recorded in [SHA256SUMS](SHA256SUMS).
 
-[Comparison source](https://github.com/fridrikfreyr/M-theory-eight-derivatives/tree/d4d47c86bdb141c51da0822b46cb3064bd16bae3) © 2026 Nikolay Bobev and Friðrik Freyr Gautason, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We converted normalizations, expanded tensor contractions and calculated the differences, field shifts and currents. See the [retained license](../ancillary/bg/LICENSE). No endorsement is implied.
+[Comparison source](https://github.com/fridrikfreyr/M-theory-eight-derivatives/tree/d4d47c86bdb141c51da0822b46cb3064bd16bae3) © 2026 Nikolay Bobev and Friðrik Freyr Gautason, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We converted normalizations, expanded tensor contractions and calculated the differences, field shifts and currents. See the [retained license](../verification/bg/LICENSE). No endorsement is implied.
 
 ## Last step of the comparison
 
-[octic.json](octic.json) gives the direct difference, stress and Chern–Simons contributions, in that order. The raw graph coefficients, basis coordinates and projected measurements are in words, coordinates and quotient, respectively. The reduction uses the [eleven-dimensional graph basis](../ancillary/local/goal-024/flux_basis.json). To verify the two deposited files run the following from this directory.
+[octic.json](octic.json) gives the direct difference, stress and Chern–Simons contributions, in that order. The raw graph coefficients, basis coordinates and projected measurements are in words, coordinates and quotient, respectively. The reduction uses the eleven-dimensional graph basis supplied with the [verification programs](../verification/README.md). To verify the two deposited files run the following from this directory.
 
 ~~~sh
 shasum -a 256 -c SHA256SUMS

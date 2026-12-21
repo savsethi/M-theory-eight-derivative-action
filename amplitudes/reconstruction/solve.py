@@ -6,7 +6,7 @@ from flint import fmpq as Q, fmpq_mat as Matrix, nmod_mat
 
 here = Path(__file__).resolve().parent
 root = here.parents[1]
-old = root / "ancillary/local"
+old = root / "verification/local"
 p = 1000003
 
 def read(path):

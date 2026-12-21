@@ -4,7 +4,7 @@ from functools import cache
 import sympy as S
 from pathlib import Path
 import sys
-sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'supplement'))
+sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'verification'/'analytic'))
 from check_cubic_phase import scalar_wave, GAMMA, two_form, lower, bracket
 from check_component import add, scale, wedge, inner, bispinor_to_covector
 X=tuple(range(8))

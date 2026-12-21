@@ -6,7 +6,7 @@ root=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(root/'goal-271/A'))
 from density import scalar
 sys.path.insert(0,str(root/'goal-270'))
-import action
+import action270 as action
 # Importing 265 temporarily uses split signature. Action inputs are orthonormal Lorentzian.
 action.C.frame()
 action.C.Q=Fraction

@@ -11,7 +11,5 @@ __pycache__/
 *.out
 *.synctex.gz
 *.toc
-/paper.pdf
-/SSG-002-Overleaf-BibTeX.zip
 /my-checks.txt
 /my-replay.txt

@@ -18,7 +18,7 @@ with (here / 'field-redefinitions.jsonl').open() as source:
         assert Q(q).denominator > 0
         counts[letter] += 1
 assert counts == {'J':8921, 'U':10469, 'j':10329}
-basis = here.parent / 'ancillary/local/goal-024/flux_basis.json'
+basis = here.parent / 'verification/local/goal-024/flux_basis.json'
 b = json.loads(basis.read_text())
 a = json.loads((here / 'octic.json').read_text())
 t = b['graph_coordinates_in_basis']
